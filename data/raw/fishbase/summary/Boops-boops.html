@@ -1,0 +1,744 @@
+
+
+    <!-- Display Cookie Consent Banner -->
+    <link rel="stylesheet" type="text/css" href="/css/cookie-consent.css">
+
+    <div id="cookie-consent-container" style="display:none;">
+        <div id="cookie-consent-banner">
+            <div class="cookie-consent-banner-item">
+                <p>
+                   This website uses cookies to enhance your browsing experience and ensure the functionality of our site. For more detailed information about the types of cookies we use and how we protect your privacy, please visit our <a href='../cookieMoreinfo.php' target='_blank'>Privacy Information</a> page.
+                </p>
+            </div>
+            <div class="cookie-consent-banner-item">
+                <button id="accept-all">Accept All</button>
+                <button id="accept-necessary">Accept Necessary Cookies Only</button>
+                <button id="cookie-settings">Cookie Settings</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Overlay -->
+    <div id="overlay"></div>
+
+    <!-- Cookie Settings Dialog -->
+    <div id="cookie-settings-dialog">
+        <span id="close-dialog">&times;</span>
+        <h3>Cookie Settings</h3>
+        <p>This website uses different types of cookies to enhance your experience. Please select your preferences below:</p>
+
+        <label>
+           <div class="cookie-categ">
+                <span>Strictly Necessary</span>
+                <label class="switch">
+
+                    <input type="checkbox" id="necessary-toggle" checked disabled>
+                    <span class="slider"></span>
+                </label>
+            </div>
+            <p>
+                These cookies are essential for the website to function properly. They include session cookies, which help maintain your session while you navigate the site, as well as cookies that remember your language preferences and other essential functionalities. Without these cookies, certain features of the website cannot be provided.
+            </p>
+        </label>
+
+        <label>
+            <div class="cookie-categ">
+                <span>Performance</span>
+                <label class="switch">
+                    <input type="checkbox" id="performance-toggle">
+                    <span class="slider"></span>
+                </label>
+            </div>
+            <p>
+                These cookies help us understand how visitors interact with our website by collecting and reporting information anonymously. For example, we use Google Analytics to generate web statistics, which helps us improve our website's performance and user experience. These cookies may track information such as the pages visited, time spent on the site, and any errors encountered.
+            </p>
+        </label>
+
+        <button id="save-close">Save and Close</button>
+    </div>
+    <script src='/libs/jquery/scripts/cookie.js'></script>
+<!DOCTYPE html>
+<html xmlns="https://www.w3.org/1999/xhtml" xml:lang="en" lang="en" xmlns:fb="http://ogp.me/ns/fb#">
+
+<head>
+	<meta property="og:title" content="Boops boops summary page" />
+	<meta property="og:type" content="website" />
+	<meta property="og:url" content="https://www.fishbase.us/summary/Boops-boops.html" />
+	<meta property="og:image" content="https://www.fishbase.us/images/thumbnails/jpg/tn_Boboo_u5.jpg" />
+	<meta property="og:site_name" content="FishBase" />
+	<meta property="fb:app_id" content="149230358545215" />
+
+	<meta charset="utf-8">
+	<meta name='keywords' content="Boops boops, Bogue, , Porgies, gamefish , maturity">
+	<title>Boops boops,  Bogue  : fisheries, gamefish, bait</title>
+	<link rel="stylesheet" href="/fishbase.css" type="text/css">
+	<link rel="stylesheet" href="/css/speciessummary_layout.css" type="text/css">
+
+	<link rel="stylesheet" href="/css/spsum.css" type="text/css">
+	<link href="/libs/jquery/css/jquery-ui-custom.css" rel="stylesheet" type="text/css"/>
+	<script language="javascript" src="/includes/ajax/ajax.js"></script>
+	<script type="text/javascript" src="/libs/jquery/jquery.js"></script>
+	<script src='/libs/jquery/jquery-ui-min.js'></script>
+	<script src='/libs/jquery/scripts/speciessummary.js'></script>
+	<script src="/jquery/ImageAspectRatio.js"></script>
+	<!--
+	<script>
+	  window.fbAsyncInit = function() {
+		FB.init({
+		  appId      : '149230358545215', // App ID
+		  channelUrl : 'https://www.fishbase.us/channel.php', // Channel File
+		  status     : true, // check login status
+		  cookie     : true, // enable cookies to allow the server to access the session
+		  xfbml      : true  // parse XFBML
+		});
+		// Track likes in google analytics
+		FB.Event.subscribe('edge.create', function(targetUrl) {
+			_gaq.push(['_trackSocial', 'facebook', 'like', targetUrl]);
+		});
+		// Track unlikes in google analytics
+		FB.Event.subscribe('edge.remove', function(targetUrl) {
+		  _gaq.push(['_trackSocial', 'facebook', 'unlike', targetUrl]);
+		});
+		// Track Share in google analytics
+		FB.Event.subscribe('message.send', function(targetUrl) {
+		  _gaq.push(['_trackSocial', 'facebook', 'send', targetUrl]);
+		});
+		// Additional initialization code here
+	  };
+
+	  // Load the SDK Asynchronously
+	  (function(d){
+		 var js, id = 'facebook-jssdk', ref = d.getElementsByTagName('script')[0];
+		 if (d.getElementById(id)) {return;}
+		 js = d.createElement('script'); js.id = id; js.async = true;
+		 js.src = "//connect.facebook.net/en_US/all.js";
+		 ref.parentNode.insertBefore(js, ref);
+	   }(document));
+	</script>
+
+	<script>(function(d, s, id) {
+	  var js, fjs = d.getElementsByTagName(s)[0];
+	  if (d.getElementById(id)) return;
+	  js = d.createElement(s); js.id = id;
+	  js.src = "//connect.facebook.net/en_US/all.js#xfbml=1&appId=149230358545215";
+	  fjs.parentNode.insertBefore(js, fjs);
+	}(document, 'script', 'facebook-jssdk'));</script>
+	-->
+	</head>
+
+<body>
+	<!-- AD section -->
+	<div id="ss-ad">
+			</div>
+
+	<div id="ss-container">
+		<!-- Search Box -->
+		<div id="search-box" title="Search FishBase" style="display:none">
+			<p>Common name (e.g. trout)</p>
+			<form name="fn_comnames" action="/ComNames/CommonNameSearchList.php" method="post">
+				<input type="hidden" name="crit1_fieldname" value="COMNAMES.ComName">
+				<input type="hidden" name="lang" value="English">
+				<input type="hidden" name="resultPage" value="1" />
+				<input type="hidden" name="crit1_fieldtype" value="CHAR">
+
+				<select name="crit1_operator" size="1">
+					<option value="CONTAINS">contains</option>
+					<option value="BEGINS_WITH">begins with</option>
+					<option value="BEGINS_WITH">begins with</option>
+					<option value="ENDS_WITH">ends with</option>
+					<option value="EQUAL" selected>is</option>
+				</select>
+				<input type="text" name="CommonName" id="CommonName" value=""/>
+				<input type="submit" value="search" />
+			</form>
+
+			<p>Genus + Species (e.g. Gadus morhua)</p>
+			<form name="fn_genspec" action="/Nomenclature/ScientificNameSearchList.php?" method="post">
+				<input name="gs" id="gs" size="35" value=""/>
+				<input type="hidden" name="group" value="summary" />
+				<input type="submit" value="search"/>
+			</form>
+		</div>
+		<!-- Top Menu -->
+		<div id="ss-topmenu" class="slabel7">
+			<!-- <fb:like href="https://www.fishbase.us/summary/Boops-boops.html" layout="button_count" width="50" ref="top_sspage"></fb:like> -->
+			<!-- Begin Mod 03/15/17 Shelumiel Ortiz
+			<a href='https://fishbase.us/donate/donate.php'  ><img src='/images/gifs/DonateButton.gif' width='90' alt=''></a>
+			End Mod 03/15/17 Shelumiel Ortiz -->
+			<div>
+				
+		<div id='ss-heading'>
+		<div class='logo'>
+		<a href='/search.php'>
+			<img src='/images/png/fb3.png' alt='Back to search' title='Go back to Search page'>
+		</a>
+		</div>
+		<nav>
+		<ul class='menu-list'>
+			<li class='menu-item'>
+				<a href='#' title='About this page' style='min-height: 23px;'>About this page <span class='arrow'>▾</span></a>
+				<ul class='submenu'>
+					<li><a href='/manual/English/fishbasethe_SPECIES_table.htm' title='More Info on species'>More Info</a></li>
+					<li><a href='/manual/French/FishBaseNomenclature.htm#00358710' title='Plus d info'>Plus d'info</a></li>
+					<li><a href='/manual/Portuguese/Nomenclature.htm#The_Species_table' title='Mais info'>Mais info</a></li>
+				</ul>
+			</li>
+			<li class='menu-item'>
+				<a href='#' title='Languages' style='min-height: 23px;'>Languages <span class='arrow'>▾</span></a>
+				<ul class='submenu'>
+					<li><a href='/summary/SpeciesSummary.php?id=203&lang=arabic' title='Arabic'>Arabic</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=203&lang=bahasa' title='Bahasa Malay/Indonesian'>Bahasa Malay/Indonesian</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=203&lang=bangla' title='Bangla'>Bangla</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=203&lang=scchinese' title='Simplified Chinese'>Chinese(Si)</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=203&lang=chinese' title='Traditional Chinese'>Chinese(Tr)</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=203&lang=german' title='German'>Deutsch</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=203&lang=English' title='English'>English</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=203&lang=spanish' title='Spanish'>Español</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=203&lang=farsi' title='Farsi'>Farsi</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=203&lang=french' title='French'>Français</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=203&lang=greek' title='Greek'>Greek</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=203&lang=hindi' title='Hindi'>Hindi</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=203&lang=italian' title='Italian'>Italiano</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=203&lang=japanese' title='Japanese'>Japanese</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=203&lang=laos' title='Lao'>Lao</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=203&lang=dutch' title='Dutch'>Nederlands</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=203&lang=portuguese' title='Portuguese-Brasil'>Português(Br)</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=203&lang=portuguese_po' title='Portuguese-Portugal'>Português(Pt)</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=203&lang=russian' title='Russian'>Russian</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=203&lang=swedish' title='Swedish'>Swedish</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=203&lang=thai' title='Thai'>Thai</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=203&lang=vietnamese' title='Vietnamese'>Vietnamese</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=203&lang=myanmar' title='Myanmar'>Myanmar</a></li>
+				</ul>
+			</li>
+			<li class='menu-item'>
+				<a href='#' title='Send us a Feedback' style='min-height: 23px;'>User feedbacks <span class='arrow'>▾</span></a>
+				<ul class='submenu'>
+					<li><a href='javascript:document.mailx.submit()' title='Send us your Comments & Corrections'>Comments & Corrections&emsp13;</a></li>
+					<li><a href='../facebooklinks.php' title='Explore our community support' target='_blank'>Facebook</a></li>
+				</ul>
+			</li>
+			<li class='menu-item'>
+				<a href='../summary/citation.php' title='How to cite FishBase' style='min-height: 23px;'>Citation</a>
+			</li>
+			<li class='menu-item'>
+				<a href='#' title='Uploads Boops boops' style='min-height: 23px;'>Uploads <span class='arrow'>▾</span></a>
+				<ul class='submenu'>
+					<li><a href='https://www.fishbase.us/FishWatcher/url_addform.php?speccode=203' title='Attach your web site to this page'>Attach website</a></li>
+					<li><a href='https://www.fishbase.us/tools/UploadPhoto/start.php?speccode=203' title='Upload photo -  Boops boops'>Upload photo</a></li>
+					<li><a href='/tools/UploadVideo/start_info.php?speccode=203' title='Upload video - Boops boops'>Upload video</a></li>
+					<li><a href='https://www.fishbase.us/tools/upload-ref/start.php?speccode=203'>Upload references&emsp13;</a></li>
+					<li><a href='https://www.fishbase.us/FishWatcher/checkpassword.php?Genus=Boops&Species=boops&vtable=contribution_a'>Fish Watcher</a></li>
+				</ul>
+			</li>
+			<li class='menu-item'>
+				<a fref='#' title='Restricted - Boops boops' style='min-height: 23px;'>Related species <span class='arrow'>▾</span></a>
+				<ul class='submenu'>
+					<li><a style = 'width:128px;' href='../identification/SpeciesList.php?genus=Boops' title='Species in Boops'>Species in <i>Boops</i></a></li>
+					<li><a style = 'width:128px;' href='/identification/SpeciesList.php?famcode=330&areacode=&spines=&fins=' title='Species in Sparidae'>Species in <i>Sparidae</a></i></li>
+				<li style='background: #02CDE5; text-align:center;'>- Classification -</li>
+						<li><a style = 'width:128px;' href='/summary/FamilySummary.php?ID=330' class='sciname' title='Family'>Sparidae</a></li>
+						<li><a style = 'width:128px;' href='/summary/OrdersSummary.php?order=Eupercaria/misc' class='sciname' title='Order'>Eupercaria/misc</a></li>
+						<li><a style = 'width:128px; color:#D9D9D9;' href='#' class='sciname' title='Class'>Teleostei</a></li>
+						<li><a style = 'width:128px; color:#D9D9D9;' href='#' class='sciname' title='Phylum'>Chordata</a></li>
+						<li><a style = 'width:128px; color:#D9D9D9;' href='#' class='sciname' title='Kingdom'>Animalia</a></li>
+				</ul>
+			</li>
+		</ul>
+	</nav>
+	<div class='logo'>
+		<a id='search-button' href='#'>
+		<img src='/images/png/search-logo-new.png' alt='Search' title='Search names'>
+		</a>
+	</div>
+	<div  class='logo'>
+		<a href='https://www.facebook.com/FishBaseProject/' target='_blank'>
+			<img src='/images/png/search-fb.png' height='35' border='0'/>
+		</a>
+	</div>
+	<div  class='logo'>
+		<a href='/donate/donate.php'><img src='/images/gifs/DonateButton.gif' width='90' alt=''></a>
+	</div>
+	</div>			</div>
+		</div>
+
+		<!-- Sci name, Author, FBname section -->
+		<div id="ss-sciname">
+			<h1>
+				<span class='sciname'><b><a href='http://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?genid=810' alt='Catalog of Fishes - Genera' title='Catalog of Fishes - Genera' target='_blank'>Boops</a></b></span> <span class='sciname'><b><a href='http://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=19716' alt='Catalog of Fishes - Species' title='Catalog of Fishes - Species' target='_blank'>boops</a></b></span> (<span class='sheader6 noLinkDesign'><a href='http://en.wikipedia.org/wiki/Carl_Linnaeus' alt='Wiki' title='Wiki' target='_blank'>Linnaeus</a></span>, <span class='sheader6 noLinkDesign'><a href='http://researcharchive.calacademy.org/research/ichthyology/catalog/getref.asp?id=2787' alt='Catalog of Fishes - References' title='Catalog of Fishes - References' target='_blank'>1758</a></span>)			</h1>
+			<span class='sheader2'>
+				Bogue			</span>
+		</div>
+		<!-- Map and photo container -->
+
+		
+		<div id="ss-photomap-container">
+							<!-- Aquamaps -->
+				<div id="ss-map">
+					Add your observation in <a href='https://www.fishbase.us/FishWatcher/checkpassword.php?Genus=Boops&Species=boops&vtable=contribution_a'>Fish Watcher</a><div class="aquamaps"><center>
+<table border='1' cellpadding='2' cellspacing='0' style='font-size : xx-small; font-family : Arial;' width = '350'>
+	<tr>
+		<td align='center'>
+<a href='#' onmouseover='javascript:document.getElementById(&quot;pix&quot;).src=&quot;/images/aquamaps/native/pic_Fis-22849.jpg&quot;'>
+Native range</a> |
+	<a href='#' onmouseover='javascript:document.getElementById(&quot;pix&quot;).src=&quot;/images/aquamaps/suitable/pic_Fis-22849.jpg&quot;'>
+	All suitable habitat</a> |
+	<a href='#' onmouseover='javascript:document.getElementById(&quot;pix&quot;).src=&quot;/images/aquamaps/pointmap/pic_Fis-22849.jpg&quot;'>
+	Point map</a> |
+	<a href='#' onmouseover='javascript:document.getElementById(&quot;pix&quot;).src=&quot;/images/aquamaps/2050/pic_Fis-22849.jpg&quot;'>
+	Year 2050</a></td>
+	</tr>
+	<tr>
+		<td align='center'>
+			<a target='am_Fis-22849' href='//www.aquamaps.org/preMap.php?cache=1&SpecID=Fis-22849'>
+				<img id='pix' src='/images/aquamaps/native/pic_Fis-22849.jpg' alt=''>
+			</a>
+		</td>
+	</tr>
+	<tr>
+		<td align='center' style='font-size : xx-small;'>This map was computer-generated and has not yet been reviewed.</td>
+	</tr>
+	<tr>
+		<td align='center' style='font-size : xx-small;'><font style='font-family : Arial;'>
+		<a target='fb_Fis-22849' href='http:///summary/SpeciesSummary.php?genusname=Boops&speciesname=boops'><i>Boops boops</i></a>
+		&nbsp;
+		<a target='am_org' href='http://www.aquamaps.org'>AquaMaps</a>
+		&nbsp;
+		Data sources: 	<a target='gbif_Fis-22849' href='http://data.gbif.org/occurrences/searchProviders.htm?c[0].s=0&c[0].p=0&c[0].o=Boops boops&c[1].s=28&c[1].p=0&c[1].o=0'>GBIF</a>
+						<a target='obis_Fis-22849' href='http://www.iobis.org/OBISWEB/ObisControllerServlet?category=all&names=data&tableName=0&searchName=127047&x=51&y=9'>OBIS</a>
+		</font></td>
+	</tr>
+</table></center></div>				</div>
+
+						<!-- Species Photo -->
+						<div id="ss-photo">
+				<span>
+					Upload your <a href='https://www.fishbase.us/tools/UploadPhoto/start.php?speccode=203'>photos</a>&nbsp;and&nbsp;<a href='/tools/UploadVideo/start_info.php?speccode=203'>videos</a><BR />				</span>
+				<span class="slabel8">
+				<a href='../photos/ThumbnailsSummary.php?ID=203'>Pictures</a> | <a href='/videos/SpeciesVideos.php?speccode=203'>
+					Videos |</a> <a href='../photos/SpeciesStampsList.php?speccode=203'>Stamps, coins, misc.</a> | <a href='https://www.google.com/images?hl=en&q=Boops+boops&btnG=Search+Images&gbv=2'>Google image</a><figure id='image-slider' class='swipslider'><ul class='sw-slides'><li class='sw-slide'><div><a style='text-decoration:none;' href='/photos/ThumbnailsSummary.php?ID=203'><img style='margin-top: 0; margin-bottom: 0;' name='prefimage' src='/images/thumbnails/jpg/tn_Boboo_u5.jpg' title ='Image of Boops boops (Bogue)' alt='Image of Boops boops (Bogue)' border='0' ></a></div><span class='sciname slabel8'>Boops boops</span><br/><span class='slabelPicAuthor' >
+					Picture by 
+					<a href='/collaborators/CollaboratorSummary.php?ID=347'>
+					Stergiou, K.I.</a><br />
+					</span></li><li class='sw-slide'><div><a style='text-decoration:none;' href='/photos/ThumbnailsSummary.php?ID=203'><img style='margin-top: 25px; margin-bottom: 0;' name='prefimage' src='/images/thumbnails/jpg/tn_Boboo_f0.jpg' title ='Image of Boops boops (Bogue)' alt='Image of Boops boops (Bogue)' border='0' ></a></div><span class='sciname slabel8'>Boops boops</span><br/><span class='slabelPicAuthor' >Female
+					Picture by 
+					<a href='/collaborators/CollaboratorSummary.php?ID=1012'>
+					Freitas, R.</a><br>
+					</span></li><li class='sw-slide'><div><a style='text-decoration:none;' href='/photos/ThumbnailsSummary.php?ID=203'><img style='margin-top: 25px; margin-bottom: 0;' name='prefimage' src='/images/thumbnails/jpg/tn_Boboo_j0.jpg' title ='Image of Boops boops (Bogue)' alt='Image of Boops boops (Bogue)' border='0' ></a></div><span class='sciname slabel8'>Boops boops</span><br/><span class='slabelPicAuthor' >Juvenile
+					Picture by 
+					<a href='/collaborators/CollaboratorSummary.php?ID=489'>
+					Dammous, S.</a><br>
+					</span></li></ul></figure><!--<script src="/libs/jquery/jquery.js"></script>-->
+<link rel="stylesheet" href="/css/swipeslider.css">
+<script src="/libs/jquery/swipeslider/swipeslider.min.js"></script>
+<script>
+$(window).load(function() {
+	if($("#ss-photo-full").length > 0){			//the photo is full width
+		$('#image-slider').swipeslider({sliderHeight:'27%', autoPlayTimeout: 8000});
+	}else{
+		$('#image-slider').swipeslider({sliderHeight:'52%', autoPlayTimeout: 8000});
+	}
+});
+</script>
+<style>
+.swipslider{
+	max-width: 310px;
+	margin:	auto;
+}
+
+</style>					<!--<span class='sciname'>
+											</span>
+					<br/>
+					<span class="slabel8">
+											</span>-->
+				</span>
+			</div> <!-- ss-photo -->
+		</div> <!-- ss-photomap-container -->
+
+		<!-- Main Content -->
+		<div id="ss-main">
+			<p> <!-- CLASSIFICATION / NAMES -->
+			<h1 class='slabel sleft bottomBorder'>
+				Classification / Names  				<span class="addLinks"> <!-- not bold -->
+				<span class='slabel1 '><a href='/ComNames/CommonNamesList.php?ID=203&GenusName=Boops&SpeciesName=boops&StockCode=217' alt='Common names for Boops boops' title='Common names for Boops boops' target='_blank'>Common names</a></span> | <span class='slabel1 '><a href='../Nomenclature/SynonymsList.php?ID=203&SynCode=22849&GenusName=Boops&SpeciesName=boops' alt='Synonyms for Boops boops' title='Synonyms for Boops boops' target='_blank'>Synonyms</a></span> | Catalog of Fishes(<A href='http://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?genid=810' target='_blank'>genus</A>, <A href='http://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=19716' target='_blank'>species</A>) | <span class='slabel1'><a href='http://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=169218' target='_blank'>ITIS</a></span> | <span class='slabel1'><a href='http://www.catalogueoflife.org/col/search/all/key/Boops+boops/match/1' target='_blank'>CoL</a></span> | <a href='http://www.marinespecies.org/aphia.php?p=taxdetails&id=127047' target='_blank'>WoRMS</a> | <span class='slabel1 ' style='color:gray;'>Cloffa</span>				</span>
+			</h1>
+				<div class="smallSpace">
+				Teleostei (teleosts) > <span class='slabel1 '><a href='/summary/OrdersSummary.php?order=Eupercaria/misc' alt='Eupercaria/misc for Boops boops' title='Eupercaria/misc for Boops boops' target='_blank'>Eupercaria/misc</a></span> (Various families in series Eupercaria) > <span class='slabel1 '><a href='/summary/FamilySummary.php?ID=330' alt='Sparidae for Boops boops' title='Sparidae for Boops boops' target='_blank'>Sparidae</a></span> (Porgies)<br/>						<span>
+							<!-- [START] 02/2022 Mirror Update, incorporated ETYFish in etymology by VCAgbay -->
+							Etymology: <span style="font-style: italic;">Boops:</span> <span>Greek, βόωψ = cow; Greek 'ops' = appearance, 1854 (Ref. <a href='/references/FBRefSummary.php?ID=45335' target='_blank'>45335</a>)</span>.<br>More on author: <span class='slabel1'><a href='http://en.wikipedia.org/wiki/Carl_Linnaeus' alt='Wiki' title='Wiki' target='_blank'>Linnaeus</a></span>.						</span>
+					</div>
+			</p>
+			
+			<!-- start Environment / Climate / Range -->
+			<p>
+				<h1 class='slabel bottomBorder'>
+					Environment: milieu / climate zone / depth range / distribution range					<span class="addLinks">
+						<span class='slabel1 '><a href='../Ecology/FishEcologySummary.php?StockCode=217&GenusName=Boops&SpeciesName=boops' alt='Ecology for Boops boops' title='Ecology for Boops boops' target='_blank'>Ecology</a></span>					</span>
+				</h1>
+				<div class="smallSpace">
+				<span>
+					Marine;  demersal; oceanodromous (Ref. <A href='../references/FBRefSummary.php?ID=51243'>51243</A>); depth range 0 - 350 m (Ref. <A href='../references/FBRefSummary.php?ID=26999'>26999</A>), usually 0 - 100 m (Ref. <A href='../references/FBRefSummary.php?ID=26999'>26999</A>). Subtropical; 63&deg;N -   16&deg;S, 30&deg;W -   42&deg;E (Ref. <A href='../references/FBRefSummary.php?ID=54286'>54286</A>)				</span>
+				</div>
+			</p>
+
+			<!-- start Distribution -->
+			<p>
+				<h1 class='slabel bottomBorder'>
+					Distribution					<span class ='addLinks'>
+					<span class='slabel1 '><a href='/country/CountryList.php?ID=203&GenusName=Boops&SpeciesName=boops' alt='Territories for Boops boops' title='Territories for Boops boops' target='_blank'>Territories</a></span> | <span class='slabel1 '><a href='../country/FaoAreaList.php?ID=203&GenusName=Boops&SpeciesName=boops&fc=330&StockCode=217&Scientific=Boops+boops' alt='FAO areas for Boops boops' title='FAO areas for Boops boops' target='_blank'>FAO areas</a></span> | <span class='slabel1 '><a href='../TrophicEco/EcosysList.php?ID=203&GenusName=Boops&SpeciesName=boops' alt='Ecosystems for Boops boops' title='Ecosystems for Boops boops' target='_blank'>Ecosystems</a></span> | <span class='slabel1 '><a href='../museum/OccurrencesList.php?genus=Boops&species=boops' alt='Occurrences for Boops boops' title='Occurrences for Boops boops' target='_blank'>Occurrences</a></span> | <a href='/map/OccurrenceMapList.php?genus=Boops&species=boops'>Point map</a> | <span class='slabel1 ' style='color:gray;'>Introductions</span> | <span class='slabel1 ' style='color:gray;'>Faunafri</span>				</span>
+				</h1>
+				<div class="smallSpace">
+				<span>
+					Eastern Atlantic:  Norway to Angola, including the Canary Islands, Cape Verde, and the Sao Tome-Principe Islands.  Common from Bay of Biscay to Gibraltar (Ref. <a href='../references/FBRefSummary.php?ID=4781'>4781</a>).  Also found in the Mediterranean and the Black Sea.<BR />				</span>
+				</div>
+			</p>
+
+			<p><!-- start Length at First Maturity/Size/Weight/Age -->
+				<h1 class='slabel bottomBorder'>
+					Length at first maturity / Size / Weight / Age<br />				</h1>
+				<div class="smallSpace">
+				<span>
+					Maturity: L<sub>m</sub> <a href=../Reproduction/MaturityList.php?ID=203>13.6</a>&nbsp range ? - ? cm<BR /> Max length : 40.0 cm TL male/unsexed; (Ref. <A href='../references/FBRefSummary.php?ID=115876'>115876</A>); common length : 20.0 cm TL male/unsexed; (Ref. <A href='../references/FBRefSummary.php?ID=3397'>3397</A>); max. published weight: 455.00 g (Ref. <A href='../references/FBRefSummary.php?ID=115876'>115876</A>); max. reported age: 11 years (Ref. <A href='../references/FBRefSummary.php?ID=58974'>58974</A>)				</span>
+				</div>
+			</p>
+
+			<!-- start Morphology -->
+						<p>
+				<h1 class='slabel bottomBorder'>
+					Short description					<span class="addLinks">
+					<span class='slabel1 '><a href='../keys/ListIDKeys.php?ID=203&GenusName=Boops&SpeciesName=boops' alt='Identification keys for Boops boops' title='Identification keys for Boops boops' target='_blank'>Identification keys</a></span> | <span class='slabel1 '><a href='../physiology/MorphDataList.php?ID=203&GenusName=Boops&SpeciesName=boops' alt='Morphology for Boops boops' title='Morphology for Boops boops' target='_blank'>Morphology</a></span> | <span class='slabel1 '><a href='../physiology/MorphMetList.php?ID=203&GenusName=Boops&SpeciesName=boops' alt='Morphometrics for Boops boops' title='Morphometrics for Boops boops' target='_blank'>Morphometrics</a></span>					</span>
+				</h1>
+				<div class="smallSpace">
+				<span>
+					<a href=../glossary/Glossary.php?language=english&sc=is&q=dorsal%20fin>Dorsal</a> <a href=../glossary/Glossary.php?language=english&sc=is&q=spine>spines</a> (total): 13 - 15; <a href=../glossary/Glossary.php?language=english&sc=is&q=dorsal%20fin>Dorsal</a> <a href=../glossary/Glossary.php?language=english&sc=is&q=soft%20ray>soft rays</a> (total): 12 - 16; <a href=../glossary/Glossary.php?language=english&sc=is&q=anal%20fin>Anal</a> <a href=../glossary/Glossary.php?language=english&sc=is&q=spine>spines</a>: 3; <a href=../glossary/Glossary.php?language=english&sc=is&q=anal%20fin>Anal</a> <a href=../glossary/Glossary.php?language=english&sc=is&q=soft%20ray>soft rays</a>: 14 - 16. Body slender, with 3 - 5 weak, golden longitudinal stripes and a black spot at the pectoral fin base (Ref. <a href='../references/FBRefSummary.php?ID=35388'>35388</a>).<br>Body shape&nbsp;(<a href="#" onClick='window.open("/images/png/BodyShapes.png","bshape","height=551,width=409")'>shape guide</a>): fusiform / normal.				</span>
+				</div>
+			</p>
+			
+			<!-- Start Biology -->
+			<p>
+			<form action='/glossary/Glossary.php' method='get'>
+			<div class='sleft'>
+				<h1 class='slabel bottomBorder'>
+					Biology					<span class="floatRight">
+						<span class='uploads'>
+				&nbsp;&nbsp;&nbsp;
+				Glossary
+				<input  type='text' name='q' id='q' size='10' maxlength='25' />
+				</span>
+				<span class='submit slabel6'>
+				<input  type='submit' value='Search'> (e.g.  epibenthic)
+				</span>
+			<BR />					</span>
+				</h1>
+			</div>
+
+			</form>
+			<div class="smallSpace">
+			<span>
+				Found on the shelf or coastal pelagic on various bottoms (sand, mud, rocks and seaweeds).  Gregarious, ascending to the surface mainly at night.  Omnivorous, feeding mainly on crustaceans, also planktophagous.  Hermaphroditic, generally protogynous.  Also caught in pelagic trawls (Ref. <a href='../references/FBRefSummary.php?ID=9987'>9987</a>).  Utilized fresh and frozen; consumed pan-fried, broiled and baked (Ref. <a href='../references/FBRefSummary.php?ID=9987'>9987</a>).			</span>
+			</div>
+			</p>
+
+			<!-- start Reproduction -->
+			<p>
+				<h1 class='slabel bottomBorder'>
+					Life cycle and mating behavior					<span class ='addLinks'>
+					<span class='slabel1 '><a href='/Reproduction/MaturityList.php?ID=203&GenusName=Boops&SpeciesName=boops&fc=330' alt='Maturity for Boops boops' title='Maturity for Boops boops' target='_blank'>Maturity</a></span> | <span class='slabel1 '><a href='../Reproduction/FishReproSummary.php?ID=203&GenusName=Boops&SpeciesName=boops&fc=330&StockCode=217' alt='Reproduction for Boops boops' title='Reproduction for Boops boops' target='_blank'>Reproduction</a></span> | <span class='slabel1 '><a href='/Reproduction/SpawningList.php?ID=203&GenusName=Boops&SpeciesName=boops&fc=330&StockCode=217' alt='Spawning for Boops boops' title='Spawning for Boops boops' target='_blank'>Spawning</a></span> | <span class='slabel1 ' style='color:gray;'>Eggs</span> | <span class='slabel1 '><a href='/Reproduction/FecundityList.php?ID=203&GenusName=Boops&SpeciesName=boops&fc=330&StockCode=217' alt='Fecundity for Boops boops' title='Fecundity for Boops boops' target='_blank'>Fecundity</a></span> | <span class='slabel1 '><a href='../Reproduction/LarvaeInfoList.php?ID=203&GenusName=Boops&SpeciesName=boops&stockcode=217' alt='Larvae for Boops boops' title='Larvae for Boops boops' target='_blank'>Larvae</a></span>				</span>
+				</h1>
+				<div class="smallSpace">
+				<span>
+				Conflicting descriptions of the reproductive style of this species have been reported, Ref.  <a href='../references/FBRefSummary.php?ID=34225'>34225</a> describe this species as being a gonochorist (Ref. <a href='../references/FBRefSummary.php?ID=28504'>28504</a>).  Also Ref. <a href='../references/FBRefSummary.php?ID=32206'>32206</a>, <a href='../references/FBRefSummary.php?ID=103751'>103751</a>.				</span>
+				</div>
+			</p>
+
+
+
+			<p> <!-- Main Reference -->
+				<h1 class='slabel bottomBorder'>
+					Main reference  					<span class='slabel1 addLinks'>
+						<span class='slabel1 '><a href='https://www.fishbase.us/tools/upload-ref/start.php?speccode=203' alt='Upload your references for Boops boops' title='Upload your references for Boops boops' target='_blank'>Upload your references</a></span> | <span class='slabel1 '><a href='/references/SummaryRefList.php?ID=203&GenusName=Boops&SpeciesName=boops' alt='References for Boops boops' title='References for Boops boops' target='_blank'>References</a></span> | <span style="color:gray;">Coordinator</span> | <span class='slabel1 '><a href='/collaborators/CollaboratorsList.php?ID=203&Genus=Boops&Species=boops' alt='Collaborators for Boops boops' title='Collaborators for Boops boops' target='_blank'>Collaborators</a></span><BR />					</span>
+				</h1>
+				<div class="smallSpace">
+				<span>
+					<b>Bauchot, M.-L. and J.-C. Hureau</b>, 1990. Sparidae. p. 790-812. In J.C. Quero, J.C. Hureau, C. Karrer, A. Post and L. Saldanha (eds.) Check-list of the fishes of the eastern tropical Atlantic (CLOFETA). JNICT, Lisbon; SEI, Paris; and UNESCO, Paris. Vol. 2. (Ref. <A href='../references/FBRefSummary.php?ID=3688'>3688</A>)<BR />				</span>
+				</div>
+			</p>
+
+			<!-- Start IUCN redlist status -->
+			<p>
+							<div class='sleft sonehalf'>
+					<h1 class='slabel bottomBorder'>
+						IUCN Red List Status   (Ref. <A href='../references/FBRefSummary.php?ID=130435'>130435</A>: Version 2025-2 (Global))<BR />					</h1>
+					<div class="smallSpace">
+					<span>
+						<span class='box' style='background-color:#3cb371'>&nbsp;</span><span class=&quot;black&quot;>&nbsp;<a class=&quot;black&quot; href=https://www.iucnredlist.org/species/170251/1301787 target=&quot;_blank&quot;>Least Concern (LC)</a></span>&nbsp;; Date assessed: <span class='black'>14 August 2009</span>					</span>
+					</div><br>
+				</div>
+					<!-- CITES  -->
+			<div class=''>
+				<h1 class='slabel bottomBorder'>
+					CITES  <BR />
+				</h1>
+				<div class="smallSpace">
+				<span>
+					Not Evaluated				</span>
+				</div><br>
+			</div>
+			<!--Begin Mod 10/16/17 Shelumiel Ortiz-->
+			<!--CMS -->
+			<div class='sonehalf'>
+				<h1 class='slabel bottomBorder'>
+					CMS (Ref. <A href='../references/FBRefSummary.php?ID=116361'>116361</A>)<BR />				</h1>
+				<div class="smallSpace">
+				<span>
+					Not Evaluated				</span>
+				</div><br>
+			</div>
+			<!--End Mod 10/16/17 Shelumiel Ortiz-->
+
+			<!-- Threat to humans -->
+			<div class='rlalign sonehalf'>
+				<h1 class='slabel bottomBorder'>
+					Threat to humans  <BR />				</h1>
+				<div class="smallSpace">
+				<span>
+					<span class='box' style='background-color:#3cb371'>&nbsp;</span> Harmless				</span>
+				</div>
+			</div><br>
+			</p>
+			<br><br><br><br>
+			<!-- Start human uses-->
+			<p>
+				<h1 class='slabel bottomBorder'>
+					Human uses  				</h1>
+				<div class="smallSpace">
+				<span>
+					Fisheries: highly commercial; gamefish: yes; bait: usually				</span>
+				</div>
+
+				<div class="smallSpace">
+				<span>
+					FAO - Fisheries: <a target='_blank' href='https://www.fao.org/fishery/en/aqspecies/2385/en' title='FAO Species fact sheets' target='_blank'>species profile</a>, <a target='_blank' href='https://www.fao.org/fishery/statistics-query/en?dataset=capture&timeseries=capture_quantity' title='FAO Capture Production'>landings search</a>; Publication: <a href='http://www.fao.org/fishery/publications/query/Boops boops,Bogue*,Bugva*' title='FAO publications' target='_blank'>search</a>  | <a href='https://www.fishsource.org/fishbase_query?genus=Boops&specific_descriptor=boops' target='_blank' title='Information for Boops boops fisheries on FishSource'>FishSource</a> | <span class='slabel1'><a href='http://www.seaaroundus.org/data/#/taxa/600203' target='_blank'>Sea Around Us</a></span>				</span>
+				</div><br>
+			</p>
+			<!-- Start CITES -->
+						<!-- start More Information -->
+			<div id='ss-moreinfo-container'>
+				<p>
+					<h1 class='slabel bottomBorder'>
+						More information					</h1>
+					<div class="form-cont">
+						<div class="col-cont">
+							<div class="categ">
+								<span class="categ-title"> Trophic ecology </span><br>
+								<span class='slabel1 categlink'><a href='../TrophicEco/FoodItemsList.php?vstockcode=217&genus=Boops&species=boops' alt='Food items (preys) for Boops boops' title='Food items (preys) for Boops boops' target='_blank'>Food items (preys)</a></span><BR />								<span class='slabel1 categlink'><a href='/TrophicEco/DietCompoList.php?ID=203&GenusName=Boops&SpeciesName=boops&fc=330&StockCode=217' alt='Diet composition for Boops boops' title='Diet composition for Boops boops' target='_blank'>Diet composition</a></span><BR />								<span class='slabel1 categlink' style='color:gray;'>Food consumption</span><BR />								<span class='slabel1 categlink' style='color:gray;'>Food rations</span><BR />								<span class='slabel1 categlink'><a href='../TrophicEco/PredatorList.php?ID=203&GenusName=Boops&SpeciesName=boops' alt='Predators for Boops boops' title='Predators for Boops boops' target='_blank'>Predators</a></span><BR />							</div>
+							<div class="categ">
+								<span class="categ-title"> Ecology </span><br>
+								<span class='slabel1 categlink'><a href='../Ecology/FishEcologySummary.php?StockCode=217&GenusName=Boops&SpeciesName=boops' alt='Ecology for Boops boops' title='Ecology for Boops boops' target='_blank'>Ecology</a></span><BR />								<!-- <span class='slabel1 categlink' style='color:gray;'>
+									Home ranges
+								</span><br> -->
+							</div>
+							<div class="categ">
+								<span class="categ-title"> Population dynamics </span><br>
+								<span class='slabel1 categlink'><a href='/popdyn/PopGrowthList.php?ID=203&GenusName=Boops&SpeciesName=boops&fc=330' alt='Growth parameters for Boops boops' title='Growth parameters for Boops boops' target='_blank'>Growth parameters</a></span><BR />								<span class='slabel1 categlink'><a href='/popdyn/PopCharList.php?ID=203&GenusName=Boops&SpeciesName=boops&fc=330' alt='Max. ages / sizes for Boops boops' title='Max. ages / sizes for Boops boops' target='_blank'>Max. ages / sizes</a></span><BR />								<span class='slabel1 categlink'><a href='/popdyn/LWRelationshipList.php?ID=203&GenusName=Boops&SpeciesName=boops&fc=330' alt='Length-weight rel. for Boops boops' title='Length-weight rel. for Boops boops' target='_blank'>Length-weight rel.</a></span><BR />								<span class='slabel1 categlink'><a href='../popdyn/LLRelationshipList.php?ID=203&GenusName=Boops&SpeciesName=boops&fc=330' alt='Length-length rel. for Boops boops' title='Length-length rel. for Boops boops' target='_blank'>Length-length rel.</a></span><BR />								<span class='slabel1 categlink'><a href='../popdyn/LengthFreqList.php?ID=203' alt='Length-frequencies for Boops boops' title='Length-frequencies for Boops boops' target='_blank'>Length-frequencies</a></span><BR />								<span class='slabel1 categlink' style='color:gray;'>Mass conversion</span><BR />								<span class='slabel1 categlink' style='color:gray;'>Recruitment</span><BR />								<span class='slabel1 categlink'><a href='../Abundance/AbundanceList.php?ID=203&GenusName=Boops&SpeciesName=boops' alt='Abundance for Boops boops' title='Abundance for Boops boops' target='_blank'>Abundance</a></span><BR />							</div>
+						</div>
+						<div class="col-cont">
+							<div class="categ">
+								<span class="categ-title"> Life cycle </span><br>
+								<span class='slabel1 categlink'><a href='../Reproduction/FishReproSummary.php?ID=203&GenusName=Boops&SpeciesName=boops&fc=330&StockCode=217' alt='Reproduction for Boops boops' title='Reproduction for Boops boops' target='_blank'>Reproduction</a></span><BR />								<span class='slabel1 categlink'><a href='/Reproduction/MaturityList.php?ID=203&GenusName=Boops&SpeciesName=boops&fc=330' alt='Maturity for Boops boops' title='Maturity for Boops boops' target='_blank'>Maturity</a></span><BR />								<span class='slabel1 categlink'><a href='/Reproduction/MaturityGillsList.php?ID=203&GenusName=Boops&SpeciesName=boops&fc=330' alt='Maturity/Gills rel. for Boops boops' title='Maturity/Gills rel. for Boops boops' target='_blank'>Maturity/Gills rel.</a></span><BR />								<span class='slabel1 categlink'><a href='/Reproduction/FecundityList.php?ID=203&GenusName=Boops&SpeciesName=boops&fc=330&StockCode=217' alt='Fecundity for Boops boops' title='Fecundity for Boops boops' target='_blank'>Fecundity</a></span><BR />								<span class='slabel1 categlink'><a href='/Reproduction/SpawningList.php?ID=203&GenusName=Boops&SpeciesName=boops&fc=330&StockCode=217' alt='Spawning for Boops boops' title='Spawning for Boops boops' target='_blank'>Spawning</a></span><BR />								<span class='slabel1 categlink' style='color:gray;'>Spawning aggregations</span><BR />								<span class='slabel1 categlink' style='color:gray;'>Eggs</span><BR />								<span class='slabel1 categlink' style='color:gray;'>Egg development</span><BR />								<span class='slabel1 categlink'><a href='../Reproduction/LarvaeInfoList.php?ID=203&GenusName=Boops&SpeciesName=boops&stockcode=217' alt='Larvae for Boops boops' title='Larvae for Boops boops' target='_blank'>Larvae</a></span><BR />								<span class='slabel1 categlink' style='color:gray;'>Larval dynamics</span><BR />							</div>
+							<div class="categ">
+								<span class="categ-title"> Distribution </span><br>
+								<span class='slabel1 categlink'><a href='/country/CountryList.php?ID=203&GenusName=Boops&SpeciesName=boops' alt='Territories for Boops boops' title='Territories for Boops boops' target='_blank'>Territories</a></span><BR />								<span class='slabel1 categlink'><a href='../country/FaoAreaList.php?ID=203&GenusName=Boops&SpeciesName=boops&fc=330&StockCode=217&Scientific=Boops+boops' alt='FAO areas for Boops boops' title='FAO areas for Boops boops' target='_blank'>FAO areas</a></span><BR />								<span class='slabel1 categlink'><a href='../TrophicEco/EcosysList.php?ID=203&GenusName=Boops&SpeciesName=boops' alt='Ecosystems for Boops boops' title='Ecosystems for Boops boops' target='_blank'>Ecosystems</a></span><BR />								<span class='slabel1 categlink'><a href='../museum/OccurrencesList.php?genus=Boops&species=boops' alt='Occurrences for Boops boops' title='Occurrences for Boops boops' target='_blank'>Occurrences</a></span><BR />								<span class='slabel1 categlink' style='color:gray;'>Introductions</span><BR />								<span class='slabel1 categlink' style='color:gray;'>BRUVS - Videos</span><BR />							</div>
+						</div>
+						<div class="col-cont">
+							<div class="categ">
+								<span class="categ-title"> Anatomy </span><br>
+								<span class='slabel1 categlink' style='color:gray;'>Gill area</span><BR />								<span class='slabel1 categlink'><a href='../physiology/BrainsDataList.php?ID=203&GenusName=Boops&SpeciesName=boops&fc=330' alt='Brain for Boops boops' title='Brain for Boops boops' target='_blank'>Brain</a></span><BR />								<span class='slabel1 categlink' style='color:gray;'>Otolith</span><BR />							</div>
+							<div class="categ">
+								<span class="categ-title"> Physiology </span><br>
+								<span class='slabel1 categlink'><a href='../Aquaculture/ProcessingList.php?speccode=203&GenusName=Boops&SpeciesName=boops' alt='Body composition for Boops boops' title='Body composition for Boops boops' target='_blank'>Body composition</a></span><BR />								<span class='slabel1 categlink'><a href='../Nutrients/NutrientsList.php?speccode=203&GenusName=Boops&SpeciesName=boops' alt='Nutrients for Boops boops' title='Nutrients for Boops boops' target='_blank'>Nutrients</a></span><BR />								<span class='slabel1 categlink' style='color:gray;'>Oxygen consumption</span><BR />								<span class='slabel1 categlink' style='color:gray;'>Swimming type</span><BR />								<span class='slabel1 categlink' style='color:gray;'>Swimming speed</span><BR />								<span class='slabel1 categlink' style='color:gray;'>Visual pigments</span><BR />								<span class='slabel1 categlink' style='color:gray;'>Fish sound</span><BR />								<span class='slabel1 categlink' style='color:gray;'>Diseases & Parasites</span><BR />								<span class='slabel1 categlink' style='color:gray;'>Toxicity (LC50s)</span><BR />							</div>
+							<div class="categ">
+								<span class="categ-title"> Genetics </span><br>
+								<span class='slabel1 categlink'><a href='../Genetics/GenomeList.php?ID=203&GenusName=Boops&SpeciesName=boops' alt='Genome for Boops boops' title='Genome for Boops boops' target='_blank'>Genome</a></span><BR />								<span class='slabel1 categlink'><a href='../Genetics/FishGeneticsList.php?ID=203&GenusName=Boops&SpeciesName=boops' alt='Genetics for Boops boops' title='Genetics for Boops boops' target='_blank'>Genetics</a></span><BR />								<span class='slabel1 categlink' style='color:gray;'>Heterozygosity</span><BR />								<span class='slabel1 categlink' style='color:gray;'>Heritability</span><BR />								<span class='slabel1 categlink'><a href='/Genetics/GeneticDiversityList.php?ID=203' alt='Genetic Diversity for Boops boops' title='Genetic Diversity for Boops boops' target='_blank'>Genetic Diversity</a></span><BR />							</div>
+						</div>
+						<div class="col-cont">
+							<div class="categ">
+								<span class="categ-title"> Human related </span><br>
+								<span class='slabel1 categlink' style='color:gray;'>Aquaculture systems</span><BR />								<span class='slabel1 categlink' style='color:gray;'>Aquaculture profiles</span><BR />								<span class='slabel1 categlink' style='color:gray;'>Strains</span><BR />								<span class='slabel1 categlink' style='color:gray;'>Ciguatera cases</span><BR />								<span class='slabel1 categlink'><a href='../photos/SpeciesStampsList.php?speccode=203' alt='Stamps, coins, misc. for Boops boops' title='Stamps, coins, misc. for Boops boops' target='_blank'>Stamps, coins, misc.</a></span><BR />							</div>
+							<div class="categ">
+								<span class="categ-title"> Outreach </span><br>
+								<span class='slabel1 categlink'><a href='/collaborators/CollaboratorsList.php?ID=203&Genus=Boops&Species=boops' alt='Collaborators for Boops boops' title='Collaborators for Boops boops' target='_blank'>Collaborators</a></span><BR />							</div>
+							<div class="categ">
+								<span class="categ-title"> Taxonomy </span><br>
+								<span class='slabel1 categlink'><a href='/ComNames/CommonNamesList.php?ID=203&GenusName=Boops&SpeciesName=boops&StockCode=217' alt='Common names for Boops boops' title='Common names for Boops boops' target='_blank'>Common names</a></span><BR />								<span class='slabel1 categlink'><a href='../Nomenclature/SynonymsList.php?ID=203&SynCode=22849&GenusName=Boops&SpeciesName=boops' alt='Synonyms for Boops boops' title='Synonyms for Boops boops' target='_blank'>Synonyms</a></span><BR />								<span class='slabel1 categlink'><a href='../physiology/MorphDataList.php?ID=203&GenusName=Boops&SpeciesName=boops' alt='Morphology for Boops boops' title='Morphology for Boops boops' target='_blank'>Morphology</a></span><BR />								<span class='slabel1 categlink'><a href='../physiology/MorphMetList.php?ID=203&GenusName=Boops&SpeciesName=boops' alt='Morphometrics for Boops boops' title='Morphometrics for Boops boops' target='_blank'>Morphometrics</a></span><BR />								<span class='slabel1 categlink'><a href='../photos/ThumbnailsSummary.php?ID=203' alt='Pictures for Boops boops' title='Pictures for Boops boops' target='_blank'>Pictures</a></span><BR />							</div>
+							<div class="categ">
+								<span class="categ-title"> References </span><br>
+								<span class='slabel1 categlink'><a href='/references/SummaryRefList.php?ID=203&GenusName=Boops&SpeciesName=boops' alt='References for Boops boops' title='References for Boops boops' target='_blank'>References</a></span><BR />							</div>
+						</div>
+					</div>
+				</p>
+			</div>
+			<!-- start Tools -->
+			<p>
+				<h1 class='slabel bottomBorder fontSize10'>Tools<BR /></h1>
+				<div class="smallSpace">
+				<span>
+					<span class='slabel1 '><a href='../FBQuiz/QuizBiodiv_main.php?speccode=203' alt='Bio-Quiz for Boops boops' title='Bio-Quiz for Boops boops' target='_blank'>Bio-Quiz</a></span> | <span class='slabel1 '><a href='../FieldGuide/FieldGuideSummary.php?GenusName=Boops&SpeciesName=boops&pda=1&sps=' alt='E-book for Boops boops' title='E-book for Boops boops' target='_blank'>E-book</a></span> | <span class='slabel1 '><a href='../FieldGuide/FieldGuideSummary.php?GenusName=Boops&SpeciesName=boops&sps=&print=' alt='Field guide for Boops boops' title='Field guide for Boops boops' target='_blank'>Field guide</a></span> | <span class='slabel1 '><a href='../keys/ListIDKeys.php?ID=203&GenusName=Boops&SpeciesName=boops' alt='Identification keys for Boops boops' title='Identification keys for Boops boops' target='_blank'>Identification keys</a></span> | <span class='slabel1 '><a href='../report/LFAnalysis_step01.php?speccode=203' alt='Length-frequency wizard for Boops boops' title='Length-frequency wizard for Boops boops' target='_blank'>Length-frequency wizard</a></span> | <span class='slabel1 '><a href='/popdyn/KeyFactsSummary_1.php?ID=203&GenusName=Boops&SpeciesName=boops&vStockCode=217&fc=330' alt='Life-history tool for Boops boops' title='Life-history tool for Boops boops' target='_blank'>Life-history tool</a></span> | <span class='slabel1 '><a href='../map/OccurrenceMapList.php?genus=Boops&species=boops' alt='Point map for Boops boops' title='Point map for Boops boops' target='_blank'>Point map</a></span> | 						<!--a href="/tools/Classification/ClassificationTree.php?genus=Boops&species=boops#Boopsboops"> Classification Tree</a-->
+						<span class='slabel1 '><a href='http://www.fishbase.us/CatchMSY/intro.php?genus=Boops&species=boops' alt='Catch-MSY for Boops boops' title='Catch-MSY for Boops boops' target='_blank'>Catch-MSY</a></span> | 				</span>
+				</div>
+			</p>
+			<!-- start Special reports -->
+			<p>
+				<h1 class='slabel bottomBorder fontSize10'>Special reports<BR /> </h1>
+				<div class="smallSpace">
+				<span>
+					<span class='slabel1 '><a href='/Aquaculture/AquamaintList.php?speccode=203&fbx=&rde=' alt='Check for Aquarium maintenance for Boops boops' title='Check for Aquarium maintenance for Boops boops' target='_blank'>Check for Aquarium maintenance</a></span> | <span class='slabel1 '><a href='/summary/FactSheetList.php?speccode=203&src=1' alt='Check for Species Fact Sheets for Boops boops' title='Check for Species Fact Sheets for Boops boops' target='_blank'>Check for Species Fact Sheets</a></span> | <span class='slabel1 '><a href='/summary/FactSheetList.php?speccode=203&src=2' alt='Check for Aquaculture Fact Sheets for Boops boops' title='Check for Aquaculture Fact Sheets for Boops boops' target='_blank'>Check for Aquaculture Fact Sheets</a></span>				</span>
+				</div>
+			</p>
+			<!-- Start Download Zone / Download XML : Kit Elloran -->
+			<p>
+				<h1 class='slabel bottomBorder'>Download XML<BR /></h1>
+				<div class="smallSpace">
+				<span>
+					<span class='slabel1 '><a href='../webservice/summary/fb/showXML.php?identifier=FB-203&ProviderDbase=03' alt='Summary page for Boops boops' title='Summary page for Boops boops' target='_blank'>Summary page</a></span> | <span class='slabel1 '><a href='../webservice/Occurrence/PointData.php?Genus=Boops&Species=boops' alt='Point data for Boops boops' title='Point data for Boops boops' target='_blank'>Point data</a></span> | <span class='slabel1 '><a href='../webservice/comnames/ComNamesXML.php?Genus=Boops&Species=boops' alt='Common names for Boops boops' title='Common names for Boops boops' target='_blank'>Common names</a></span> | <span class='slabel1 '><a href='../webservice/photos/FishPicsList.php?Genus=Boops&Species=boops&type=' alt='Photos for Boops boops' title='Photos for Boops boops' target='_blank'>Photos</a></span>				</span>
+				</div>
+			</p>
+			<!-- start Internet Sources -->
+			<p>
+				<h1 class='slabel bottomBorder fontSize10'>
+					Internet sources<BR />				</h1>
+				<div class="smallSpace">
+				<span>
+					<a href='http://aforo.cmima.csic.es/relatedImages_en.jsp?&genus=Boops&species=boops' target='_blank'>AFORO (otoliths)</a> | <a href='http://aquaticcommons.org/cgi/search/archive/advanced?keywords=Boops+boops' target='_blank'>Aquatic Commons</a> | <span class='slabel1'><a href='http://www.biodiversitylibrary.org/search?SearchTerm=Boops+boops#/names' target='_blank'>BHL</a></span> | <span class='slabel1'>Cloffa</span> | <span class='slabel1'><a href='https://www.fishbase.us/FishWatcher/SpeciesURLList.php?speccode=203' target='_blank'>Websites from users</a></span> | <span class='slabel1'><a href='https://www.fishbase.us/FishWatcher/CollectionsList.php?speccode=203&what=Species' target='_blank'>Check FishWatcher</a></span> | <span class='slabel1'><a href='https://science-libraries.canada.ca/eng/search/?q=Boops+boops' target='_blank'>CISTI</a></span> | <a href='http://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp' target='_blank'>Catalog of Fishes</a>: <A href='http://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?genid=810' target='_blank'>genus</A>, <A href='http://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=19716' target='_blank'>species</A> | <span class='slabel1'><a href='http://www.discoverlife.org/20/q?search=Boops+boops&b=FB203' target='_blank'>DiscoverLife</a></span> | <a href="//doris.ffessm.fr/fiche2.asp?fiche_numero=2701" target="_blank">DORIS</a> | <span class='slabel1'><a href='#' onClick='javascript:document.forms.fn_ecotox.submit()' target='_blank'>ECOTOX</a></span> | FAO - Fisheries: <a target='_blank' href='https://www.fao.org/fishery/en/aqspecies/2385/en' title='FAO Species fact sheets' target='_blank'>species profile</a>, <a target='_blank' href='https://www.fao.org/fishery/statistics-query/en?dataset=capture&timeseries=capture_quantity' title='FAO Capture Production'>landings search</a>; Publication: <a href='http://www.fao.org/fishery/publications/query/Boops boops,Bogue*,Bugva*' title='FAO publications' target='_blank'>search</a>  | <span class='slabel1'>Faunafri</span> | <a href='http://www.fishipedia.fr/fr/poissons/boops-boops' target='_blank'>Fishipedia</a> | <span class='slabel1'><a href='https://fishtrace.jrc.ec.europa.eu/web/fishtrace/dataviz/dna' target='_blank'>Fishtrace</a></span> | <a href='http://www.globalbioticinteractions.org/?interactionType=interactsWith&sourceTaxon=FBC%3AFB%3ASpecCode%3A203' target='_blank'>GloBI</a> | <span class='slabel1'><a href='https://books.google.com/books?ie=UTF-8&q=%22Boops+boops%22 OR %22Bogue%22&btnG=Search' target='_blank'>Google Books</a></span> | <span class='slabel1'><a href='https://scholar.google.com/scholar?q=%22Boops+boops%22 OR %22Bogue%22&ie=UTF-8&oe=UTF-8&hl=en&btnG=Search' target='_blank'>Google Scholar</a></span> | <span class='slabel1'><a href='https://www.google.com/search?q=%22Boops+boops%22+%22Bogue%22&time=7&x=44&y=7' target='_blank'>Google</a></span> | IGFA World Record | <span class='slabel1'><a href='../topic/NatDBaseList.php?ID=203&fbGenus=Boops&fbSpecies=boops&LDB=' target='_blank'>National databases</a></span> | <span class='slabel1'><a href='https://www.onezoom.org/life/@Boops_boops' target='_blank'>OneZoom</a></span> | <span class='slabel1'><a href='https://tree.opentreeoflife.org/opentree/argus/opentree15.1@ott93302' target='_blank'>Open Tree of Life</a></span> | <a href='http://oto.biodiv.tw/eng/showmulti.php?sc=Boops+boops' target='_blank'>Otolith Atlas of Taiwan Fishes</a> | <span class='slabel1'><a href='../report/ShowAquariumList.php?speccode=203' target='_blank'>Public aquariums</a></span> | <span class='slabel1'><a href='https://www.ncbi.nlm.nih.gov/entrez/query.fcgi?CMD=search&DB=pubmed&term=Boops+boops' target='_blank'>PubMed</a></span> | Reef Life Survey | Socotra Atlas | <span class='slabel1'><a href='https://treebase.org/treebase-web/search/taxonSearch.html' target='_blank'>TreeBase</a></span> | <span class='slabel1'><a href='http://tolweb.org/tree?group=' target='_blank'>Tree of Life</a></span> | Wikipedia: <span class='slabel1'><a href='https://en.wikipedia.org/wiki/Special:Search?search=Boops+boops&go=Go' target='_blank'>Go</a></span>, <span class='slabel1'><a href='https://en.wikipedia.org/wiki/Special:Search?search=Boops+boops&fulltext=Search' target='_blank'>Search</a></span> |  | <span class='slabel1'><a href='http://www.organismnames.com/query.htm?q=Boops+boops&Submit.x=20&Submit.y=7&searchType=simple&so=a0' target='_blank'>Zoological Record</a></span>				</span>
+				</div>
+			</p>
+			<!-- Estimation -->
+			<p>
+				<h1 class='slabel bottomBorder'>
+					Estimates based on models				</h1>
+
+				<table id="estimates_model">
+					<tr class="em_row">
+						<td class="emlabel">
+							Phylogenetic diversity index <br>(Ref. <a href='../references/FBRefSummary.php?ID=82804' target='_blank'>82804</a>)						</td>
+						<td class="emvalue">
+							PD<sub>50</sub> = 0.7500&nbsp;[Uniqueness, from 0.5 = low to 2.0 = high].						</td>
+					</tr>
+										<tr class="em_row">
+						<td class="emlabel">
+							Bayesian length-weight
+						</td>
+						<td class="emvalue">
+							a=0.00977 (0.00896 - 0.01066), b=3.01 (2.99 - 3.03), in cm total length, based on LWR estimates for this species (Ref. <A href='../references/FBRefSummary.php?ID=93245'>93245</A>).						</td>
+					</tr>
+										<tr class="em_row">
+						<td class="emlabel">
+							Trophic level  <br>(Ref. <a 	href='../manual/English/fishbasetrophic_ecology00002692.htm'>69278</a>)						</td>
+						<td class="emvalue">
+							2.8 &nbsp; &plusmn;0.0 se; based on diet studies.						</td>
+					</tr>
+										<tr class="em_row">
+						<td class="emlabel">
+							Generation time						</td>
+						<td class="emvalue">
+							5.0 (4.5 - 6.1) years. Estimated as median ln(3)/K based on 28<a href='/popdyn/PopGrowthList.php?ID=203&fc=330'> growth studies.</a>						</td>
+					</tr>
+															<tr class="em_row">
+						<td class="emlabel">
+							Resilience <br>(Ref. <a href='../references/FBRefSummary.php?ID=120179' target='_blank'>120179</a>)						</td>
+						<td class="emvalue">
+							Medium, minimum population doubling time 1.4 - 4.4 years (K=0.16-0.4; tm=1-2; Fec=395,000).						</td>
+					</tr>
+															<tr class="em_row">
+						<td class="emlabel">
+							Rate of population increase						</td>
+						<td class="emvalue">
+							 Prior r = 0.59, 95% CL = 0.39 - 0.88, Based on 3 full stock assessments.						</td>
+					</tr>
+															<tr class="em_row">
+						<td class="emlabel">
+						Fishing Vulnerability<br>(Ref. <A href='../references/FBRefSummary.php?ID=59153'>59153</A>)						</td>
+						<td class="emvalue">
+						Moderate vulnerability (35 of 100). <a class='info' title='<div class="legend">
+	<div class="categ"><b>Legend</b></div>
+		<div class="item"><span class="range">&nbsp;0 &lt; value &le; 25</span>: Low vulnerability</div>
+		<div class="item"><span class="range">25 &lt; value &le; 35</span>: Low to moderate vulnerability</div>
+		<div class="item"><span class="range">35 &lt; value &le; 45</span>: Moderate vulnerability</div>
+		<div class="item"><span class="range">45 &lt; value &le; 55</span>: Moderate to high vulnerability</div>
+		<div class="item"><span class="range">55 &lt; value &le; 65</span>: High vulnerability</div>
+		<div class="item"><span class="range">65 &lt; value &le; 75</span>: High to very high vulnerability</div>
+		<div class="item"><span class="range">&emsp;&emsp;&emsp;&emsp;&emsp;value &gt; 75</span>: Very high vulnerability</div>
+	</div>'>&#128712;</a>						</td>
+					</tr>
+															<tr class="em_row">
+						<td class="emlabel">
+							Climate Vulnerability<br>(Ref. <A href='../references/FBRefSummary.php?ID=125649'>125649</A>)						</td>
+						<td class="emvalue">
+							Low vulnerability (6 of 100). <a class='info' title='<div class="legend">
+	<div class="categ"><b>Legend</b></div>
+		<div class="item"><span class="range">&nbsp;0 &lt; value &le; 25</span>: Low vulnerability</div>
+		<div class="item"><span class="range">25 &lt; value &le; 35</span>: Low to moderate vulnerability</div>
+		<div class="item"><span class="range">35 &lt; value &le; 45</span>: Moderate vulnerability</div>
+		<div class="item"><span class="range">45 &lt; value &le; 55</span>: Moderate to high vulnerability</div>
+		<div class="item"><span class="range">55 &lt; value &le; 65</span>: High vulnerability</div>
+		<div class="item"><span class="range">65 &lt; value &le; 75</span>: High to very high vulnerability</div>
+		<div class="item"><span class="range">&emsp;&emsp;&emsp;&emsp;&emsp;value &gt; 75</span>: Very high vulnerability</div>
+	</div>'>&#128712;</a>						</td>
+					</tr>
+															<tr class="em_row">
+						<td class="emlabel">
+						Price category<br>(Ref. <A href='../references/FBRefSummary.php?ID=80766'>80766</A>)						</td>
+						<td class="emvalue">
+							<span id="pricecateg">
+								<a href="#price" onclick="getDetails('../includes/ajax/price.js.php?id=203', 'pricecateg'); return false;">
+								High</a></span>.
+						</td>
+					</tr>
+															<tr class="em_row">
+						<td class="emlabel">
+							Nutrients<br>(Ref. <A href='../references/FBRefSummary.php?ID=124155'>124155</A>)						</td>
+						<td class="emvalue">
+							Calcium = 76 [25, 186] mg/100g; Iron = 4.98 [1.39, 12.01] mg/100g; Protein = 18.5 [17.1, 20.0] %; Omega3 = 0.382 [0.240, 0.638] g/100g; Selenium = 31.9 [14.2, 70.3] μg/100g; VitaminA = 19.7 [5.2, 70.7] μg/100g; Zinc = 3.26 [0.90, 6.11] mg/100g (wet weight); based on <a href='../Nutrients/NutrientsList.php?speccode=203&GenusName=Boops&SpeciesName=boops'>nutrient studies.</a>						</td>
+					</tr>
+									</table>
+			</p>
+		</div> <!-- Main Content -->
+
+		<!-- Footer -->
+		<div id="ss-footer">
+			<!-- [START] For GDPR compliance, modified by VCAgbay 03/2022 -->
+						<!-- [END] For GDPR compliance, modified by VCAgbay 03/2022 -->
+			<!--
+			<div class='ss-moreinfo'>
+				<fb:like href="https://www.fishbase.us/summary/" send="true" layout="button_count" width="400" show_faces="true" ref="bottom_sspage"></fb:like>
+			</div>
+			-->
+			<!--- Random Species --->
+			<hr>
+			<div class='slabel7 calign'>
+				<a href='/summary/RandomSpecies.php'>Random Species</a>			</div>
+
+			<div class="sfooter">
+						<div class="onethird lalign"><a href="/search.php">Back to Search</a></div>
+						<div class="onethird calign">
+	<form name='mailx' method='post' action='https://fishbase.ca/mail/MailForm.php'>
+		<input type='hidden' name='code' value='5'>
+		<input type='hidden' name='pagefrom' value='http://www.fishbase.se/summary/Boops-boops.html - Stockholm, Sweden'>
+		<a href='javascript:document.mailx.submit()'>Comments & Corrections</a>
+	</form>
+	</div>
+						<div class="onethird ralign"><a href="#">Back to Top</a></div>
+					</div>
+			<div class="sleft slabel7 ss-clearboth" style="display:none">
+				<BR />Accessed through: <b>Not available</b><div class='sleft'>
+								<span class='sleft slabel7'>FishBase mirror site : <strong>Stockholm, Sweden</strong></span>
+							</div>Page last modified by : <a href="/collaborators/CollaboratorSummary.php?id=321">mrius-barile</a> - 20 July 2016<FORM name='fn_ecotox' target='_blank' action='https://cfpub.epa.gov/ecotox/quick_query.htm' method='post' style='visibility : hidden;'>
+		<input type='hidden'name='rbSpecSearchKing' value='ANIMAL'>
+		<input type='hidden' name='txAdvancedSpecEntries' value='Boops boops'>
+		<input type='hidden' name='rbSpecSearchGroup' value='SCIENTIFICNAME'>
+		<input type='hidden' name='rbSpecSearchType' value='CONTAINS'>
+		</FORM><span class='slabel7' >Total processing time for the page : 0.0624 seconds</span>			</div>
+		</div>
+	</div> <!--- close ss-container -->
+	</body>
+</html>

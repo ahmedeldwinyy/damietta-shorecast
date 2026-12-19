@@ -1,0 +1,721 @@
+
+
+    <!-- Display Cookie Consent Banner -->
+    <link rel="stylesheet" type="text/css" href="/css/cookie-consent.css">
+
+    <div id="cookie-consent-container" style="display:none;">
+        <div id="cookie-consent-banner">
+            <div class="cookie-consent-banner-item">
+                <p>
+                   This website uses cookies to enhance your browsing experience and ensure the functionality of our site. For more detailed information about the types of cookies we use and how we protect your privacy, please visit our <a href='../cookieMoreinfo.php' target='_blank'>Privacy Information</a> page.
+                </p>
+            </div>
+            <div class="cookie-consent-banner-item">
+                <button id="accept-all">Accept All</button>
+                <button id="accept-necessary">Accept Necessary Cookies Only</button>
+                <button id="cookie-settings">Cookie Settings</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Overlay -->
+    <div id="overlay"></div>
+
+    <!-- Cookie Settings Dialog -->
+    <div id="cookie-settings-dialog">
+        <span id="close-dialog">&times;</span>
+        <h3>Cookie Settings</h3>
+        <p>This website uses different types of cookies to enhance your experience. Please select your preferences below:</p>
+
+        <label>
+           <div class="cookie-categ">
+                <span>Strictly Necessary</span>
+                <label class="switch">
+
+                    <input type="checkbox" id="necessary-toggle" checked disabled>
+                    <span class="slider"></span>
+                </label>
+            </div>
+            <p>
+                These cookies are essential for the website to function properly. They include session cookies, which help maintain your session while you navigate the site, as well as cookies that remember your language preferences and other essential functionalities. Without these cookies, certain features of the website cannot be provided.
+            </p>
+        </label>
+
+        <label>
+            <div class="cookie-categ">
+                <span>Performance</span>
+                <label class="switch">
+                    <input type="checkbox" id="performance-toggle">
+                    <span class="slider"></span>
+                </label>
+            </div>
+            <p>
+                These cookies help us understand how visitors interact with our website by collecting and reporting information anonymously. For example, we use Google Analytics to generate web statistics, which helps us improve our website's performance and user experience. These cookies may track information such as the pages visited, time spent on the site, and any errors encountered.
+            </p>
+        </label>
+
+        <button id="save-close">Save and Close</button>
+    </div>
+    <script src='/libs/jquery/scripts/cookie.js'></script>
+<!DOCTYPE html>
+<html xmlns="https://www.w3.org/1999/xhtml" xml:lang="en" lang="en" xmlns:fb="http://ogp.me/ns/fb#">
+
+<head>
+	<meta property="og:title" content="Anguilla anguilla summary page" />
+	<meta property="og:type" content="website" />
+	<meta property="og:url" content="https://www.fishbase.us/summary/Anguilla-anguilla.html" />
+	<meta property="og:image" content="https://www.fishbase.us/images/thumbnails/jpg/tn_Anang_u6.jpg" />
+	<meta property="og:site_name" content="FishBase" />
+	<meta property="fb:app_id" content="149230358545215" />
+
+	<meta charset="utf-8">
+	<meta name='keywords' content="Anguilla anguilla, European eel, , Freshwater eels, gamefish , maturity">
+	<title>Anguilla anguilla,  European eel  : fisheries, aquaculture, gamefish</title>
+	<link rel="stylesheet" href="/fishbase.css" type="text/css">
+	<link rel="stylesheet" href="/css/speciessummary_layout.css" type="text/css">
+
+	<link rel="stylesheet" href="/css/spsum.css" type="text/css">
+	<link href="/libs/jquery/css/jquery-ui-custom.css" rel="stylesheet" type="text/css"/>
+	<script language="javascript" src="/includes/ajax/ajax.js"></script>
+	<script type="text/javascript" src="/libs/jquery/jquery.js"></script>
+	<script src='/libs/jquery/jquery-ui-min.js'></script>
+	<script src='/libs/jquery/scripts/speciessummary.js'></script>
+	<script src="/jquery/ImageAspectRatio.js"></script>
+	<!--
+	<script>
+	  window.fbAsyncInit = function() {
+		FB.init({
+		  appId      : '149230358545215', // App ID
+		  channelUrl : 'https://www.fishbase.us/channel.php', // Channel File
+		  status     : true, // check login status
+		  cookie     : true, // enable cookies to allow the server to access the session
+		  xfbml      : true  // parse XFBML
+		});
+		// Track likes in google analytics
+		FB.Event.subscribe('edge.create', function(targetUrl) {
+			_gaq.push(['_trackSocial', 'facebook', 'like', targetUrl]);
+		});
+		// Track unlikes in google analytics
+		FB.Event.subscribe('edge.remove', function(targetUrl) {
+		  _gaq.push(['_trackSocial', 'facebook', 'unlike', targetUrl]);
+		});
+		// Track Share in google analytics
+		FB.Event.subscribe('message.send', function(targetUrl) {
+		  _gaq.push(['_trackSocial', 'facebook', 'send', targetUrl]);
+		});
+		// Additional initialization code here
+	  };
+
+	  // Load the SDK Asynchronously
+	  (function(d){
+		 var js, id = 'facebook-jssdk', ref = d.getElementsByTagName('script')[0];
+		 if (d.getElementById(id)) {return;}
+		 js = d.createElement('script'); js.id = id; js.async = true;
+		 js.src = "//connect.facebook.net/en_US/all.js";
+		 ref.parentNode.insertBefore(js, ref);
+	   }(document));
+	</script>
+
+	<script>(function(d, s, id) {
+	  var js, fjs = d.getElementsByTagName(s)[0];
+	  if (d.getElementById(id)) return;
+	  js = d.createElement(s); js.id = id;
+	  js.src = "//connect.facebook.net/en_US/all.js#xfbml=1&appId=149230358545215";
+	  fjs.parentNode.insertBefore(js, fjs);
+	}(document, 'script', 'facebook-jssdk'));</script>
+	-->
+	</head>
+
+<body>
+	<!-- AD section -->
+	<div id="ss-ad">
+			</div>
+
+	<div id="ss-container">
+		<!-- Search Box -->
+		<div id="search-box" title="Search FishBase" style="display:none">
+			<p>Common name (e.g. trout)</p>
+			<form name="fn_comnames" action="/ComNames/CommonNameSearchList.php" method="post">
+				<input type="hidden" name="crit1_fieldname" value="COMNAMES.ComName">
+				<input type="hidden" name="lang" value="English">
+				<input type="hidden" name="resultPage" value="1" />
+				<input type="hidden" name="crit1_fieldtype" value="CHAR">
+
+				<select name="crit1_operator" size="1">
+					<option value="CONTAINS">contains</option>
+					<option value="BEGINS_WITH">begins with</option>
+					<option value="BEGINS_WITH">begins with</option>
+					<option value="ENDS_WITH">ends with</option>
+					<option value="EQUAL" selected>is</option>
+				</select>
+				<input type="text" name="CommonName" id="CommonName" value=""/>
+				<input type="submit" value="search" />
+			</form>
+
+			<p>Genus + Species (e.g. Gadus morhua)</p>
+			<form name="fn_genspec" action="/Nomenclature/ScientificNameSearchList.php?" method="post">
+				<input name="gs" id="gs" size="35" value=""/>
+				<input type="hidden" name="group" value="summary" />
+				<input type="submit" value="search"/>
+			</form>
+		</div>
+		<!-- Top Menu -->
+		<div id="ss-topmenu" class="slabel7">
+			<!-- <fb:like href="https://www.fishbase.us/summary/Anguilla-anguilla.html" layout="button_count" width="50" ref="top_sspage"></fb:like> -->
+			<!-- Begin Mod 03/15/17 Shelumiel Ortiz
+			<a href='https://fishbase.us/donate/donate.php'  ><img src='/images/gifs/DonateButton.gif' width='90' alt=''></a>
+			End Mod 03/15/17 Shelumiel Ortiz -->
+			<div>
+				
+		<div id='ss-heading'>
+		<div class='logo'>
+		<a href='/search.php'>
+			<img src='/images/png/fb3.png' alt='Back to search' title='Go back to Search page'>
+		</a>
+		</div>
+		<nav>
+		<ul class='menu-list'>
+			<li class='menu-item'>
+				<a href='#' title='About this page' style='min-height: 23px;'>About this page <span class='arrow'>▾</span></a>
+				<ul class='submenu'>
+					<li><a href='/manual/English/fishbasethe_SPECIES_table.htm' title='More Info on species'>More Info</a></li>
+					<li><a href='/manual/French/FishBaseNomenclature.htm#00358710' title='Plus d info'>Plus d'info</a></li>
+					<li><a href='/manual/Portuguese/Nomenclature.htm#The_Species_table' title='Mais info'>Mais info</a></li>
+				</ul>
+			</li>
+			<li class='menu-item'>
+				<a href='#' title='Languages' style='min-height: 23px;'>Languages <span class='arrow'>▾</span></a>
+				<ul class='submenu'>
+					<li><a href='/summary/SpeciesSummary.php?id=35&lang=arabic' title='Arabic'>Arabic</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=35&lang=bahasa' title='Bahasa Malay/Indonesian'>Bahasa Malay/Indonesian</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=35&lang=bangla' title='Bangla'>Bangla</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=35&lang=scchinese' title='Simplified Chinese'>Chinese(Si)</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=35&lang=chinese' title='Traditional Chinese'>Chinese(Tr)</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=35&lang=german' title='German'>Deutsch</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=35&lang=English' title='English'>English</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=35&lang=spanish' title='Spanish'>Español</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=35&lang=farsi' title='Farsi'>Farsi</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=35&lang=french' title='French'>Français</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=35&lang=greek' title='Greek'>Greek</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=35&lang=hindi' title='Hindi'>Hindi</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=35&lang=italian' title='Italian'>Italiano</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=35&lang=japanese' title='Japanese'>Japanese</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=35&lang=laos' title='Lao'>Lao</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=35&lang=dutch' title='Dutch'>Nederlands</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=35&lang=portuguese' title='Portuguese-Brasil'>Português(Br)</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=35&lang=portuguese_po' title='Portuguese-Portugal'>Português(Pt)</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=35&lang=russian' title='Russian'>Russian</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=35&lang=swedish' title='Swedish'>Swedish</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=35&lang=thai' title='Thai'>Thai</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=35&lang=vietnamese' title='Vietnamese'>Vietnamese</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=35&lang=myanmar' title='Myanmar'>Myanmar</a></li>
+				</ul>
+			</li>
+			<li class='menu-item'>
+				<a href='#' title='Send us a Feedback' style='min-height: 23px;'>User feedbacks <span class='arrow'>▾</span></a>
+				<ul class='submenu'>
+					<li><a href='javascript:document.mailx.submit()' title='Send us your Comments & Corrections'>Comments & Corrections&emsp13;</a></li>
+					<li><a href='../facebooklinks.php' title='Explore our community support' target='_blank'>Facebook</a></li>
+				</ul>
+			</li>
+			<li class='menu-item'>
+				<a href='../summary/citation.php' title='How to cite FishBase' style='min-height: 23px;'>Citation</a>
+			</li>
+			<li class='menu-item'>
+				<a href='#' title='Uploads Anguilla anguilla' style='min-height: 23px;'>Uploads <span class='arrow'>▾</span></a>
+				<ul class='submenu'>
+					<li><a href='https://www.fishbase.us/FishWatcher/url_addform.php?speccode=35' title='Attach your web site to this page'>Attach website</a></li>
+					<li><a href='https://www.fishbase.us/tools/UploadPhoto/start.php?speccode=35' title='Upload photo -  Anguilla anguilla'>Upload photo</a></li>
+					<li><a href='/tools/UploadVideo/start_info.php?speccode=35' title='Upload video - Anguilla anguilla'>Upload video</a></li>
+					<li><a href='https://www.fishbase.us/tools/upload-ref/start.php?speccode=35'>Upload references&emsp13;</a></li>
+					<li><a href='https://www.fishbase.us/FishWatcher/checkpassword.php?Genus=Anguilla&Species=anguilla&vtable=contribution_a'>Fish Watcher</a></li>
+				</ul>
+			</li>
+			<li class='menu-item'>
+				<a fref='#' title='Restricted - Anguilla anguilla' style='min-height: 23px;'>Related species <span class='arrow'>▾</span></a>
+				<ul class='submenu'><li><a style = 'width:148px;' href='/summary/SpeciesSummary.php?genusname=Conger&speciesname=conger' title='Similar species of Anguilla anguilla'><i>Conger conger</i></a></li>
+					<li><a style = 'width:148px;' href='../identification/SpeciesList.php?genus=Anguilla' title='Species in Anguilla'>Species in <i>Anguilla</i></a></li>
+					<li><a style = 'width:148px;' href='/identification/SpeciesList.php?famcode=49&areacode=&spines=&fins=' title='Species in Anguillidae'>Species in <i>Anguillidae</a></i></li>
+				<li style='background: #02CDE5; text-align:center;'>- Classification -</li>
+						<li><a style = 'width:148px;' href='/summary/FamilySummary.php?ID=49' class='sciname' title='Family'>Anguillidae</a></li>
+						<li><a style = 'width:148px;' href='/summary/OrdersSummary.php?order=Anguilliformes' class='sciname' title='Order'>Anguilliformes</a></li>
+						<li><a style = 'width:148px; color:#D9D9D9;' href='#' class='sciname' title='Class'>Teleostei</a></li>
+						<li><a style = 'width:148px; color:#D9D9D9;' href='#' class='sciname' title='Phylum'>Chordata</a></li>
+						<li><a style = 'width:148px; color:#D9D9D9;' href='#' class='sciname' title='Kingdom'>Animalia</a></li>
+				</ul>
+			</li>
+		</ul>
+	</nav>
+	<div class='logo'>
+		<a id='search-button' href='#'>
+		<img src='/images/png/search-logo-new.png' alt='Search' title='Search names'>
+		</a>
+	</div>
+	<div  class='logo'>
+		<a href='https://www.facebook.com/FishBaseProject/' target='_blank'>
+			<img src='/images/png/search-fb.png' height='35' border='0'/>
+		</a>
+	</div>
+	<div  class='logo'>
+		<a href='/donate/donate.php'><img src='/images/gifs/DonateButton.gif' width='90' alt=''></a>
+	</div>
+	</div>			</div>
+		</div>
+
+		<!-- Sci name, Author, FBname section -->
+		<div id="ss-sciname">
+			<h1>
+				<span class='sciname'><b><a href='http://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?genid=9279' alt='Catalog of Fishes - Genera' title='Catalog of Fishes - Genera' target='_blank'>Anguilla</a></b></span> <span class='sciname'><b><a href='http://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=57810' alt='Catalog of Fishes - Species' title='Catalog of Fishes - Species' target='_blank'>anguilla</a></b></span> (<span class='sheader6 noLinkDesign'><a href='http://en.wikipedia.org/wiki/Carl_Linnaeus' alt='Wiki' title='Wiki' target='_blank'>Linnaeus</a></span>, <span class='sheader6 noLinkDesign'><a href='http://researcharchive.calacademy.org/research/ichthyology/catalog/getref.asp?id=2787' alt='Catalog of Fishes - References' title='Catalog of Fishes - References' target='_blank'>1758</a></span>)			</h1>
+			<span class='sheader2'>
+				European eel			</span>
+		</div>
+		<!-- Map and photo container -->
+
+		
+		<div id="ss-photomap-container">
+							<!-- Aquamaps -->
+				<div id="ss-map">
+					Add your observation in <a href='https://www.fishbase.us/FishWatcher/checkpassword.php?Genus=Anguilla&Species=anguilla&vtable=contribution_a'>Fish Watcher</a><div class="aquamaps"><center>
+<table border='1' cellpadding='2' cellspacing='0' style='font-size : xx-small; font-family : Arial;' width = '350'>
+	<tr>
+		<td align='center'>
+<a href='#' onmouseover='javascript:document.getElementById(&quot;pix&quot;).src=&quot;/images/aquamaps/native/pic_Fis-22711.jpg&quot;'>
+Native range</a> |
+	<a href='#' onmouseover='javascript:document.getElementById(&quot;pix&quot;).src=&quot;/images/aquamaps/suitable/pic_Fis-22711.jpg&quot;'>
+	All suitable habitat</a> |
+	<a href='#' onmouseover='javascript:document.getElementById(&quot;pix&quot;).src=&quot;/images/aquamaps/pointmap/pic_Fis-22711.jpg&quot;'>
+	Point map</a> |
+	<a href='#' onmouseover='javascript:document.getElementById(&quot;pix&quot;).src=&quot;/images/aquamaps/2050/pic_Fis-22711.jpg&quot;'>
+	Year 2050</a></td>
+	</tr>
+	<tr>
+		<td align='center'>
+			<a target='am_Fis-22711' href='//www.aquamaps.org/preMap.php?cache=1&SpecID=Fis-22711'>
+				<img id='pix' src='/images/aquamaps/native/pic_Fis-22711.jpg' alt=''>
+			</a>
+		</td>
+	</tr>
+	<tr>
+		<td align='center' style='font-size : xx-small;'>This map was computer-generated and has not yet been reviewed.</td>
+	</tr>
+	<tr>
+		<td align='center' style='font-size : xx-small;'><font style='font-family : Arial;'>
+		<a target='fb_Fis-22711' href='http:///summary/SpeciesSummary.php?genusname=Anguilla&speciesname=anguilla'><i>Anguilla anguilla</i></a>
+		&nbsp;
+		<a target='am_org' href='http://www.aquamaps.org'>AquaMaps</a>
+		&nbsp;
+		Data sources: 	<a target='gbif_Fis-22711' href='http://data.gbif.org/occurrences/searchProviders.htm?c[0].s=0&c[0].p=0&c[0].o=Anguilla anguilla&c[1].s=28&c[1].p=0&c[1].o=0'>GBIF</a>
+						<a target='obis_Fis-22711' href='http://www.iobis.org/OBISWEB/ObisControllerServlet?category=all&names=data&tableName=0&searchName=126281&x=51&y=9'>OBIS</a>
+		</font></td>
+	</tr>
+</table></center></div>				</div>
+
+						<!-- Species Photo -->
+						<div id="ss-photo">
+				<span>
+					Upload your <a href='https://www.fishbase.us/tools/UploadPhoto/start.php?speccode=35'>photos</a>&nbsp;and&nbsp;<a href='/tools/UploadVideo/start_info.php?speccode=35'>videos</a><BR />				</span>
+				<span class="slabel8">
+				<a href='../photos/ThumbnailsSummary.php?ID=35'>Pictures</a> | <a href='/videos/SpeciesVideos.php?speccode=35'>
+					Videos |</a> <a href='../photos/SpeciesStampsList.php?speccode=35'>Stamps, coins, misc.</a> | <a href='https://www.google.com/images?hl=en&q=Anguilla+anguilla&btnG=Search+Images&gbv=2'>Google image</a><div><a style='text-decoration:none;' href='/photos/ThumbnailsSummary.php?ID=35'><img style='margin-top: 0; margin-bottom: 0;' name='prefimage' src='/images/thumbnails/jpg/tn_Anang_u6.jpg' title ='Image of Anguilla anguilla (European eel)' alt='Image of Anguilla anguilla (European eel)' border='0' ></a></div><span class='sciname slabel8'>Anguilla anguilla</span><br/><span class='slabelPicAuthor' >
+					Picture by 
+					<a href='/collaborators/CollaboratorSummary.php?ID=879'>
+					V. Tachos & D. Bobori</a><br />
+					</span><!--<script src="/libs/jquery/jquery.js"></script>-->
+<link rel="stylesheet" href="/css/swipeslider.css">
+<script src="/libs/jquery/swipeslider/swipeslider.min.js"></script>
+<script>
+$(window).load(function() {
+	if($("#ss-photo-full").length > 0){			//the photo is full width
+		$('#image-slider').swipeslider({sliderHeight:'27%', autoPlayTimeout: 8000});
+	}else{
+		$('#image-slider').swipeslider({sliderHeight:'52%', autoPlayTimeout: 8000});
+	}
+});
+</script>
+<style>
+.swipslider{
+	max-width: 310px;
+	margin:	auto;
+}
+
+</style>					<!--<span class='sciname'>
+											</span>
+					<br/>
+					<span class="slabel8">
+											</span>-->
+				</span>
+			</div> <!-- ss-photo -->
+		</div> <!-- ss-photomap-container -->
+
+		<!-- Main Content -->
+		<div id="ss-main">
+			<p> <!-- CLASSIFICATION / NAMES -->
+			<h1 class='slabel sleft bottomBorder'>
+				Classification / Names  				<span class="addLinks"> <!-- not bold -->
+				<span class='slabel1 '><a href='/ComNames/CommonNamesList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla&StockCode=45' alt='Common names for Anguilla anguilla' title='Common names for Anguilla anguilla' target='_blank'>Common names</a></span> | <span class='slabel1 '><a href='../Nomenclature/SynonymsList.php?ID=35&SynCode=22711&GenusName=Anguilla&SpeciesName=anguilla' alt='Synonyms for Anguilla anguilla' title='Synonyms for Anguilla anguilla' target='_blank'>Synonyms</a></span> | Catalog of Fishes(<A href='http://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?genid=9279' target='_blank'>genus</A>, <A href='http://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=57810' target='_blank'>species</A>) | <span class='slabel1'><a href='http://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=161128' target='_blank'>ITIS</a></span> | <span class='slabel1'><a href='http://www.catalogueoflife.org/col/search/all/key/Anguilla+anguilla/match/1' target='_blank'>CoL</a></span> | <a href='http://www.marinespecies.org/aphia.php?p=taxdetails&id=126281' target='_blank'>WoRMS</a> | <span class='slabel1 '><a href='http://www.cloffa.ird.fr/table/taxon2/?idfishbase=35' alt='Cloffa for Anguilla anguilla' title='Cloffa for Anguilla anguilla' target='_blank'>Cloffa</a></span>				</span>
+			</h1>
+				<div class="smallSpace">
+				Teleostei (teleosts) > <span class='slabel1 '><a href='/summary/OrdersSummary.php?order=Anguilliformes' alt='Anguilliformes for Anguilla anguilla' title='Anguilliformes for Anguilla anguilla' target='_blank'>Anguilliformes</a></span> (Eels and morays) > <span class='slabel1 '><a href='/summary/FamilySummary.php?ID=49' alt='Anguillidae for Anguilla anguilla' title='Anguillidae for Anguilla anguilla' target='_blank'>Anguillidae</a></span> (Freshwater eels)<br/>						<span>
+							<!-- [START] 02/2022 Mirror Update, incorporated ETYFish in etymology by VCAgbay -->
+							Etymology: <span style="font-style: italic;">Anguilla:</span> <span>Latin, anguilla, .-ae = eel (Ref. <a href='/references/FBRefSummary.php?ID=45335' target='_blank'>45335</a>)</span>.<br>More on author: <span class='slabel1'><a href='http://en.wikipedia.org/wiki/Carl_Linnaeus' alt='Wiki' title='Wiki' target='_blank'>Linnaeus</a></span>.						</span>
+					</div>
+			</p>
+			
+			<!-- start Environment / Climate / Range -->
+			<p>
+				<h1 class='slabel bottomBorder'>
+					Environment: milieu / climate zone / depth range / distribution range					<span class="addLinks">
+						<span class='slabel1 '><a href='../Ecology/FishEcologySummary.php?StockCode=45&GenusName=Anguilla&SpeciesName=anguilla' alt='Ecology for Anguilla anguilla' title='Ecology for Anguilla anguilla' target='_blank'>Ecology</a></span>					</span>
+				</h1>
+				<div class="smallSpace">
+				<span>
+					Marine; freshwater; brackish;  demersal; catadromous (Ref. <A href='../references/FBRefSummary.php?ID=30240'>30240</A>); depth range 0 - 700 m (Ref. <A href='../references/FBRefSummary.php?ID=54218'>54218</A>) (Ref. <A href='../references/FBRefSummary.php?ID=138638'>138638</A>). Temperate; 4&deg;C - 20&deg;C (Ref. <A href='../references/FBRefSummary.php?ID=2059'>2059</A>); 75&deg;N -   8&deg;N, 82&deg;W -   50&deg;E (Ref. <A href='../references/FBRefSummary.php?ID=42249'>42249</A>)				</span>
+				</div>
+			</p>
+
+			<!-- start Distribution -->
+			<p>
+				<h1 class='slabel bottomBorder'>
+					Distribution					<span class ='addLinks'>
+					<span class='slabel1 '><a href='/country/CountryList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla' alt='Territories for Anguilla anguilla' title='Territories for Anguilla anguilla' target='_blank'>Territories</a></span> | <span class='slabel1 '><a href='../country/FaoAreaList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla&fc=49&StockCode=45&Scientific=Anguilla+anguilla' alt='FAO areas for Anguilla anguilla' title='FAO areas for Anguilla anguilla' target='_blank'>FAO areas</a></span> | <span class='slabel1 '><a href='../TrophicEco/EcosysList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla' alt='Ecosystems for Anguilla anguilla' title='Ecosystems for Anguilla anguilla' target='_blank'>Ecosystems</a></span> | <span class='slabel1 '><a href='../museum/OccurrencesList.php?genus=Anguilla&species=anguilla' alt='Occurrences for Anguilla anguilla' title='Occurrences for Anguilla anguilla' target='_blank'>Occurrences</a></span> | <a href='/map/OccurrenceMapList.php?genus=Anguilla&species=anguilla'>Point map</a> | <span class='slabel1 '><a href='../introductions/IntroductionsList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla&fc=49&StockCode=45' alt='Introductions for Anguilla anguilla' title='Introductions for Anguilla anguilla' target='_blank'>Introductions</a></span> | <span class='slabel1 '><a href='http://www.poissons-afrique.ird.fr/faunafri/index.svg?agg=idst&idfb=35' alt='Faunafri for Anguilla anguilla' title='Faunafri for Anguilla anguilla' target='_blank'>Faunafri</a></span>				</span>
+				</h1>
+				<div class="smallSpace">
+				<span>
+					Atlantic Ocean: Atlantic coast from Scandinavia to Morocco; Baltic, Black and Mediterranean Seas; rivers of North Atlantic, Baltic and Mediterranean seas (Ref. <a href='../references/FBRefSummary.php?ID=172'>172</a>, Ref. <a href='../references/FBRefSummary.php?ID=51442'>51442</a>). Continuous introductions to Asia and South and Central America. Spawning area in western Atlantic (Sargasso Sea). At least one country reports adverse ecological impact after introduction. Recent genomic DNA studies show that the European eel exhibits isolation by distance, implying that non-random mating and restricted gene flow among eels from different location exists (Ref. <a href='../references/FBRefSummary.php?ID=43723'>43723</a>). The existence of 3 genetically distinct sub-populations is suggested: a Northern European subpopulation (consisting mainly of the Icelandic stocks); a Western European subpopulation (including the Baltic, the Mediterranean and Black Sea); a Southern sub-population (including stocks of Morocco) (Ref. <a href='../references/FBRefSummary.php?ID=43723'>43723</a>, <a href='../references/FBRefSummary.php?ID=89139'>89139</a>).<BR />				</span>
+				</div>
+			</p>
+
+			<p><!-- start Length at First Maturity/Size/Weight/Age -->
+				<h1 class='slabel bottomBorder'>
+					Length at first maturity / Size / Weight / Age<br />				</h1>
+				<div class="smallSpace">
+				<span>
+					Maturity: L<sub>m</sub> <a href=../Reproduction/MaturityList.php?ID=35>55.0</a>, range 45 -  65 cm<BR /> Max length : 122 cm TL male/unsexed; (Ref. <A href='../references/FBRefSummary.php?ID=88166'>88166</A>); 133.0 cm TL (female); common length : 35.0 cm TL male/unsexed; (Ref. <A href='../references/FBRefSummary.php?ID=6125'>6125</A>); common length :50 cm TL (female); max. published weight: 6.6 kg (Ref. <A href='../references/FBRefSummary.php?ID=39903'>39903</A>); max. published weight: 6.6 kg; max. reported age: 23 years (Ref. <A href='../references/FBRefSummary.php?ID=106807'>106807</A>)				</span>
+				</div>
+			</p>
+
+			<!-- start Morphology -->
+						<p>
+				<h1 class='slabel bottomBorder'>
+					Short description					<span class="addLinks">
+					<span class='slabel1 ' style='color:gray;'>Identification keys</span> | <span class='slabel1 '><a href='../physiology/MorphDataList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla' alt='Morphology for Anguilla anguilla' title='Morphology for Anguilla anguilla' target='_blank'>Morphology</a></span> | <span class='slabel1 '><a href='../physiology/MorphMetList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla' alt='Morphometrics for Anguilla anguilla' title='Morphometrics for Anguilla anguilla' target='_blank'>Morphometrics</a></span>					</span>
+				</h1>
+				<div class="smallSpace">
+				<span>
+					<a href=../glossary/Glossary.php?language=english&sc=is&q=dorsal%20fin>Dorsal</a> <a href=../glossary/Glossary.php?language=english&sc=is&q=spine>spines</a> (total): 0; <a href=../glossary/Glossary.php?language=english&sc=is&q=anal%20fin>Anal</a> <a href=../glossary/Glossary.php?language=english&sc=is&q=spine>spines</a>: 0; <a href=../glossary/Glossary.php?language=english&sc=is&q=vertebrae>Vertebrae</a>: 110 - 120. Elongated, anguilliform body (Ref. <a href='../references/FBRefSummary.php?ID=51442'>51442</a>), cylindrical anteriorly, somewhat compressed posteriorly (Ref. <a href='../references/FBRefSummary.php?ID=6125'>6125</a>).  Lower jaw slightly longer and projecting (Ref. <a href='../references/FBRefSummary.php?ID=6125'>6125</a>, Ref. <a href='../references/FBRefSummary.php?ID=51442'>51442</a>).  Gill openings small and vertical, restricted to the sides (Ref. <a href='../references/FBRefSummary.php?ID=6125'>6125</a>).  Elongated dorsal and anal fins, confluent with caudal fin (Ref. <a href='../references/FBRefSummary.php?ID=6125'>6125</a>, Ref. <a href='../references/FBRefSummary.php?ID=51442'>51442</a>), forming one unique fin from the anus to the middle of the back with minimum 500 soft rays (Ref. <a href='../references/FBRefSummary.php?ID=40476'>40476</a>).  Dorsal fin origin far behind pectoral fins; anal fin origin slightly behind anus, well back from origin of dorsal fin (Ref. <a href='../references/FBRefSummary.php?ID=6125'>6125</a>).  Pelvic fins absent (Ref. <a href='../references/FBRefSummary.php?ID=2196'>2196</a>, Ref. <a href='../references/FBRefSummary.php?ID=51442'>51442</a>).  Greenbrown colored (Ref. <a href='../references/FBRefSummary.php?ID=51442'>51442</a>).<br>Body shape&nbsp;(<a href="#" onClick='window.open("/images/png/BodyShapes.png","bshape","height=551,width=409")'>shape guide</a>): eel-like;&nbsp;Cross section: circular.				</span>
+				</div>
+			</p>
+			
+			<!-- Start Biology -->
+			<p>
+			<form action='/glossary/Glossary.php' method='get'>
+			<div class='sleft'>
+				<h1 class='slabel bottomBorder'>
+					Biology					<span class="floatRight">
+						<span class='uploads'>
+				&nbsp;&nbsp;&nbsp;
+				Glossary
+				<input  type='text' name='q' id='q' size='10' maxlength='25' />
+				</span>
+				<span class='submit slabel6'>
+				<input  type='submit' value='Search'> (e.g.  epibenthic)
+				</span>
+			<BR />					</span>
+				</h1>
+			</div>
+
+			</form>
+			<div class="smallSpace">
+			<span>
+				Facultative air-breathing (Ref. <a href='../references/FBRefSummary.php?ID=126274'>126274</a>); Inhabits all types of benthic habitats from streams to shores of large rivers and lakes. Naturally found only in water bodies connected to the sea (Ref. <a href='../references/FBRefSummary.php?ID=59043'>59043</a>). Territorial and solitary species; 'schools' of young eels which are observed from time to time are a mass response to outward conditions and not of active assembling (Ref. <a href='../references/FBRefSummary.php?ID=172'>172</a>). Amphihaline (Ref. <a href='../references/FBRefSummary.php?ID=51442'>51442</a>). Migrates to the depths across 2,000 km Sargasso Sea to spawn (Refs. <a href='../references/FBRefSummary.php?ID=172'>172</a>, <a href='../references/FBRefSummary.php?ID=51442'>51442</a>, <a href='../references/FBRefSummary.php?ID=138638'>138638</a>). Eel larvae (leptocephali) are transparent ribbon-like. They are brought to the coasts of Europe by the Gulf Stream in 7 to 11 months time (Ref. <a href='../references/FBRefSummary.php?ID=51442'>51442</a>) and can last for up to 3 years (Ref. <a href='../references/FBRefSummary.php?ID=8994'>8994</a>). They are transformed into glass eels (6-8 cm length, cylindrical in shape and transparent to slightly pigmented in colour). They enter the estuaries and colonize rivers and lakes (Ref. <a href='../references/FBRefSummary.php?ID=11941'>11941</a>, <a href='../references/FBRefSummary.php?ID=51442'>51442</a>); some individuals remain in estuaries and coastal waters to grow into adults (Ref. <a href='../references/FBRefSummary.php?ID=88171'>88171</a>). The glass eel stage is followed by a long feeding period (from the yellow to the silver eel stage) lasting 6-12 years in males (Ref. <a href='../references/FBRefSummary.php?ID=6125'>6125</a>) and 9-20 years in females (Ref. <a href='../references/FBRefSummary.php?ID=6125'>6125</a>). Yellow and silver eels are benthic, found under stones, buried in the mud or in crevices (Ref. <a href='../references/FBRefSummary.php?ID=89138'>89138</a>). Yellow eels eventually lose their pigmentation, becoming dark dorsally and silver ventrally (called silver eels). Silver eels are also characterized by a clear contrasting black lateral line and enlarged eyes (Ref. <a href='../references/FBRefSummary.php?ID=6125'>6125</a>). At the end of their growth period, they become sexually mature, migrate to the sea and cover great distances during their spawning migration (5,000-6,000 km); with extensive daily vertical migrations between 200 m at night and 600 m during day time, possibly for predator avoidance (Ref. <a href='../references/FBRefSummary.php?ID=89140'>89140</a>). Gametogenesis occurs entirely during spawning migration. Average life span is usually 15-20 years (Ref. <a href='../references/FBRefSummary.php?ID=88171'>88171</a>). Male eels can grow up to 50 cm TL (Ref. <a href='../references/FBRefSummary.php?ID=39903'>39903</a>). Occurs at temperatures ranging from 0-30°C (Ref. <a href='../references/FBRefSummary.php?ID=172'>172</a>). Its food includes virtually the whole aquatic fauna (freshwater as well as marine) occurring in the eel's area, augmented with animals living out of water, e.g. worms (Ref. <a href='../references/FBRefSummary.php?ID=172'>172</a>). Best temperature for making eels sexually mature is 20-25°C (Ref. <a href='../references/FBRefSummary.php?ID=35388'>35388</a>). Sensitive to weak magnetic fields (Ref. <a href='../references/FBRefSummary.php?ID=89141'>89141</a>, <a href='../references/FBRefSummary.php?ID=89142'>89142</a>). Their high fat content and benthic feeding habits in continental waters make them vulnerable to the bioaccumulation of pollutants, such as heavy metals and organic contaminants, that may result in organ damage and impaired migration capability (Ref. <a href='../references/FBRefSummary.php?ID=82710'>82710</a>) and lowered genetic variability (Ref. <a href='../references/FBRefSummary.php?ID=82711'>82711</a>). Review of information supports the view that the European eel population as a whole has declined in most areas, the stock is outside safe biological limits and current fisheries not sustainable (Ref. <a href='../references/FBRefSummary.php?ID=82712'>82712</a>). Obvious decreasing of the stocks for all the continental native distribution area (Ref. <a href='../references/FBRefSummary.php?ID=40476'>40476</a>). Utilized fresh, dried or salted, smoked and frozen; can be fried, boiled and baked (Ref. <a href='../references/FBRefSummary.php?ID=9988'>9988</a>).			</span>
+			</div>
+			</p>
+
+			<!-- start Reproduction -->
+			<p>
+				<h1 class='slabel bottomBorder'>
+					Life cycle and mating behavior					<span class ='addLinks'>
+					<span class='slabel1 '><a href='/Reproduction/MaturityList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla&fc=49' alt='Maturity for Anguilla anguilla' title='Maturity for Anguilla anguilla' target='_blank'>Maturity</a></span> | <span class='slabel1 '><a href='../Reproduction/FishReproSummary.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla&fc=49&StockCode=45' alt='Reproduction for Anguilla anguilla' title='Reproduction for Anguilla anguilla' target='_blank'>Reproduction</a></span> | <span class='slabel1 '><a href='/Reproduction/SpawningList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla&fc=49&StockCode=45' alt='Spawning for Anguilla anguilla' title='Spawning for Anguilla anguilla' target='_blank'>Spawning</a></span> | <span class='slabel1 '><a href='../Reproduction/FishEggInfoSummary.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla&fc=49&StockCode=45' alt='Eggs for Anguilla anguilla' title='Eggs for Anguilla anguilla' target='_blank'>Eggs</a></span> | <span class='slabel1 '><a href='/Reproduction/FecundityList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla&fc=49&StockCode=45' alt='Fecundity for Anguilla anguilla' title='Fecundity for Anguilla anguilla' target='_blank'>Fecundity</a></span> | <span class='slabel1 '><a href='../Reproduction/LarvaeInfoList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla&stockcode=45' alt='Larvae for Anguilla anguilla' title='Larvae for Anguilla anguilla' target='_blank'>Larvae</a></span>				</span>
+				</h1>
+				<div class="smallSpace">
+				<span>
+				Semelparous. Catadromous species. When sexual maturity is reached they leave the river. Spawning migrations occur mainly during the second half of the year but have been observed year-round, usually commencing during dark nights (Ref. <a href='../references/FBRefSummary.php?ID=172'>172</a>). Maturity is obtained during the spawning migration (Ref. <a href='../references/FBRefSummary.php?ID=88171'>88171</a>). Actual spawning has never been observed but is believed to occur solely in the Sargasso Sea between March and June (Ref. <a href='../references/FBRefSummary.php?ID=89144'>89144</a>). After spawning (at 600 m depth) adults die. Sigmund Freud described the testicles of eel (Ref. <a href='../references/FBRefSummary.php?ID=72449'>72449</a>).				</span>
+				</div>
+			</p>
+
+
+
+			<p> <!-- Main Reference -->
+				<h1 class='slabel bottomBorder'>
+					Main reference  					<span class='slabel1 addLinks'>
+						<span class='slabel1 '><a href='https://www.fishbase.us/tools/upload-ref/start.php?speccode=35' alt='Upload your references for Anguilla anguilla' title='Upload your references for Anguilla anguilla' target='_blank'>Upload your references</a></span> | <span class='slabel1 '><a href='/references/SummaryRefList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla' alt='References for Anguilla anguilla' title='References for Anguilla anguilla' target='_blank'>References</a></span> | <span style="color:gray;">Coordinator</span> | <span class='slabel1 '><a href='/collaborators/CollaboratorsList.php?ID=35&Genus=Anguilla&Species=anguilla' alt='Collaborators for Anguilla anguilla' title='Collaborators for Anguilla anguilla' target='_blank'>Collaborators</a></span><BR />					</span>
+				</h1>
+				<div class="smallSpace">
+				<span>
+					<b>Deelder, C.L.</b>, 1984. Synopsis of biological data on the eel, <i>Anguilla anguilla</i> (Linnaeus, 1758). FAO Fish. Synop. (80, Rev. 1):73 p. (Ref. <A href='../references/FBRefSummary.php?ID=172'>172</A>)<BR />				</span>
+				</div>
+			</p>
+
+			<!-- Start IUCN redlist status -->
+			<p>
+							<div class='sleft sonehalf'>
+					<h1 class='slabel bottomBorder'>
+						IUCN Red List Status   (Ref. <A href='../references/FBRefSummary.php?ID=130435'>130435</A>: Version 2025-2 (Global))<BR />					</h1>
+					<div class="smallSpace">
+					<span>
+						<span class='box' style='background-color:#ff0000'>&nbsp;</span><span class=&quot;black&quot;>&nbsp;<a class=&quot;black&quot; href=https://www.iucnredlist.org/species/60344/152845178 target=&quot;_blank&quot;>Critically Endangered (CR)</a></span>&nbsp;(A2bd+4bd); Date assessed: <span class='black'>07 November 2018</span>					</span>
+					</div><br>
+				</div>
+					<!-- CITES  -->
+			<div class=''>
+				<h1 class='slabel bottomBorder'>
+					CITES  <BR />
+				</h1>
+				<div class="smallSpace">
+				<span>
+					Appendix II: <a href='http://www.cites.org/eng/app/appendices.php'>International trade monitored</a>				</span>
+				</div><br>
+			</div>
+			<!--Begin Mod 10/16/17 Shelumiel Ortiz-->
+			<!--CMS -->
+			<div class='sonehalf'>
+				<h1 class='slabel bottomBorder'>
+					CMS (Ref. <A href='../references/FBRefSummary.php?ID=116361'>116361</A>)<BR />				</h1>
+				<div class="smallSpace">
+				<span>
+					Appendix II: <a href='https://www.cms.int/en/species/Anguilla-anguilla'>Migratory species conserved through agreements</a>				</span>
+				</div><br>
+			</div>
+			<!--End Mod 10/16/17 Shelumiel Ortiz-->
+
+			<!-- Threat to humans -->
+			<div class='rlalign sonehalf'>
+				<h1 class='slabel bottomBorder'>
+					Threat to humans  <BR />				</h1>
+				<div class="smallSpace">
+				<span>
+					<span class='box' style='background-color:#3cb371'>&nbsp;</span> Harmless				</span>
+				</div>
+			</div><br>
+			</p>
+			<br><br><br><br>
+			<!-- Start human uses-->
+			<p>
+				<h1 class='slabel bottomBorder'>
+					Human uses  				</h1>
+				<div class="smallSpace">
+				<span>
+					Fisheries: commercial; aquaculture: commercial; gamefish: yes				</span>
+				</div>
+
+				<div class="smallSpace">
+				<span>
+					FAO - Aquaculture systems: <a target='_blank' href='http://www.fao.org/fishery/en/culturedspecies/anguilla_anguilla/en' title='FAO Cultured Aquatic species fact sheets' target='_blank'>species profile</a>, <a target='_blank' href='https://www.fao.org/fishery/statistics-query/en?dataset=aquaculture' title='FAO Aquaculture Production'>production search</a>; Fisheries: <a target='_blank' href='https://www.fao.org/fishery/en/aqspecies/2203/en' title='FAO Species fact sheets' target='_blank'>species profile</a>, <a target='_blank' href='https://www.fao.org/fishery/statistics-query/en?dataset=capture&timeseries=capture_quantity' title='FAO Capture Production'>landings search</a>; Publication: <a href='http://www.fao.org/fishery/publications/query/Anguilla anguilla,European eel*' title='FAO publications' target='_blank'>search</a>  | FIRMS - <a href='http://firms.fao.org/firms/search/species/ELE' title='FIRMS Fishery Marine Resources fact sheets' target='_blank'>Stock assessments</a> | <a href='https://www.fishsource.org/fishbase_query?genus=Anguilla&specific_descriptor=anguilla' target='_blank' title='Information for Anguilla anguilla fisheries on FishSource'>FishSource</a> | <span class='slabel1'><a href='http://www.seaaroundus.org/data/#/taxa/600035' target='_blank'>Sea Around Us</a></span>				</span>
+				</div><br>
+			</p>
+			<!-- Start CITES -->
+						<!-- start More Information -->
+			<div id='ss-moreinfo-container'>
+				<p>
+					<h1 class='slabel bottomBorder'>
+						More information					</h1>
+					<div class="form-cont">
+						<div class="col-cont">
+							<div class="categ">
+								<span class="categ-title"> Trophic ecology </span><br>
+								<span class='slabel1 categlink'><a href='../TrophicEco/FoodItemsList.php?vstockcode=45&genus=Anguilla&species=anguilla' alt='Food items (preys) for Anguilla anguilla' title='Food items (preys) for Anguilla anguilla' target='_blank'>Food items (preys)</a></span><BR />								<span class='slabel1 categlink'><a href='/TrophicEco/DietCompoList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla&fc=49&StockCode=45' alt='Diet composition for Anguilla anguilla' title='Diet composition for Anguilla anguilla' target='_blank'>Diet composition</a></span><BR />								<span class='slabel1 categlink' style='color:gray;'>Food consumption</span><BR />								<span class='slabel1 categlink' style='color:gray;'>Food rations</span><BR />								<span class='slabel1 categlink'><a href='../TrophicEco/PredatorList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla' alt='Predators for Anguilla anguilla' title='Predators for Anguilla anguilla' target='_blank'>Predators</a></span><BR />							</div>
+							<div class="categ">
+								<span class="categ-title"> Ecology </span><br>
+								<span class='slabel1 categlink'><a href='../Ecology/FishEcologySummary.php?StockCode=45&GenusName=Anguilla&SpeciesName=anguilla' alt='Ecology for Anguilla anguilla' title='Ecology for Anguilla anguilla' target='_blank'>Ecology</a></span><BR />								<!-- <span class='slabel1 categlink' style='color:gray;'>
+									Home ranges
+								</span><br> -->
+							</div>
+							<div class="categ">
+								<span class="categ-title"> Population dynamics </span><br>
+								<span class='slabel1 categlink'><a href='/popdyn/PopGrowthList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla&fc=49' alt='Growth parameters for Anguilla anguilla' title='Growth parameters for Anguilla anguilla' target='_blank'>Growth parameters</a></span><BR />								<span class='slabel1 categlink'><a href='/popdyn/PopCharList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla&fc=49' alt='Max. ages / sizes for Anguilla anguilla' title='Max. ages / sizes for Anguilla anguilla' target='_blank'>Max. ages / sizes</a></span><BR />								<span class='slabel1 categlink'><a href='/popdyn/LWRelationshipList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla&fc=49' alt='Length-weight rel. for Anguilla anguilla' title='Length-weight rel. for Anguilla anguilla' target='_blank'>Length-weight rel.</a></span><BR />								<span class='slabel1 categlink'><a href='../popdyn/LLRelationshipList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla&fc=49' alt='Length-length rel. for Anguilla anguilla' title='Length-length rel. for Anguilla anguilla' target='_blank'>Length-length rel.</a></span><BR />								<span class='slabel1 categlink'><a href='../popdyn/LengthFreqList.php?ID=35' alt='Length-frequencies for Anguilla anguilla' title='Length-frequencies for Anguilla anguilla' target='_blank'>Length-frequencies</a></span><BR />								<span class='slabel1 categlink'><a href='../summary/biomass.php?id=35' alt='Mass conversion for Anguilla anguilla' title='Mass conversion for Anguilla anguilla' target='_blank'>Mass conversion</a></span><BR />								<span class='slabel1 categlink' style='color:gray;'>Recruitment</span><BR />								<span class='slabel1 categlink'><a href='../Abundance/AbundanceList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla' alt='Abundance for Anguilla anguilla' title='Abundance for Anguilla anguilla' target='_blank'>Abundance</a></span><BR />							</div>
+						</div>
+						<div class="col-cont">
+							<div class="categ">
+								<span class="categ-title"> Life cycle </span><br>
+								<span class='slabel1 categlink'><a href='../Reproduction/FishReproSummary.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla&fc=49&StockCode=45' alt='Reproduction for Anguilla anguilla' title='Reproduction for Anguilla anguilla' target='_blank'>Reproduction</a></span><BR />								<span class='slabel1 categlink'><a href='/Reproduction/MaturityList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla&fc=49' alt='Maturity for Anguilla anguilla' title='Maturity for Anguilla anguilla' target='_blank'>Maturity</a></span><BR />								<span class='slabel1 categlink' style='color:gray;'>Maturity/Gills rel.</span><BR />								<span class='slabel1 categlink'><a href='/Reproduction/FecundityList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla&fc=49&StockCode=45' alt='Fecundity for Anguilla anguilla' title='Fecundity for Anguilla anguilla' target='_blank'>Fecundity</a></span><BR />								<span class='slabel1 categlink'><a href='/Reproduction/SpawningList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla&fc=49&StockCode=45' alt='Spawning for Anguilla anguilla' title='Spawning for Anguilla anguilla' target='_blank'>Spawning</a></span><BR />								<span class='slabel1 categlink' style='color:gray;'>Spawning aggregations</span><BR />								<span class='slabel1 categlink'><a href='../Reproduction/FishEggInfoSummary.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla&fc=49&StockCode=45' alt='Eggs for Anguilla anguilla' title='Eggs for Anguilla anguilla' target='_blank'>Eggs</a></span><BR />								<span class='slabel1 categlink' style='color:gray;'>Egg development</span><BR />								<span class='slabel1 categlink'><a href='../Reproduction/LarvaeInfoList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla&stockcode=45' alt='Larvae for Anguilla anguilla' title='Larvae for Anguilla anguilla' target='_blank'>Larvae</a></span><BR />								<span class='slabel1 categlink' style='color:gray;'>Larval dynamics</span><BR />							</div>
+							<div class="categ">
+								<span class="categ-title"> Distribution </span><br>
+								<span class='slabel1 categlink'><a href='/country/CountryList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla' alt='Territories for Anguilla anguilla' title='Territories for Anguilla anguilla' target='_blank'>Territories</a></span><BR />								<span class='slabel1 categlink'><a href='../country/FaoAreaList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla&fc=49&StockCode=45&Scientific=Anguilla+anguilla' alt='FAO areas for Anguilla anguilla' title='FAO areas for Anguilla anguilla' target='_blank'>FAO areas</a></span><BR />								<span class='slabel1 categlink'><a href='../TrophicEco/EcosysList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla' alt='Ecosystems for Anguilla anguilla' title='Ecosystems for Anguilla anguilla' target='_blank'>Ecosystems</a></span><BR />								<span class='slabel1 categlink'><a href='../museum/OccurrencesList.php?genus=Anguilla&species=anguilla' alt='Occurrences for Anguilla anguilla' title='Occurrences for Anguilla anguilla' target='_blank'>Occurrences</a></span><BR />								<span class='slabel1 categlink'><a href='../introductions/IntroductionsList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla&fc=49&StockCode=45' alt='Introductions for Anguilla anguilla' title='Introductions for Anguilla anguilla' target='_blank'>Introductions</a></span><BR />								<span class='slabel1 categlink' style='color:gray;'>BRUVS - Videos</span><BR />							</div>
+						</div>
+						<div class="col-cont">
+							<div class="categ">
+								<span class="categ-title"> Anatomy </span><br>
+								<span class='slabel1 categlink'><a href='../physiology/GillAreaDataList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla&fc=49&StockCode=45' alt='Gill area for Anguilla anguilla' title='Gill area for Anguilla anguilla' target='_blank'>Gill area</a></span><BR />								<span class='slabel1 categlink'><a href='../physiology/BrainsDataList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla&fc=49' alt='Brain for Anguilla anguilla' title='Brain for Anguilla anguilla' target='_blank'>Brain</a></span><BR />								<span class='slabel1 categlink' style='color:gray;'>Otolith</span><BR />							</div>
+							<div class="categ">
+								<span class="categ-title"> Physiology </span><br>
+								<span class='slabel1 categlink'><a href='../Aquaculture/ProcessingList.php?speccode=35&GenusName=Anguilla&SpeciesName=anguilla' alt='Body composition for Anguilla anguilla' title='Body composition for Anguilla anguilla' target='_blank'>Body composition</a></span><BR />								<span class='slabel1 categlink'><a href='../Nutrients/NutrientsList.php?speccode=35&GenusName=Anguilla&SpeciesName=anguilla' alt='Nutrients for Anguilla anguilla' title='Nutrients for Anguilla anguilla' target='_blank'>Nutrients</a></span><BR />								<span class='slabel1 categlink'><a href='../physiology/OxygenDataList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla&fc=49&StockCode=45' alt='Oxygen consumption for Anguilla anguilla' title='Oxygen consumption for Anguilla anguilla' target='_blank'>Oxygen consumption</a></span><BR />								<span class='slabel1 categlink'><a href='../physiology/SwimTypeList.php?ID=35' alt='Swimming type for Anguilla anguilla' title='Swimming type for Anguilla anguilla' target='_blank'>Swimming type</a></span><BR />								<span class='slabel1 categlink' style='color:gray;'>Swimming speed</span><BR />								<span class='slabel1 categlink'><a href='../physiology/VisionList.php?id=35' alt='Visual pigments for Anguilla anguilla' title='Visual pigments for Anguilla anguilla' target='_blank'>Visual pigments</a></span><BR />								<span class='slabel1 categlink' style='color:gray;'>Fish sound</span><BR />								<span class='slabel1 categlink'><a href='../diseases/DiseasesList.php?ID=35&StockCode=45' alt='Diseases & Parasites for Anguilla anguilla' title='Diseases & Parasites for Anguilla anguilla' target='_blank'>Diseases & Parasites</a></span><BR />								<span class='slabel1 categlink'><a href='../physiology/CL50List.php?ID=35' alt='Toxicity (LC50s) for Anguilla anguilla' title='Toxicity (LC50s) for Anguilla anguilla' target='_blank'>Toxicity (LC50s)</a></span><BR />							</div>
+							<div class="categ">
+								<span class="categ-title"> Genetics </span><br>
+								<span class='slabel1 categlink'><a href='../Genetics/GenomeList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla' alt='Genome for Anguilla anguilla' title='Genome for Anguilla anguilla' target='_blank'>Genome</a></span><BR />								<span class='slabel1 categlink'><a href='../Genetics/FishGeneticsList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla' alt='Genetics for Anguilla anguilla' title='Genetics for Anguilla anguilla' target='_blank'>Genetics</a></span><BR />								<span class='slabel1 categlink' style='color:gray;'>Heterozygosity</span><BR />								<span class='slabel1 categlink' style='color:gray;'>Heritability</span><BR />								<span class='slabel1 categlink' style='color:gray;'>Genetic Diversity</span><BR />							</div>
+						</div>
+						<div class="col-cont">
+							<div class="categ">
+								<span class="categ-title"> Human related </span><br>
+								<span class='slabel1 categlink' style='color:gray;'>Aquaculture systems</span><BR />								<span class='slabel1 categlink' style='color:gray;'>Aquaculture profiles</span><BR />								<span class='slabel1 categlink' style='color:gray;'>Strains</span><BR />								<span class='slabel1 categlink' style='color:gray;'>Ciguatera cases</span><BR />								<span class='slabel1 categlink'><a href='../photos/SpeciesStampsList.php?speccode=35' alt='Stamps, coins, misc. for Anguilla anguilla' title='Stamps, coins, misc. for Anguilla anguilla' target='_blank'>Stamps, coins, misc.</a></span><BR />							</div>
+							<div class="categ">
+								<span class="categ-title"> Outreach </span><br>
+								<span class='slabel1 categlink'><a href='/collaborators/CollaboratorsList.php?ID=35&Genus=Anguilla&Species=anguilla' alt='Collaborators for Anguilla anguilla' title='Collaborators for Anguilla anguilla' target='_blank'>Collaborators</a></span><BR />							</div>
+							<div class="categ">
+								<span class="categ-title"> Taxonomy </span><br>
+								<span class='slabel1 categlink'><a href='/ComNames/CommonNamesList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla&StockCode=45' alt='Common names for Anguilla anguilla' title='Common names for Anguilla anguilla' target='_blank'>Common names</a></span><BR />								<span class='slabel1 categlink'><a href='../Nomenclature/SynonymsList.php?ID=35&SynCode=22711&GenusName=Anguilla&SpeciesName=anguilla' alt='Synonyms for Anguilla anguilla' title='Synonyms for Anguilla anguilla' target='_blank'>Synonyms</a></span><BR />								<span class='slabel1 categlink'><a href='../physiology/MorphDataList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla' alt='Morphology for Anguilla anguilla' title='Morphology for Anguilla anguilla' target='_blank'>Morphology</a></span><BR />								<span class='slabel1 categlink'><a href='../physiology/MorphMetList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla' alt='Morphometrics for Anguilla anguilla' title='Morphometrics for Anguilla anguilla' target='_blank'>Morphometrics</a></span><BR />								<span class='slabel1 categlink'><a href='../photos/ThumbnailsSummary.php?ID=35' alt='Pictures for Anguilla anguilla' title='Pictures for Anguilla anguilla' target='_blank'>Pictures</a></span><BR />							</div>
+							<div class="categ">
+								<span class="categ-title"> References </span><br>
+								<span class='slabel1 categlink'><a href='/references/SummaryRefList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla' alt='References for Anguilla anguilla' title='References for Anguilla anguilla' target='_blank'>References</a></span><BR />							</div>
+						</div>
+					</div>
+				</p>
+			</div>
+			<!-- start Tools -->
+			<p>
+				<h1 class='slabel bottomBorder fontSize10'>Tools<BR /></h1>
+				<div class="smallSpace">
+				<span>
+					<span class='slabel1 '><a href='../FBQuiz/QuizBiodiv_main.php?speccode=35' alt='Bio-Quiz for Anguilla anguilla' title='Bio-Quiz for Anguilla anguilla' target='_blank'>Bio-Quiz</a></span> | <span class='slabel1 '><a href='../FieldGuide/FieldGuideSummary.php?GenusName=Anguilla&SpeciesName=anguilla&pda=1&sps=' alt='E-book for Anguilla anguilla' title='E-book for Anguilla anguilla' target='_blank'>E-book</a></span> | <span class='slabel1 '><a href='../FieldGuide/FieldGuideSummary.php?GenusName=Anguilla&SpeciesName=anguilla&sps=&print=' alt='Field guide for Anguilla anguilla' title='Field guide for Anguilla anguilla' target='_blank'>Field guide</a></span> | <span class='slabel1 '><a href='../report/LFAnalysis_step01.php?speccode=35' alt='Length-frequency wizard for Anguilla anguilla' title='Length-frequency wizard for Anguilla anguilla' target='_blank'>Length-frequency wizard</a></span> | <span class='slabel1 '><a href='/popdyn/KeyFactsSummary_1.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla&vStockCode=45&fc=49' alt='Life-history tool for Anguilla anguilla' title='Life-history tool for Anguilla anguilla' target='_blank'>Life-history tool</a></span> | <span class='slabel1 '><a href='../map/OccurrenceMapList.php?genus=Anguilla&species=anguilla' alt='Point map for Anguilla anguilla' title='Point map for Anguilla anguilla' target='_blank'>Point map</a></span> | 						<!--a href="/tools/Classification/ClassificationTree.php?genus=Anguilla&species=anguilla#Anguillaanguilla"> Classification Tree</a-->
+						<span class='slabel1 '><a href='http://www.fishbase.us/CatchMSY/intro.php?genus=Anguilla&species=anguilla' alt='Catch-MSY for Anguilla anguilla' title='Catch-MSY for Anguilla anguilla' target='_blank'>Catch-MSY</a></span> | 				</span>
+				</div>
+			</p>
+			<!-- start Special reports -->
+			<p>
+				<h1 class='slabel bottomBorder fontSize10'>Special reports<BR /> </h1>
+				<div class="smallSpace">
+				<span>
+					<span class='slabel1 '><a href='/Aquaculture/AquamaintList.php?speccode=35&fbx=&rde=' alt='Check for Aquarium maintenance for Anguilla anguilla' title='Check for Aquarium maintenance for Anguilla anguilla' target='_blank'>Check for Aquarium maintenance</a></span> | <span class='slabel1 '><a href='/summary/FactSheetList.php?speccode=35&src=1' alt='Check for Species Fact Sheets for Anguilla anguilla' title='Check for Species Fact Sheets for Anguilla anguilla' target='_blank'>Check for Species Fact Sheets</a></span> | <span class='slabel1 '><a href='/summary/FactSheetList.php?speccode=35&src=2' alt='Check for Aquaculture Fact Sheets for Anguilla anguilla' title='Check for Aquaculture Fact Sheets for Anguilla anguilla' target='_blank'>Check for Aquaculture Fact Sheets</a></span>				</span>
+				</div>
+			</p>
+			<!-- Start Download Zone / Download XML : Kit Elloran -->
+			<p>
+				<h1 class='slabel bottomBorder'>Download XML<BR /></h1>
+				<div class="smallSpace">
+				<span>
+					<span class='slabel1 '><a href='../webservice/summary/fb/showXML.php?identifier=FB-35&ProviderDbase=03' alt='Summary page for Anguilla anguilla' title='Summary page for Anguilla anguilla' target='_blank'>Summary page</a></span> | <span class='slabel1 '><a href='../webservice/Occurrence/PointData.php?Genus=Anguilla&Species=anguilla' alt='Point data for Anguilla anguilla' title='Point data for Anguilla anguilla' target='_blank'>Point data</a></span> | <span class='slabel1 '><a href='../webservice/comnames/ComNamesXML.php?Genus=Anguilla&Species=anguilla' alt='Common names for Anguilla anguilla' title='Common names for Anguilla anguilla' target='_blank'>Common names</a></span> | <span class='slabel1 '><a href='../webservice/photos/FishPicsList.php?Genus=Anguilla&Species=anguilla&type=' alt='Photos for Anguilla anguilla' title='Photos for Anguilla anguilla' target='_blank'>Photos</a></span>				</span>
+				</div>
+			</p>
+			<!-- start Internet Sources -->
+			<p>
+				<h1 class='slabel bottomBorder fontSize10'>
+					Internet sources<BR />				</h1>
+				<div class="smallSpace">
+				<span>
+					<a href='http://aforo.cmima.csic.es/relatedImages_en.jsp?&genus=Anguilla&species=anguilla' target='_blank'>AFORO (otoliths)</a> | <span class='slabel1'><a href='../Database/AlienInvasiveList.php?ID=35' target='_blank'>Alien/Invasive Species database</a></span> | <a href='http://aquaticcommons.org/cgi/search/archive/advanced?keywords=Anguilla+anguilla' target='_blank'>Aquatic Commons</a> | <span class='slabel1'><a href='http://www.biodiversitylibrary.org/search?SearchTerm=Anguilla+anguilla#/names' target='_blank'>BHL</a></span> | <span class='slabel1'><a href='http://www.cloffa.ird.fr/table/taxon2/?idfishbase=35' target='_blank'>Cloffa</a></span> | <span class='slabel1'><a href='https://www.fishbase.us/FishWatcher/SpeciesURLList.php?speccode=35' target='_blank'>Websites from users</a></span> | <span class='slabel1'><a href='https://www.fishbase.us/FishWatcher/CollectionsList.php?speccode=35&what=Species' target='_blank'>Check FishWatcher</a></span> | <span class='slabel1'><a href='https://science-libraries.canada.ca/eng/search/?q=Anguilla+anguilla' target='_blank'>CISTI</a></span> | <a href='http://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp' target='_blank'>Catalog of Fishes</a>: <A href='http://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?genid=9279' target='_blank'>genus</A>, <A href='http://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=57810' target='_blank'>species</A> | <span class='slabel1'><a href='http://www.discoverlife.org/20/q?search=Anguilla+anguilla&b=FB35' target='_blank'>DiscoverLife</a></span> | <a href="//doris.ffessm.fr/fiche2.asp?fiche_numero=856" target="_blank">DORIS</a> | <span class='slabel1'><a href='#' onClick='javascript:document.forms.fn_ecotox.submit()' target='_blank'>ECOTOX</a></span> | FAO - Aquaculture systems: <a target='_blank' href='http://www.fao.org/fishery/en/culturedspecies/anguilla_anguilla/en' title='FAO Cultured Aquatic species fact sheets' target='_blank'>species profile</a>, <a target='_blank' href='https://www.fao.org/fishery/statistics-query/en?dataset=aquaculture' title='FAO Aquaculture Production'>production search</a>; Fisheries: <a target='_blank' href='https://www.fao.org/fishery/en/aqspecies/2203/en' title='FAO Species fact sheets' target='_blank'>species profile</a>, <a target='_blank' href='https://www.fao.org/fishery/statistics-query/en?dataset=capture&timeseries=capture_quantity' title='FAO Capture Production'>landings search</a>; Publication: <a href='http://www.fao.org/fishery/publications/query/Anguilla anguilla,European eel*' title='FAO publications' target='_blank'>search</a>  | <span class='slabel1'><a href='http://www.poissons-afrique.ird.fr/faunafri/index.svg?agg=idst&idfb=35' target='_blank'>Faunafri</a></span> | <a href='http://www.fishipedia.fr/fr/poissons/anguilla-anguilla' target='_blank'>Fishipedia</a> | <span class='slabel1'><a href='https://fishtrace.jrc.ec.europa.eu/web/fishtrace/dataviz/dna' target='_blank'>Fishtrace</a></span> | <a href='http://www.globalbioticinteractions.org/?interactionType=interactsWith&sourceTaxon=FBC%3AFB%3ASpecCode%3A35' target='_blank'>GloBI</a> | <span class='slabel1'><a href='https://books.google.com/books?ie=UTF-8&q=%22Anguilla+anguilla%22 OR %22European+eel%22&btnG=Search' target='_blank'>Google Books</a></span> | <span class='slabel1'><a href='https://scholar.google.com/scholar?q=%22Anguilla+anguilla%22 OR %22European+eel%22&ie=UTF-8&oe=UTF-8&hl=en&btnG=Search' target='_blank'>Google Scholar</a></span> | <span class='slabel1'><a href='https://www.google.com/search?q=%22Anguilla+anguilla%22+%22European+eel%22&time=7&x=44&y=7' target='_blank'>Google</a></span> | <a href="https://igfa.org/Records/Fish-Records.aspx?Fish=Eel, European&LC=ATR">IGFA World Record</a> | <span class='slabel1'><a href='../topic/NatDBaseList.php?ID=35&fbGenus=Anguilla&fbSpecies=anguilla&LDB=' target='_blank'>National databases</a></span> | <span class='slabel1'><a href='https://www.onezoom.org/life/@Anguilla_anguilla' target='_blank'>OneZoom</a></span> | <span class='slabel1'><a href='https://tree.opentreeoflife.org/opentree/argus/opentree15.1@ott93302' target='_blank'>Open Tree of Life</a></span> | OsteoBase: <a class='disabled_lnk'  target='_blank' title='Link to OsteoBase is currently disabled due to technical issues on MNHN server.'>skull</a>, <a class='disabled_lnk'  target='_blank' title='Link to OsteoBase is currently disabled due to technical issues on MNHN server.' disabled>spine</a>  | <a href='http://oto.biodiv.tw/eng/showmulti.php?sc=Anguilla+anguilla' target='_blank'>Otolith Atlas of Taiwan Fishes</a> | <span class='slabel1'><a href='../report/ShowAquariumList.php?speccode=35' target='_blank'>Public aquariums</a></span> | <span class='slabel1'><a href='https://www.ncbi.nlm.nih.gov/entrez/query.fcgi?CMD=search&DB=pubmed&term=Anguilla+anguilla' target='_blank'>PubMed</a></span> | Reef Life Survey | Socotra Atlas | <span class='slabel1'><a href='https://treebase.org/treebase-web/search/taxonSearch.html' target='_blank'>TreeBase</a></span> | <span class='slabel1'><a href='http://tolweb.org/tree?group=' target='_blank'>Tree of Life</a></span> | Wikipedia: <span class='slabel1'><a href='https://en.wikipedia.org/wiki/Special:Search?search=Anguilla+anguilla&go=Go' target='_blank'>Go</a></span>, <span class='slabel1'><a href='https://en.wikipedia.org/wiki/Special:Search?search=Anguilla+anguilla&fulltext=Search' target='_blank'>Search</a></span> |  | <span class='slabel1'><a href='http://www.organismnames.com/query.htm?q=Anguilla+anguilla&Submit.x=20&Submit.y=7&searchType=simple&so=a0' target='_blank'>Zoological Record</a></span>				</span>
+				</div>
+			</p>
+			<!-- Estimation -->
+			<p>
+				<h1 class='slabel bottomBorder'>
+					Estimates based on models				</h1>
+
+				<table id="estimates_model">
+					<tr class="em_row">
+						<td class="emlabel">
+							Phylogenetic diversity index <br>(Ref. <a href='../references/FBRefSummary.php?ID=82804' target='_blank'>82804</a>)						</td>
+						<td class="emvalue">
+							PD<sub>50</sub> = 0.5000&nbsp;[Uniqueness, from 0.5 = low to 2.0 = high].						</td>
+					</tr>
+										<tr class="em_row">
+						<td class="emlabel">
+							Bayesian length-weight
+						</td>
+						<td class="emvalue">
+							a=0.00095 (0.00085 - 0.00108), b=3.17 (3.13 - 3.21), in cm total length, based on LWR estimates for this species (Ref. <A href='../references/FBRefSummary.php?ID=93245'>93245</A>).						</td>
+					</tr>
+										<tr class="em_row">
+						<td class="emlabel">
+							Trophic level  <br>(Ref. <a 	href='../manual/English/fishbasetrophic_ecology00002692.htm'>69278</a>)						</td>
+						<td class="emvalue">
+							3.6 &nbsp; &plusmn;0.3 se; based on diet studies.						</td>
+					</tr>
+										<tr class="em_row">
+						<td class="emlabel">
+							Generation time						</td>
+						<td class="emvalue">
+							8.4 (7.5 - 12.6) years. Estimated as median ln(3)/K based on 25<a href='/popdyn/PopGrowthList.php?ID=35&fc=49'> growth studies.</a>						</td>
+					</tr>
+															<tr class="em_row">
+						<td class="emlabel">
+							Resilience <br>(Ref. <a href='../references/FBRefSummary.php?ID=120179' target='_blank'>120179</a>)						</td>
+						<td class="emvalue">
+							Low, minimum population doubling time 4.5 - 14 years (K=0.1; tm=6-30; tmax=23).						</td>
+					</tr>
+															<tr class="em_row">
+						<td class="emlabel">
+							Rate of population increase						</td>
+						<td class="emvalue">
+							 Prior r = 0.20, 95% CL = 0.13 - 0.29, Based on 2 full stock assessments.						</td>
+					</tr>
+															<tr class="em_row">
+						<td class="emlabel">
+						Fishing Vulnerability<br>(Ref. <A href='../references/FBRefSummary.php?ID=59153'>59153</A>)						</td>
+						<td class="emvalue">
+						High vulnerability (64 of 100). <a class='info' title='<div class="legend">
+	<div class="categ"><b>Legend</b></div>
+		<div class="item"><span class="range">&nbsp;0 &lt; value &le; 25</span>: Low vulnerability</div>
+		<div class="item"><span class="range">25 &lt; value &le; 35</span>: Low to moderate vulnerability</div>
+		<div class="item"><span class="range">35 &lt; value &le; 45</span>: Moderate vulnerability</div>
+		<div class="item"><span class="range">45 &lt; value &le; 55</span>: Moderate to high vulnerability</div>
+		<div class="item"><span class="range">55 &lt; value &le; 65</span>: High vulnerability</div>
+		<div class="item"><span class="range">65 &lt; value &le; 75</span>: High to very high vulnerability</div>
+		<div class="item"><span class="range">&emsp;&emsp;&emsp;&emsp;&emsp;value &gt; 75</span>: Very high vulnerability</div>
+	</div>'>&#128712;</a>						</td>
+					</tr>
+																				<tr class="em_row">
+						<td class="emlabel">
+						Price category<br>(Ref. <A href='../references/FBRefSummary.php?ID=80766'>80766</A>)						</td>
+						<td class="emvalue">
+							<span id="pricecateg">
+								<a href="#price" onclick="getDetails('../includes/ajax/price.js.php?id=35', 'pricecateg'); return false;">
+								Unknown</a></span>.
+						</td>
+					</tr>
+															<tr class="em_row">
+						<td class="emlabel">
+							Nutrients<br>(Ref. <A href='../references/FBRefSummary.php?ID=124155'>124155</A>)						</td>
+						<td class="emvalue">
+							Calcium = 18.9 [11.6, 32.9] mg/100g; Iron = 0.267 [0.167, 0.425] mg/100g; Protein = 19 [17, 21] %; Omega3 = 0.664 [0.388, 1.169] g/100g; Selenium = 27.5 [14.5, 50.8] μg/100g; VitaminA = 10.3 [2.3, 48.5] μg/100g; Zinc = 0.507 [0.371, 0.705] mg/100g (wet weight); based on <a href='../Nutrients/NutrientsList.php?speccode=35&GenusName=Anguilla&SpeciesName=anguilla'>nutrient studies.</a>						</td>
+					</tr>
+									</table>
+			</p>
+		</div> <!-- Main Content -->
+
+		<!-- Footer -->
+		<div id="ss-footer">
+			<!-- [START] For GDPR compliance, modified by VCAgbay 03/2022 -->
+						<!-- [END] For GDPR compliance, modified by VCAgbay 03/2022 -->
+			<!--
+			<div class='ss-moreinfo'>
+				<fb:like href="https://www.fishbase.us/summary/" send="true" layout="button_count" width="400" show_faces="true" ref="bottom_sspage"></fb:like>
+			</div>
+			-->
+			<!--- Random Species --->
+			<hr>
+			<div class='slabel7 calign'>
+				<a href='/summary/RandomSpecies.php'>Random Species</a>			</div>
+
+			<div class="sfooter">
+						<div class="onethird lalign"><a href="/search.php">Back to Search</a></div>
+						<div class="onethird calign">
+	<form name='mailx' method='post' action='https://fishbase.ca/mail/MailForm.php'>
+		<input type='hidden' name='code' value='5'>
+		<input type='hidden' name='pagefrom' value='http://www.fishbase.se/summary/Anguilla-anguilla.html - Stockholm, Sweden'>
+		<a href='javascript:document.mailx.submit()'>Comments & Corrections</a>
+	</form>
+	</div>
+						<div class="onethird ralign"><a href="#">Back to Top</a></div>
+					</div>
+			<div class="sleft slabel7 ss-clearboth" style="display:none">
+				<BR />Accessed through: <b>Not available</b><div class='sleft'>
+								<span class='sleft slabel7'>FishBase mirror site : <strong>Stockholm, Sweden</strong></span>
+							</div>Page last modified by : <a href="/collaborators/CollaboratorSummary.php?id=321">mrius-barile</a> - 20 July 2016<FORM name='fn_ecotox' target='_blank' action='https://cfpub.epa.gov/ecotox/quick_query.htm' method='post' style='visibility : hidden;'>
+		<input type='hidden'name='rbSpecSearchKing' value='ANIMAL'>
+		<input type='hidden' name='txAdvancedSpecEntries' value='Anguilla anguilla'>
+		<input type='hidden' name='rbSpecSearchGroup' value='SCIENTIFICNAME'>
+		<input type='hidden' name='rbSpecSearchType' value='CONTAINS'>
+		</FORM><span class='slabel7' >Total processing time for the page : 0.4878 seconds</span>			</div>
+		</div>
+	</div> <!--- close ss-container -->
+	</body>
+</html>

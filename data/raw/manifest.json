@@ -1,0 +1,604 @@
+{
+ "entries": {
+  "fishbase/country/Anguilla-anguilla.html": {
+   "bytes": 117614,
+   "fetched_at": "2026-12-18T02:47:31+00:00",
+   "path": "data/raw/fishbase/country/Anguilla-anguilla.html",
+   "sha256": "4d020b7324611c6ec6e19290e8c0d3ddb2f357a2d72d2a5d22b8b5dfdb337d45",
+   "status": 200,
+   "url": "https://www.fishbase.se/Country/CountryList.php?ID=35"
+  },
+  "fishbase/country/Argyrosomus-regius.html": {
+   "bytes": 93361,
+   "fetched_at": "2026-12-18T02:47:38+00:00",
+   "path": "data/raw/fishbase/country/Argyrosomus-regius.html",
+   "sha256": "a657b277fb276120ab88e90e10a6489f135d552847e7fb6ce846281ab887b682",
+   "status": 200,
+   "url": "https://www.fishbase.se/Country/CountryList.php?ID=418"
+  },
+  "fishbase/country/Boops-boops.html": {
+   "bytes": 102840,
+   "fetched_at": "2026-12-18T02:47:08+00:00",
+   "path": "data/raw/fishbase/country/Boops-boops.html",
+   "sha256": "fe3c276bfa4cb83cd34a02085087a69dbbfff3c831dad6c6de1805c41167108d",
+   "status": 200,
+   "url": "https://www.fishbase.se/Country/CountryList.php?ID=203"
+  },
+  "fishbase/country/Chelon-ramada.html": {
+   "bytes": 75054,
+   "fetched_at": "2026-12-18T02:47:28+00:00",
+   "path": "data/raw/fishbase/country/Chelon-ramada.html",
+   "sha256": "f69436f26489c94e9e5a49ecf12bbceccb4ed1ce1d5fc1d50630307404fc64fa",
+   "status": 200,
+   "url": "https://www.fishbase.se/Country/CountryList.php?ID=4583"
+  },
+  "fishbase/country/Dentex-dentex.html": {
+   "bytes": 67808,
+   "fetched_at": "2026-12-18T02:46:59+00:00",
+   "path": "data/raw/fishbase/country/Dentex-dentex.html",
+   "sha256": "29d5452a296c22be1400ff7bd951474f7f12cd721f4f39dd02e6d66ee6fb2aed",
+   "status": 200,
+   "url": "https://www.fishbase.se/Country/CountryList.php?ID=439"
+  },
+  "fishbase/country/Dicentrarchus-labrax.html": {
+   "bytes": 84830,
+   "fetched_at": "2026-12-18T02:47:33+00:00",
+   "path": "data/raw/fishbase/country/Dicentrarchus-labrax.html",
+   "sha256": "a04460c0021c2a9aa14e42cd95d225d5d39db617c60b5a764292f593d467e693",
+   "status": 200,
+   "url": "https://www.fishbase.se/Country/CountryList.php?ID=63"
+  },
+  "fishbase/country/Dicentrarchus-punctatus.html": {
+   "bytes": 47159,
+   "fetched_at": "2026-12-18T02:46:43+00:00",
+   "path": "data/raw/fishbase/country/Dicentrarchus-punctatus.html",
+   "sha256": "9250777cdd3cb267a6815aea644174320ac6d62d04650a63f5e937b4c69a4df3",
+   "status": 200,
+   "url": "https://www.fishbase.se/Country/CountryList.php?ID=394"
+  },
+  "fishbase/country/Diplodus-sargus.html": {
+   "bytes": 60449,
+   "fetched_at": "2026-12-18T02:46:50+00:00",
+   "path": "data/raw/fishbase/country/Diplodus-sargus.html",
+   "sha256": "975dfcb3e272e11d743440adf5cde6fac64532f20fd6ff7efdde34f54242b2a3",
+   "status": 200,
+   "url": "https://www.fishbase.se/Country/CountryList.php?ID=1753"
+  },
+  "fishbase/country/Diplodus-vulgaris.html": {
+   "bytes": 64358,
+   "fetched_at": "2026-12-18T02:46:52+00:00",
+   "path": "data/raw/fishbase/country/Diplodus-vulgaris.html",
+   "sha256": "85d1dacb006152934174df35eddba56e739001409abca475a99266a6af246e5d",
+   "status": 200,
+   "url": "https://www.fishbase.se/Country/CountryList.php?ID=1754"
+  },
+  "fishbase/country/Engraulis-encrasicolus.html": {
+   "bytes": 115431,
+   "fetched_at": "2026-12-18T02:47:23+00:00",
+   "path": "data/raw/fishbase/country/Engraulis-encrasicolus.html",
+   "sha256": "fb614cf6804996832fd86576d427a3417cd03b1d30992cab9f2c23d21aaa32fe",
+   "status": 200,
+   "url": "https://www.fishbase.se/Country/CountryList.php?ID=66"
+  },
+  "fishbase/country/Epinephelus-aeneus.html": {
+   "bytes": 81083,
+   "fetched_at": "2026-12-18T02:47:10+00:00",
+   "path": "data/raw/fishbase/country/Epinephelus-aeneus.html",
+   "sha256": "e67c2d2b9eb296346971b0145b3e0aceb1d740c33ff426722cc652757286a042",
+   "status": 200,
+   "url": "https://www.fishbase.se/Country/CountryList.php?ID=426"
+  },
+  "fishbase/country/Lichia-amia.html": {
+   "bytes": 87482,
+   "fetched_at": "2026-12-18T02:47:15+00:00",
+   "path": "data/raw/fishbase/country/Lichia-amia.html",
+   "sha256": "35594524f80a6fb8fcd25bc09ae7796e7f82f06a08b325ccb6eeb1ad5c59131d",
+   "status": 200,
+   "url": "https://www.fishbase.se/Country/CountryList.php?ID=692"
+  },
+  "fishbase/country/Lithognathus-mormyrus.html": {
+   "bytes": 99950,
+   "fetched_at": "2026-12-18T02:46:41+00:00",
+   "path": "data/raw/fishbase/country/Lithognathus-mormyrus.html",
+   "sha256": "3e79bf8c31de7aba298620bc6f15f3e60fd5404e7fd02089c9946eaf681a153a",
+   "status": 200,
+   "url": "https://www.fishbase.se/Country/CountryList.php?ID=706"
+  },
+  "fishbase/country/Mugil-cephalus.html": {
+   "bytes": 190971,
+   "fetched_at": "2026-12-18T02:47:25+00:00",
+   "path": "data/raw/fishbase/country/Mugil-cephalus.html",
+   "sha256": "45bda030a42a530310c106543aed5fecaa9391e3660d6fe3fb905eb1d91437b4",
+   "status": 200,
+   "url": "https://www.fishbase.se/Country/CountryList.php?ID=785"
+  },
+  "fishbase/country/Mullus-surmuletus.html": {
+   "bytes": 81407,
+   "fetched_at": "2026-12-18T02:47:01+00:00",
+   "path": "data/raw/fishbase/country/Mullus-surmuletus.html",
+   "sha256": "366bad790b7200851a46fac037a400f1a2543bf1acdf76f25cd99c4ad1f2e7ca",
+   "status": 200,
+   "url": "https://www.fishbase.se/Country/CountryList.php?ID=1327"
+  },
+  "fishbase/country/Oblada-melanura.html": {
+   "bytes": 84663,
+   "fetched_at": "2026-12-18T02:46:54+00:00",
+   "path": "data/raw/fishbase/country/Oblada-melanura.html",
+   "sha256": "3d44027a1228fe2e6781e1ac196c534e964d63e001050989f6e5849084234032",
+   "status": 200,
+   "url": "https://www.fishbase.se/Country/CountryList.php?ID=850"
+  },
+  "fishbase/country/Pagellus-erythrinus.html": {
+   "bytes": 78845,
+   "fetched_at": "2026-12-18T02:47:36+00:00",
+   "path": "data/raw/fishbase/country/Pagellus-erythrinus.html",
+   "sha256": "bd40a05b9c3873a87767e9491ce0514241f2c512e082e1ceb9b5acbee9f9e277",
+   "status": 200,
+   "url": "https://www.fishbase.se/Country/CountryList.php?ID=893"
+  },
+  "fishbase/country/Pagrus-pagrus.html": {
+   "bytes": 88424,
+   "fetched_at": "2026-12-18T02:47:04+00:00",
+   "path": "data/raw/fishbase/country/Pagrus-pagrus.html",
+   "sha256": "caf20e260e3b6f23439636c7a8edca2f164209bf1ff3bdd934daffd0a312ca30",
+   "status": 200,
+   "url": "https://www.fishbase.se/Country/CountryList.php?ID=1756"
+  },
+  "fishbase/country/Pomatomus-saltatrix.html": {
+   "bytes": 102114,
+   "fetched_at": "2026-12-18T02:46:34+00:00",
+   "path": "data/raw/fishbase/country/Pomatomus-saltatrix.html",
+   "sha256": "b8ac9f52347684f4c770d83b1e9234c695e868bf80da621c4fd1da469adb9813",
+   "status": 200,
+   "url": "https://www.fishbase.se/Country/CountryList.php?ID=364"
+  },
+  "fishbase/country/Sardinella-aurita.html": {
+   "bytes": 151478,
+   "fetched_at": "2026-12-18T02:47:20+00:00",
+   "path": "data/raw/fishbase/country/Sardinella-aurita.html",
+   "sha256": "fedf30a88648255914ce5886f2d174ad3d46530862ec870df1aae4220420eba4",
+   "status": 200,
+   "url": "https://www.fishbase.se/Country/CountryList.php?ID=1043"
+  },
+  "fishbase/country/Sarpa-salpa.html": {
+   "bytes": 75717,
+   "fetched_at": "2026-12-18T02:46:57+00:00",
+   "path": "data/raw/fishbase/country/Sarpa-salpa.html",
+   "sha256": "009acec755cbe94919d36c7c647faecf2758ffc23ab60fe74fec1de6faeac76b",
+   "status": 200,
+   "url": "https://www.fishbase.se/Country/CountryList.php?ID=204"
+  },
+  "fishbase/country/Solea-aegyptiaca.html": {
+   "bytes": 30686,
+   "fetched_at": "2026-12-18T02:46:39+00:00",
+   "path": "data/raw/fishbase/country/Solea-aegyptiaca.html",
+   "sha256": "f15065a26dbc6200e35fd3cd2f9a1aa59f6088c040114e520ef585ac7800d3f4",
+   "status": 200,
+   "url": "https://www.fishbase.se/Country/CountryList.php?ID=11707"
+  },
+  "fishbase/country/Solea-solea.html": {
+   "bytes": 75501,
+   "fetched_at": "2026-12-18T02:46:36+00:00",
+   "path": "data/raw/fishbase/country/Solea-solea.html",
+   "sha256": "5d87d212a64596b32ee6f83db96a176c5a164e1a085b146bcb5e8340c3fdeda5",
+   "status": 200,
+   "url": "https://www.fishbase.se/Country/CountryList.php?ID=525"
+  },
+  "fishbase/country/Sparus-aurata.html": {
+   "bytes": 77522,
+   "fetched_at": "2026-12-18T02:46:46+00:00",
+   "path": "data/raw/fishbase/country/Sparus-aurata.html",
+   "sha256": "65841a6883a95433f8f9552449dacc26b6295329c778b46bc443c11233b1c3ce",
+   "status": 200,
+   "url": "https://www.fishbase.se/Country/CountryList.php?ID=1164"
+  },
+  "fishbase/country/Sphyraena-sphyraena.html": {
+   "bytes": 54407,
+   "fetched_at": "2026-12-18T02:47:18+00:00",
+   "path": "data/raw/fishbase/country/Sphyraena-sphyraena.html",
+   "sha256": "118e2e110dbe77831b44907ac10c16852fe2c53337b69052acfd355b4b0c621d",
+   "status": 200,
+   "url": "https://www.fishbase.se/Country/CountryList.php?ID=1765"
+  },
+  "fishbase/country/Trachurus-mediterraneus.html": {
+   "bytes": 65430,
+   "fetched_at": "2026-12-18T02:47:13+00:00",
+   "path": "data/raw/fishbase/country/Trachurus-mediterraneus.html",
+   "sha256": "00a4a30c211ecb34182f441ea37d490ebce5415cbb93ebf918f903603bca0915",
+   "status": 200,
+   "url": "https://www.fishbase.se/Country/CountryList.php?ID=1278"
+  },
+  "fishbase/country/Umbrina-cirrosa.html": {
+   "bytes": 64799,
+   "fetched_at": "2026-12-18T02:45:20+00:00",
+   "path": "data/raw/fishbase/country/Umbrina-cirrosa.html",
+   "sha256": "b431a3ea7b1c696de1676fd8dccf5ed075cd0d3d532ba32caee57cfceb08afaa",
+   "status": 200,
+   "url": "https://www.fishbase.se/Country/CountryList.php?ID=1306"
+  },
+  "fishbase/summary/Anguilla-anguilla.html": {
+   "bytes": 71786,
+   "fetched_at": "2026-12-18T02:47:29+00:00",
+   "path": "data/raw/fishbase/summary/Anguilla-anguilla.html",
+   "sha256": "ec451f74cd74f3973b4aa6a99bf7f643277e971e505f6a47c1491512672db871",
+   "status": 200,
+   "url": "https://www.fishbase.se/summary/Anguilla-anguilla.html"
+  },
+  "fishbase/summary/Argyrosomus-regius.html": {
+   "bytes": 60679,
+   "fetched_at": "2026-12-18T02:47:36+00:00",
+   "path": "data/raw/fishbase/summary/Argyrosomus-regius.html",
+   "sha256": "b2afe7fee3b33f50b3d010dd83f0a745d538bc4b1e992b781eb68b79853d6b2a",
+   "status": 200,
+   "url": "https://www.fishbase.se/summary/Argyrosomus-regius.html"
+  },
+  "fishbase/summary/Boops-boops.html": {
+   "bytes": 63121,
+   "fetched_at": "2026-12-18T02:47:06+00:00",
+   "path": "data/raw/fishbase/summary/Boops-boops.html",
+   "sha256": "7a3fc34c6b25e0911e68018502976b29709313d3566a78c2d8f1c22b055d0b64",
+   "status": 200,
+   "url": "https://www.fishbase.se/summary/Boops-boops.html"
+  },
+  "fishbase/summary/Chelon-ramada.html": {
+   "bytes": 63360,
+   "fetched_at": "2026-12-18T02:47:26+00:00",
+   "path": "data/raw/fishbase/summary/Chelon-ramada.html",
+   "sha256": "501c4d07dfebd2ad3192c105bf5ada99a483364e3af1bdd808dc7500c8fbdc10",
+   "status": 200,
+   "url": "https://www.fishbase.se/summary/Chelon-ramada.html"
+  },
+  "fishbase/summary/Dentex-dentex.html": {
+   "bytes": 61369,
+   "fetched_at": "2026-12-18T02:46:58+00:00",
+   "path": "data/raw/fishbase/summary/Dentex-dentex.html",
+   "sha256": "45f3ee1031375bb9b9573748c9a6c546d4dfb5e741abb791967bfcea592d718e",
+   "status": 200,
+   "url": "https://www.fishbase.se/summary/Dentex-dentex.html"
+  },
+  "fishbase/summary/Dicentrarchus-labrax.html": {
+   "bytes": 69473,
+   "fetched_at": "2026-12-18T02:47:31+00:00",
+   "path": "data/raw/fishbase/summary/Dicentrarchus-labrax.html",
+   "sha256": "d92e5449a399c1cf6f078bce0cebf8fde1b1e81c1d44841288d4864ccbb6c9b8",
+   "status": 200,
+   "url": "https://www.fishbase.se/summary/Dicentrarchus-labrax.html"
+  },
+  "fishbase/summary/Dicentrarchus-punctatus.html": {
+   "bytes": 62530,
+   "fetched_at": "2026-12-18T02:46:42+00:00",
+   "path": "data/raw/fishbase/summary/Dicentrarchus-punctatus.html",
+   "sha256": "eb27197543fd0a34ba30f3fe317cc6688a90a82d7dc6b6e444128ffb413efae9",
+   "status": 200,
+   "url": "https://www.fishbase.se/summary/Dicentrarchus-punctatus.html"
+  },
+  "fishbase/summary/Diplodus-sargus.html": {
+   "bytes": 64315,
+   "fetched_at": "2026-12-18T02:46:47+00:00",
+   "path": "data/raw/fishbase/summary/Diplodus-sargus.html",
+   "sha256": "5a56426ad32fea87493bc983d1d4cff5bb5dd6a29fbce1788a6e2464cfa70d47",
+   "status": 200,
+   "url": "https://www.fishbase.se/summary/Diplodus-sargus.html"
+  },
+  "fishbase/summary/Diplodus-vulgaris.html": {
+   "bytes": 59909,
+   "fetched_at": "2026-12-18T02:46:51+00:00",
+   "path": "data/raw/fishbase/summary/Diplodus-vulgaris.html",
+   "sha256": "d12e30300347ff5af710e97ac6b2733dc8d374f7410f556ad71f876e620b2cb2",
+   "status": 200,
+   "url": "https://www.fishbase.se/summary/Diplodus-vulgaris.html"
+  },
+  "fishbase/summary/Engraulis-encrasicolus.html": {
+   "bytes": 67174,
+   "fetched_at": "2026-12-18T02:47:21+00:00",
+   "path": "data/raw/fishbase/summary/Engraulis-encrasicolus.html",
+   "sha256": "e350424ff43f4f2bf97c85f7193287060c21efb12796bb628d00563a4670eb9d",
+   "status": 200,
+   "url": "https://www.fishbase.se/summary/Engraulis-encrasicolus.html"
+  },
+  "fishbase/summary/Epinephelus-aeneus.html": {
+   "bytes": 62914,
+   "fetched_at": "2026-12-18T02:47:09+00:00",
+   "path": "data/raw/fishbase/summary/Epinephelus-aeneus.html",
+   "sha256": "6314e3c901800ecf006725c3978ba1cb7e112bffde3a48849e5831f035f57e97",
+   "status": 200,
+   "url": "https://www.fishbase.se/summary/Epinephelus-aeneus.html"
+  },
+  "fishbase/summary/Lichia-amia.html": {
+   "bytes": 59804,
+   "fetched_at": "2026-12-18T02:47:14+00:00",
+   "path": "data/raw/fishbase/summary/Lichia-amia.html",
+   "sha256": "4e5e2c3fa0e5b59faee36f18abac378b74534ce97c550d6f33073866ceb4bee0",
+   "status": 200,
+   "url": "https://www.fishbase.se/summary/Lichia-amia.html"
+  },
+  "fishbase/summary/Lithognathus-mormyrus.html": {
+   "bytes": 63147,
+   "fetched_at": "2026-12-18T02:46:40+00:00",
+   "path": "data/raw/fishbase/summary/Lithognathus-mormyrus.html",
+   "sha256": "7d50f18fe2d2c0022619515c2d83fe9d86d90ad19d4e5886a721e3d96d2a7dae",
+   "status": 200,
+   "url": "https://www.fishbase.se/summary/Lithognathus-mormyrus.html"
+  },
+  "fishbase/summary/Mugil-cephalus.html": {
+   "bytes": 73384,
+   "fetched_at": "2026-12-18T02:47:24+00:00",
+   "path": "data/raw/fishbase/summary/Mugil-cephalus.html",
+   "sha256": "5964f3b883579e9936c2a3fae584be33e51a322a8c1ee1cd7a6597ec8b576970",
+   "status": 200,
+   "url": "https://www.fishbase.se/summary/Mugil-cephalus.html"
+  },
+  "fishbase/summary/Mullus-surmuletus.html": {
+   "bytes": 62658,
+   "fetched_at": "2026-12-18T02:47:00+00:00",
+   "path": "data/raw/fishbase/summary/Mullus-surmuletus.html",
+   "sha256": "6d3ddf3d6ce607f1b163e908d2e6742b9290981b8feee2fbad40ded1a32c7a1e",
+   "status": 200,
+   "url": "https://www.fishbase.se/summary/Mullus-surmuletus.html"
+  },
+  "fishbase/summary/Oblada-melanura.html": {
+   "bytes": 56951,
+   "fetched_at": "2026-12-18T02:46:53+00:00",
+   "path": "data/raw/fishbase/summary/Oblada-melanura.html",
+   "sha256": "2557b229b0cc09e0800a386a814f845fb8bdb37f4b19f9866e1a68059479aed9",
+   "status": 200,
+   "url": "https://www.fishbase.se/summary/Oblada-melanura.html"
+  },
+  "fishbase/summary/Pagellus-erythrinus.html": {
+   "bytes": 63798,
+   "fetched_at": "2026-12-18T02:47:34+00:00",
+   "path": "data/raw/fishbase/summary/Pagellus-erythrinus.html",
+   "sha256": "fdfbaabf60a61b909e9e8fe897ed092728029526e1c451b4a5f6af7699414e08",
+   "status": 200,
+   "url": "https://www.fishbase.se/summary/Pagellus-erythrinus.html"
+  },
+  "fishbase/summary/Pagrus-pagrus.html": {
+   "bytes": 64272,
+   "fetched_at": "2026-12-18T02:47:02+00:00",
+   "path": "data/raw/fishbase/summary/Pagrus-pagrus.html",
+   "sha256": "77bea8f8d27fabcaa7423f22bff332092e4f21023e7e7233565c51375a52d5fb",
+   "status": 200,
+   "url": "https://www.fishbase.se/summary/Pagrus-pagrus.html"
+  },
+  "fishbase/summary/Pomatomus-saltatrix.html": {
+   "bytes": 68428,
+   "fetched_at": "2026-12-18T02:46:32+00:00",
+   "path": "data/raw/fishbase/summary/Pomatomus-saltatrix.html",
+   "sha256": "67c9968344a3be2fd65d5316c2da515127c39ccb4d2b655d2211a28b576d08ec",
+   "status": 200,
+   "url": "https://www.fishbase.se/summary/Pomatomus-saltatrix.html"
+  },
+  "fishbase/summary/Sardinella-aurita.html": {
+   "bytes": 68568,
+   "fetched_at": "2026-12-18T02:47:18+00:00",
+   "path": "data/raw/fishbase/summary/Sardinella-aurita.html",
+   "sha256": "668e9a7450fb436728f5d0767902f2480b63e45db274adfaabf9cc82e05246d8",
+   "status": 200,
+   "url": "https://www.fishbase.se/summary/Sardinella-aurita.html"
+  },
+  "fishbase/summary/Sarpa-salpa.html": {
+   "bytes": 60535,
+   "fetched_at": "2026-12-18T02:46:55+00:00",
+   "path": "data/raw/fishbase/summary/Sarpa-salpa.html",
+   "sha256": "4dab096e141627002436502a72c9f105a365ea4d343110509bc1147f1a6a86b9",
+   "status": 200,
+   "url": "https://www.fishbase.se/summary/Sarpa-salpa.html"
+  },
+  "fishbase/summary/Solea-aegyptiaca.html": {
+   "bytes": 50092,
+   "fetched_at": "2026-12-18T02:46:37+00:00",
+   "path": "data/raw/fishbase/summary/Solea-aegyptiaca.html",
+   "sha256": "11f106de922c58f52aeab5000979f324b67dc932edaf1e676ed21d5210a1fb01",
+   "status": 200,
+   "url": "https://www.fishbase.se/summary/Solea-aegyptiaca.html"
+  },
+  "fishbase/summary/Solea-solea.html": {
+   "bytes": 65990,
+   "fetched_at": "2026-12-18T02:46:35+00:00",
+   "path": "data/raw/fishbase/summary/Solea-solea.html",
+   "sha256": "06fea5c4e8c043a881fdf0a20d206caf4c3fead5bea3f478d55c420e9e7e9884",
+   "status": 200,
+   "url": "https://www.fishbase.se/summary/Solea-solea.html"
+  },
+  "fishbase/summary/Sparus-aurata.html": {
+   "bytes": 66344,
+   "fetched_at": "2026-12-18T02:46:44+00:00",
+   "path": "data/raw/fishbase/summary/Sparus-aurata.html",
+   "sha256": "bd6abd1ad88c7276a7552b2ac10b7bb759902ab9201aba0b977710ae5549a447",
+   "status": 200,
+   "url": "https://www.fishbase.se/summary/Sparus-aurata.html"
+  },
+  "fishbase/summary/Sphyraena-sphyraena.html": {
+   "bytes": 56425,
+   "fetched_at": "2026-12-18T02:47:16+00:00",
+   "path": "data/raw/fishbase/summary/Sphyraena-sphyraena.html",
+   "sha256": "c0886e52a0e2c6dc2e29407989056920b54e638adeb00e1d775e9a9eca40b5ee",
+   "status": 200,
+   "url": "https://www.fishbase.se/summary/Sphyraena-sphyraena.html"
+  },
+  "fishbase/summary/Trachurus-mediterraneus.html": {
+   "bytes": 61984,
+   "fetched_at": "2026-12-18T02:47:11+00:00",
+   "path": "data/raw/fishbase/summary/Trachurus-mediterraneus.html",
+   "sha256": "35b3f74afe5f0f3ea9a3724dfc364f13c6381d83b1823705d9fda16bce9c68b6",
+   "status": 200,
+   "url": "https://www.fishbase.se/summary/Trachurus-mediterraneus.html"
+  },
+  "fishbase/summary/Umbrina-cirrosa.html": {
+   "bytes": 59306,
+   "fetched_at": "2026-12-18T02:45:18+00:00",
+   "path": "data/raw/fishbase/summary/Umbrina-cirrosa.html",
+   "sha256": "6d0166db63568c410a49a74c175bbd9a11fc7bbf41bfe9116ab7d835bfe2bcb2",
+   "status": 200,
+   "url": "https://www.fishbase.se/summary/Umbrina-cirrosa.html"
+  },
+  "literature/frontiers_2021_gsa26.html": {
+   "bytes": 887878,
+   "fetched_at": "2026-12-18T02:48:28+00:00",
+   "path": "data/raw/literature/frontiers_2021_gsa26.html",
+   "sha256": "cfbf0fd62c9eb68107e7721d1a635f506bc0ceff19e377921d7e892645aeceb1",
+   "status": 200,
+   "url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2021.625422/full"
+  },
+  "openmeteo/forecast/marine_forecast.json": {
+   "bytes": 8436,
+   "fetched_at": "2026-12-18T02:44:43+00:00",
+   "path": "data/raw/openmeteo/forecast/marine_forecast.json",
+   "sha256": "f5410748d92163afa756f5eb70c70c1efe08f86af5661cee32fbc0a36180e756",
+   "status": 200,
+   "url": "https://marine-api.open-meteo.com/v1/marine?latitude=31.522667&longitude=31.849778&hourly=wave_height%2Cwave_period%2Cwave_direction%2Csea_surface_temperature%2Cocean_current_velocity%2Csea_level_height_msl&forecast_days=7&timezone=UTC"
+  },
+  "openmeteo/forecast/weather_forecast.json": {
+   "bytes": 10132,
+   "fetched_at": "2026-12-18T02:44:42+00:00",
+   "path": "data/raw/openmeteo/forecast/weather_forecast.json",
+   "sha256": "a108b441ad881970a53e868a25ef9a54e4a591cab4724890b4f00ed96ee7abf8",
+   "status": 200,
+   "url": "https://api.open-meteo.com/v1/forecast?latitude=31.522667&longitude=31.849778&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Ccloud_cover%2Cpressure_msl%2Cwind_speed_10m%2Cwind_direction_10m%2Cwind_gusts_10m&daily=sunrise%2Csunset&forecast_days=7&timezone=UTC"
+  },
+  "openmeteo/marine_archive/marine_2022-01-01_2022-12-31.json": {
+   "bytes": 374956,
+   "fetched_at": "2026-12-18T02:44:37+00:00",
+   "path": "data/raw/openmeteo/marine_archive/marine_2022-01-01_2022-12-31.json",
+   "sha256": "91da76e3331942fb3086e3fdafca7d2f1ea4967dc3c69b2e26a40b0f828de0f5",
+   "status": 200,
+   "url": "https://marine-api.open-meteo.com/v1/marine?latitude=31.522667&longitude=31.849778&start_date=2022-01-01&end_date=2022-12-31&hourly=wave_height%2Cwave_period%2Cwave_direction%2Csea_surface_temperature%2Cocean_current_velocity&timezone=UTC"
+  },
+  "openmeteo/marine_archive/marine_2023-01-01_2023-12-31.json": {
+   "bytes": 374510,
+   "fetched_at": "2026-12-18T02:44:38+00:00",
+   "path": "data/raw/openmeteo/marine_archive/marine_2023-01-01_2023-12-31.json",
+   "sha256": "a1f8bf791fd5340c8250888d91ddaca4c5517d5bf72238cdf34d5f460a73c773",
+   "status": 200,
+   "url": "https://marine-api.open-meteo.com/v1/marine?latitude=31.522667&longitude=31.849778&start_date=2023-01-01&end_date=2023-12-31&hourly=wave_height%2Cwave_period%2Cwave_direction%2Csea_surface_temperature%2Cocean_current_velocity&timezone=UTC"
+  },
+  "openmeteo/marine_archive/marine_2024-01-01_2024-12-31.json": {
+   "bytes": 376751,
+   "fetched_at": "2026-12-18T02:44:40+00:00",
+   "path": "data/raw/openmeteo/marine_archive/marine_2024-01-01_2024-12-31.json",
+   "sha256": "6e1e02fb990341521c28fa4831b955048b478574ce4d024fd35573fe8d874f1b",
+   "status": 200,
+   "url": "https://marine-api.open-meteo.com/v1/marine?latitude=31.522667&longitude=31.849778&start_date=2024-01-01&end_date=2024-12-31&hourly=wave_height%2Cwave_period%2Cwave_direction%2Csea_surface_temperature%2Cocean_current_velocity&timezone=UTC"
+  },
+  "openmeteo/marine_archive/marine_2025-01-01_2025-12-31.json": {
+   "bytes": 373461,
+   "fetched_at": "2026-12-18T02:44:41+00:00",
+   "path": "data/raw/openmeteo/marine_archive/marine_2025-01-01_2025-12-31.json",
+   "sha256": "7e2517b8767a4b425beb974371defe22c935ff71215453b51b0893413a61213b",
+   "status": 200,
+   "url": "https://marine-api.open-meteo.com/v1/marine?latitude=31.522667&longitude=31.849778&start_date=2025-01-01&end_date=2025-12-31&hourly=wave_height%2Cwave_period%2Cwave_direction%2Csea_surface_temperature%2Cocean_current_velocity&timezone=UTC"
+  },
+  "openmeteo/marine_archive/marine_2026-01-01_2026-12-17.json": {
+   "bytes": 352755,
+   "fetched_at": "2026-12-18T02:44:42+00:00",
+   "path": "data/raw/openmeteo/marine_archive/marine_2026-01-01_2026-12-17.json",
+   "sha256": "94de6786eb307fab1536ee8df49abc1c41fac5e8ff609bd83cd05085b52a9c9d",
+   "status": 200,
+   "url": "https://marine-api.open-meteo.com/v1/marine?latitude=31.522667&longitude=31.849778&start_date=2026-01-01&end_date=2026-12-17&hourly=wave_height%2Cwave_period%2Cwave_direction%2Csea_surface_temperature%2Cocean_current_velocity&timezone=UTC"
+  },
+  "openmeteo/weather_archive/weather_2015-01-01_2015-12-31.json": {
+   "bytes": 498029,
+   "fetched_at": "2026-12-18T02:43:41+00:00",
+   "path": "data/raw/openmeteo/weather_archive/weather_2015-01-01_2015-12-31.json",
+   "sha256": "c62bd25bf7c4ec457349ea2bae96829b69c8e280d6f034755092d4dc317fcc10",
+   "status": 200,
+   "url": "https://archive-api.open-meteo.com/v1/archive?latitude=31.522667&longitude=31.849778&start_date=2015-01-01&end_date=2015-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Ccloud_cover%2Cpressure_msl%2Cwind_speed_10m%2Cwind_direction_10m%2Cwind_gusts_10m&daily=sunrise%2Csunset&models=era5&timezone=UTC"
+  },
+  "openmeteo/weather_archive/weather_2016-01-01_2016-12-31.json": {
+   "bytes": 499423,
+   "fetched_at": "2026-12-18T02:43:49+00:00",
+   "path": "data/raw/openmeteo/weather_archive/weather_2016-01-01_2016-12-31.json",
+   "sha256": "271c34a7ccde8b8d67d3bce29e6302cf038866c076ee8f82bb0835c54b2c9d91",
+   "status": 200,
+   "url": "https://archive-api.open-meteo.com/v1/archive?latitude=31.522667&longitude=31.849778&start_date=2016-01-01&end_date=2016-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Ccloud_cover%2Cpressure_msl%2Cwind_speed_10m%2Cwind_direction_10m%2Cwind_gusts_10m&daily=sunrise%2Csunset&models=era5&timezone=UTC"
+  },
+  "openmeteo/weather_archive/weather_2017-01-01_2017-12-31.json": {
+   "bytes": 497659,
+   "fetched_at": "2026-12-18T02:43:55+00:00",
+   "path": "data/raw/openmeteo/weather_archive/weather_2017-01-01_2017-12-31.json",
+   "sha256": "5fc5643b65ae35b13abb007175bd1e5ce9db3488bfa14286a08a6cbef959ce26",
+   "status": 200,
+   "url": "https://archive-api.open-meteo.com/v1/archive?latitude=31.522667&longitude=31.849778&start_date=2017-01-01&end_date=2017-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Ccloud_cover%2Cpressure_msl%2Cwind_speed_10m%2Cwind_direction_10m%2Cwind_gusts_10m&daily=sunrise%2Csunset&models=era5&timezone=UTC"
+  },
+  "openmeteo/weather_archive/weather_2018-01-01_2018-12-31.json": {
+   "bytes": 498845,
+   "fetched_at": "2026-12-18T02:44:00+00:00",
+   "path": "data/raw/openmeteo/weather_archive/weather_2018-01-01_2018-12-31.json",
+   "sha256": "fc2d04b675db57fae7079957967d878ad9bdd9437061cff3ba63af5ae8b13ad4",
+   "status": 200,
+   "url": "https://archive-api.open-meteo.com/v1/archive?latitude=31.522667&longitude=31.849778&start_date=2018-01-01&end_date=2018-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Ccloud_cover%2Cpressure_msl%2Cwind_speed_10m%2Cwind_direction_10m%2Cwind_gusts_10m&daily=sunrise%2Csunset&models=era5&timezone=UTC"
+  },
+  "openmeteo/weather_archive/weather_2019-01-01_2019-12-31.json": {
+   "bytes": 497894,
+   "fetched_at": "2026-12-18T02:44:04+00:00",
+   "path": "data/raw/openmeteo/weather_archive/weather_2019-01-01_2019-12-31.json",
+   "sha256": "c407261dcb688269a5e2ff56a187d57f49a5cc17a67c3b94dadf24e94e7eb163",
+   "status": 200,
+   "url": "https://archive-api.open-meteo.com/v1/archive?latitude=31.522667&longitude=31.849778&start_date=2019-01-01&end_date=2019-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Ccloud_cover%2Cpressure_msl%2Cwind_speed_10m%2Cwind_direction_10m%2Cwind_gusts_10m&daily=sunrise%2Csunset&models=era5&timezone=UTC"
+  },
+  "openmeteo/weather_archive/weather_2020-01-01_2020-12-31.json": {
+   "bytes": 499221,
+   "fetched_at": "2026-12-18T02:44:09+00:00",
+   "path": "data/raw/openmeteo/weather_archive/weather_2020-01-01_2020-12-31.json",
+   "sha256": "45f5fee7be78c3f7f0e985774121e77a3ed85334289afe68d617936ab0d8296c",
+   "status": 200,
+   "url": "https://archive-api.open-meteo.com/v1/archive?latitude=31.522667&longitude=31.849778&start_date=2020-01-01&end_date=2020-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Ccloud_cover%2Cpressure_msl%2Cwind_speed_10m%2Cwind_direction_10m%2Cwind_gusts_10m&daily=sunrise%2Csunset&models=era5&timezone=UTC"
+  },
+  "openmeteo/weather_archive/weather_2021-01-01_2021-12-31.json": {
+   "bytes": 497742,
+   "fetched_at": "2026-12-18T02:44:13+00:00",
+   "path": "data/raw/openmeteo/weather_archive/weather_2021-01-01_2021-12-31.json",
+   "sha256": "8f5ef180dfbefcb4331a558a5f828b999756d8cc1bb914b36f949152ce9464e2",
+   "status": 200,
+   "url": "https://archive-api.open-meteo.com/v1/archive?latitude=31.522667&longitude=31.849778&start_date=2021-01-01&end_date=2021-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Ccloud_cover%2Cpressure_msl%2Cwind_speed_10m%2Cwind_direction_10m%2Cwind_gusts_10m&daily=sunrise%2Csunset&models=era5&timezone=UTC"
+  },
+  "openmeteo/weather_archive/weather_2022-01-01_2022-12-31.json": {
+   "bytes": 497597,
+   "fetched_at": "2026-12-18T02:44:20+00:00",
+   "path": "data/raw/openmeteo/weather_archive/weather_2022-01-01_2022-12-31.json",
+   "sha256": "a5b8d3e19664fa92b0941963b9b18e8a1ca1227914d163913cc495e8e006cd49",
+   "status": 200,
+   "url": "https://archive-api.open-meteo.com/v1/archive?latitude=31.522667&longitude=31.849778&start_date=2022-01-01&end_date=2022-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Ccloud_cover%2Cpressure_msl%2Cwind_speed_10m%2Cwind_direction_10m%2Cwind_gusts_10m&daily=sunrise%2Csunset&models=era5&timezone=UTC"
+  },
+  "openmeteo/weather_archive/weather_2023-01-01_2023-12-31.json": {
+   "bytes": 497487,
+   "fetched_at": "2026-12-18T02:44:27+00:00",
+   "path": "data/raw/openmeteo/weather_archive/weather_2023-01-01_2023-12-31.json",
+   "sha256": "9d569fe6fd2c57f0b53d39cf4495e0776c720b4ffa6f1eefcf130257c109b9f4",
+   "status": 200,
+   "url": "https://archive-api.open-meteo.com/v1/archive?latitude=31.522667&longitude=31.849778&start_date=2023-01-01&end_date=2023-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Ccloud_cover%2Cpressure_msl%2Cwind_speed_10m%2Cwind_direction_10m%2Cwind_gusts_10m&daily=sunrise%2Csunset&models=era5&timezone=UTC"
+  },
+  "openmeteo/weather_archive/weather_2024-01-01_2024-12-31.json": {
+   "bytes": 499050,
+   "fetched_at": "2026-12-18T02:44:32+00:00",
+   "path": "data/raw/openmeteo/weather_archive/weather_2024-01-01_2024-12-31.json",
+   "sha256": "f2452513e4bbaf16c4f30dd2d82868dcb49e1c0d31ab9b23f4c14ef9178863fa",
+   "status": 200,
+   "url": "https://archive-api.open-meteo.com/v1/archive?latitude=31.522667&longitude=31.849778&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Ccloud_cover%2Cpressure_msl%2Cwind_speed_10m%2Cwind_direction_10m%2Cwind_gusts_10m&daily=sunrise%2Csunset&models=era5&timezone=UTC"
+  },
+  "openmeteo/weather_archive/weather_2025-01-01_2025-12-31.json": {
+   "bytes": 497014,
+   "fetched_at": "2026-12-18T02:44:34+00:00",
+   "path": "data/raw/openmeteo/weather_archive/weather_2025-01-01_2025-12-31.json",
+   "sha256": "1952d4d7e7b83f29d80c503e93b270430ebe63dd9df2ed58c6ed0505a25661c8",
+   "status": 200,
+   "url": "https://archive-api.open-meteo.com/v1/archive?latitude=31.522667&longitude=31.849778&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Ccloud_cover%2Cpressure_msl%2Cwind_speed_10m%2Cwind_direction_10m%2Cwind_gusts_10m&daily=sunrise%2Csunset&models=era5&timezone=UTC"
+  },
+  "openmeteo/weather_archive/weather_2026-01-01_2026-12-17.json": {
+   "bytes": 479540,
+   "fetched_at": "2026-12-18T02:44:36+00:00",
+   "path": "data/raw/openmeteo/weather_archive/weather_2026-01-01_2026-12-17.json",
+   "sha256": "675cfaac75c90da82601afb27b3e33fcfcd9884abfe9fc0b6eb79af622c4a7cd",
+   "status": 200,
+   "url": "https://archive-api.open-meteo.com/v1/archive?latitude=31.522667&longitude=31.849778&start_date=2026-01-01&end_date=2026-12-17&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Ccloud_cover%2Cpressure_msl%2Cwind_speed_10m%2Cwind_direction_10m%2Cwind_gusts_10m&daily=sunrise%2Csunset&models=era5&timezone=UTC"
+  },
+  "osm/coastline.json": {
+   "bytes": 24925,
+   "fetched_at": "2026-12-18T02:45:17+00:00",
+   "path": "data/raw/osm/coastline.json",
+   "sha256": "817756b49d42dc9a066216dc7ca094f142d5ec3dd83dca17d0704f603d1f4e08",
+   "status": 200,
+   "url": "https://overpass-api.de/api/interpreter POST data=[out:json][timeout:90]; ( way(around:3000,31.522667,31.849778)[\"natural\"=\"coastline\"]; way(around:3000,31.522667,31.849778)[\"natural\"=\"beach\"]; way(around:3000,31.522667,31.849778)[\"natural\"=\"sand\"]; way(around:3000,31.522667,31.849778)[\"man_made\"=\"breakwater\"]; way(around:3000,31.522667,31.849778)[\"man_made\"=\"groyne\"]; ); out tags geom;"
+  }
+ }
+}

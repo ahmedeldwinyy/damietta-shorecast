@@ -1,0 +1,3564 @@
+
+
+    <!-- Display Cookie Consent Banner -->
+    <link rel="stylesheet" type="text/css" href="/css/cookie-consent.css">
+
+    <div id="cookie-consent-container" style="display:none;">
+        <div id="cookie-consent-banner">
+            <div class="cookie-consent-banner-item">
+                <p>
+                   This website uses cookies to enhance your browsing experience and ensure the functionality of our site. For more detailed information about the types of cookies we use and how we protect your privacy, please visit our <a href='../cookieMoreinfo.php' target='_blank'>Privacy Information</a> page.
+                </p>
+            </div>
+            <div class="cookie-consent-banner-item">
+                <button id="accept-all">Accept All</button>
+                <button id="accept-necessary">Accept Necessary Cookies Only</button>
+                <button id="cookie-settings">Cookie Settings</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Overlay -->
+    <div id="overlay"></div>
+
+    <!-- Cookie Settings Dialog -->
+    <div id="cookie-settings-dialog">
+        <span id="close-dialog">&times;</span>
+        <h3>Cookie Settings</h3>
+        <p>This website uses different types of cookies to enhance your experience. Please select your preferences below:</p>
+
+        <label>
+           <div class="cookie-categ">
+                <span>Strictly Necessary</span>
+                <label class="switch">
+
+                    <input type="checkbox" id="necessary-toggle" checked disabled>
+                    <span class="slider"></span>
+                </label>
+            </div>
+            <p>
+                These cookies are essential for the website to function properly. They include session cookies, which help maintain your session while you navigate the site, as well as cookies that remember your language preferences and other essential functionalities. Without these cookies, certain features of the website cannot be provided.
+            </p>
+        </label>
+
+        <label>
+            <div class="cookie-categ">
+                <span>Performance</span>
+                <label class="switch">
+                    <input type="checkbox" id="performance-toggle">
+                    <span class="slider"></span>
+                </label>
+            </div>
+            <p>
+                These cookies help us understand how visitors interact with our website by collecting and reporting information anonymously. For example, we use Google Analytics to generate web statistics, which helps us improve our website's performance and user experience. These cookies may track information such as the pages visited, time spent on the site, and any errors encountered.
+            </p>
+        </label>
+
+        <button id="save-close">Save and Close</button>
+    </div>
+    <script src='/libs/jquery/scripts/cookie.js'></script>
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "https://www.w3.org/TR/html4/loose.dtd">
+<html lang="en">
+<head>
+	<meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+	<title>Territory List  - Sardinella aurita</title>
+	<link rel="stylesheet" href="/fishbase.css" type="text/css">
+	<link rel="stylesheet" href="/css/printscreen.css" type="text/css" media="print">
+	<link rel="stylesheet" href="/css/screen.css" type="text/css" media="screen">
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.0.3/jquery.min.js"></script>
+	<script src="//code.jquery.com/ui/1.10.4/jquery-ui.js"></script>
+	<script type="text/javascript" src="/libs/jquery/tablesorter/jquery.tablesorter.min.js"></script>
+	<!--[START] Modified by VCAgbay for faster loading of country list page, Jan. 12, 2021-->
+	<!--script src="/jquery/OpenLayers/OpenLayers.js"></script-->
+	<!--script type="text/javascript" src="/jquery/robinson.js"></script-->
+	<!--[END] Modified by VCAgbay for faster loading of country list page, Jan. 12, 2021-->
+	<script type="text/javascript" src="/jquery/tooltipsy.js"></script>
+	<script type="text/javascript" src="/jquery/qtip.js"></script>
+	<script type="text/javascript">
+	$(document).ready(function() {
+
+			//Begin Mod 01/30/18 Shelumiel Ortiz
+	        //$("#dataTable").tablesorter( { textExtraction: "complex", widgets: ['zebra'], sortList: [[0,0], [1,0]],sortForce: [[0,0]] } );
+	        //$("#dataTable2").tablesorter( { textExtraction: "complex", widgets: ['zebra'], sortList: [[0,0],[1,0]],sortForce: [[0,0]]  } );
+	        //$("#dataTable3").tablesorter( { textExtraction: "complex", widgets: ['zebra'], sortList: [[0,0], [1,0]],sortForce: [[0,0]] } );
+			//$("#dataTable4").tablesorter( { textExtraction: "complex", widgets: ['zebra'], sortList: [[0,0], [1,0]],sortForce: [[0,0]] } );
+			$("#dataTable").tablesorter( { textExtraction: "complex", widgets: ['zebra'], sortList: [[0,0], [1,0]]} );
+	        $("#dataTable2").tablesorter( { textExtraction: "complex", widgets: ['zebra'], sortList: [[0,0],[1,0]]} );
+	        $("#dataTable3").tablesorter( { textExtraction: "complex", widgets: ['zebra'], sortList: [[0,0], [1,0]]} );
+			//End Mod 01/30/18 Shelumiel Ortiz
+			$("#SpeciesMAp").show();
+			document.getElementById("myButton1").value="Hide Map";
+	    }
+	);
+
+ function toggleMap() {
+  var x = document.getElementById("SpeciesMAp");
+  if (x.style.display === "none") {
+    x.style.display = "block";
+	document.getElementById("myButton1").value="Hide Map";
+  } else {
+    x.style.display = "none";
+	document.getElementById("myButton1").value="View Map";
+  }
+}
+	</script>
+	</head>
+<body>
+	<!-- navigational header -->
+	<div class="navsheader" id="top">
+				<div class="onethird lalign">
+					<a href="/search.php" alt="Go back to Search page">
+						<img src="/images/png/fb-nav.png" height="35"/>
+					</a>
+				</div>
+				<div class="onethird calign"><span class="babelctrl">			<script type="text/javascript">
+				function r( id ) {
+					var babelurl = document.getElementById( id ).value;
+					if ( babelurl )
+						top.location.href = babelurl;
+				}
+
+				window.addEventListener('pageshow', function (event) {
+				var select = document.getElementById('babelctrl');
+				if (select) {
+					for (var i = 0; i < select.options.length; i++) {
+						if (select.options[i].defaultSelected) {
+							select.selectedIndex = i;
+							break;
+						}
+					}
+				}
+			});
+			</script><label for="babelctrl">Language:&nbsp</label><select id="babelctrl" name="babelctrl" onchange="r(this.id);"><option value="/routing.helper.php?id=1043&lang=bahasa">Bahasa Malay/Indonesian</option>
+<option value="/routing.helper.php?id=1043&lang=bangla">Bangla</option>
+<option value="/routing.helper.php?id=1043&lang=scchinese">Chinese (Simplified)</option>
+<option value="/routing.helper.php?id=1043&lang=chinese">Chinese (Traditional)</option>
+<option value="/routing.helper.php?id=1043&lang=german">Deutsch</option>
+<option value="/routing.helper.php?id=1043" selected="selected">English</option>
+<option value="/routing.helper.php?id=1043&lang=spanish">Espa�ol</option>
+<option value="/routing.helper.php?id=1043&lang=farsi">Farsi</option>
+<option value="/routing.helper.php?id=1043&lang=french">Fran�ais</option>
+<option value="/routing.helper.php?id=1043&lang=greek">Greek</option>
+<option value="/routing.helper.php?id=1043&lang=hindi">Hindi</option>
+<option value="/routing.helper.php?id=1043&lang=italian">Italiano</option>
+<option value="/routing.helper.php?id=1043&lang=laos">Lao</option>
+<option value="/routing.helper.php?id=1043&lang=dutch">Nederlands</option>
+<option value="/routing.helper.php?id=1043&lang=portuguese">Portugu�s (Br)</option>
+<option value="/routing.helper.php?id=1043&lang=portuguese_po">Portugu�s (Pt)</option>
+<option value="/routing.helper.php?id=1043&lang=russian">Russian</option>
+<option value="/routing.helper.php?id=1043&lang=swedish">Swedish</option>
+<option value="/routing.helper.php?id=1043&lang=thai">Thai</option>
+<option value="/routing.helper.php?id=1043&lang=vietnamese">Vietnamese</option>
+<option value="/routing.helper.php?id=1043&lang=japanese">Japanese</option>
+<option value="/routing.helper.php?id=1043&lang=arabic">Arabic</option>
+<option value="/routing.helper.php?id=1043&lang=turkish">Turkish</option>
+<option value="/routing.helper.php?id=1043&lang=myanmar">Myanmar</option></select></span><br>
+			<a href="/country/FaoAreaList.php?ID=1043&GenusName=Sardinella&SpeciesName=aurita&Scientific=Sardinella+aurita">FAO areas</a> |
+			<a href="/TrophicEco/EcosysList.php?ID=1043&GenusName=Sardinella&SpeciesName=aurita">Ecosystem</a> |
+			<a href="/museum/OccurrencesList.php?genus=Sardinella&species=aurita">Occurences</a> |
+			<a href="/map/CRIAMapper/CRIAMapViewer.php?genus=Sardinella&species=aurita">Point Map</a>
+		</div>
+				<div class="onethird ralign"><a href="/manual/English/FishbaseThe_Countries_Table.htm" target="_blank">More info</a>&nbsp;|
+<a href="/manual/French/FishbaseRpartition.htm#00392ac9" target="_blank">Plus d'info.</a>&nbsp;|
+<a href="/manual/Portuguese/Distribution.htm#The_country_table" target="_blank">Mais info</a></div>
+			</div>	<br>
+	<!-- body -->
+	<div class="pheader">
+		<span class="genusHeader">
+		<a href="/summary/SpeciesSummary.php?genusname=Sardinella&speciesname=aurita">Sardinella aurita</a></span> was reported from
+		99 territories
+		<hr style="width:400px;">
+	</div>
+	<div class="info" style="margin-top: -30px; margin-left: auto;margin-right: auto; text-align: left; width: 530px;">
+		<br>
+		<br><a href="#table1">Table 1</a>: the species is currently present in 95 of them (endemic, native, introduced);
+		<br><a href="#table2">Table 2</a>: possible in 4 of them (stray, questionable);
+		<br><a href="#table3">Table 3</a>: absent from 0 of them (extirpated, not established, misidentification, error).
+		<br><a href="#table4">Table 4</a>: all reports listed together.
+	</div>
+	<br>
+	<div style="width:650px; margin-left:auto; margin-right:auto; text-align:left;">
+		<u><strong>Distribution</strong></u>: Atlantic Ocean: West African coast (Ref. <a href='../references/FBRefSummary.php?ID=2849'>2849</a>, <a href='../references/FBRefSummary.php?ID=3509'>3509</a>, <a href='../references/FBRefSummary.php?ID=5286'>5286</a>, <a href='../references/FBRefSummary.php?ID=121197'>121197</a>) from Gibraltar southward to Saldanha Bay in South Africa (Ref. <a href='../references/FBRefSummary.php?ID=188'>188</a>, <a href='../references/FBRefSummary.php?ID=81269'>81269</a>, <a href='../references/FBRefSummary.php?ID=81631'>81631</a>), especially in the three West African upwelling areas, from Mauritania to Guinea, from Côte d'Ivoire to Ghana and from Gabon to Angola (Ref. <a href='../references/FBRefSummary.php?ID=121197'>121197</a>); also in Mediterranean Sea (Ref. <a href='../references/FBRefSummary.php?ID=188'>188</a>, <a href='../references/FBRefSummary.php?ID=6683'>6683</a>, <a href='../references/FBRefSummary.php?ID=81631'>81631</a>) and Black Sea (Ref. <a href='../references/FBRefSummary.php?ID=188'>188</a>, <a href='../references/FBRefSummary.php?ID=6683'>6683</a>). In western Atlantic Ocean from Cape Cod in USA to Argentina (Ref. <a href='../references/FBRefSummary.php?ID=188'>188</a>, <a href='../references/FBRefSummary.php?ID=5286'>5286</a>), including Bahamas, Antilles, Gulf of Mexico and the Caribbean coast (Ref. <a href='../references/FBRefSummary.php?ID=26938'>26938</a>).
+		
+	</div>
+
+
+	<div class="infonav" style="width:950px; padding:0px;">
+		<div class="onethird lalign">
+		</div>
+		<div class="onethird calign" >
+		</div>
+
+		<div class="onethird ralign">
+			<!-- n = 99 -->
+			<!--Begin Mod 06/27/17 Shelumiel Ortiz-->
+						<!-- <form name="mailx_$i" method='post' action='https://fishbase.ca/mail/MailForm.php'> -->
+			<!--  -->
+			<!-- <input type="hidden" name="code" value="5">
+			<input type="hidden" name="pagefrom" value='http://www.fishbase.se/Country/1043'>
+			<a href="javascript:document.mailx_$i.submit()">Comments & Corrections</a>
+			</form> -->
+			<!--End Mod 06/27/17 Shelumiel Ortiz-->
+			
+	<form name='mailx' method='post' action='https://fishbase.ca/mail/MailForm.php'>
+		<input type='hidden' name='code' value='5'>
+		<input type='hidden' name='pagefrom' value='http://www.fishbase.se/Country/1043 - Stockholm, Sweden'>
+		<a href='javascript:document.mailx.submit()'>Comments & Corrections</a>
+	</form>
+			</div>
+	</div>
+
+
+
+    <input onclick="toggleMap()" type="button" value="View Map" id="myButton1"></input>
+
+	<div class="infonav">
+		<a id="howto" href="javascript:;" >How to read map</a>
+	</div>
+	<!-- ********************************************************************************-->
+	<div id="showhowto" style="display:none; width:650px; margin-left:auto; margin-right:auto; text-align:left;">
+
+
+		<strong>How to read the map</strong><br><br>
+		The literature species report in a territory is represented by an icon (a circle) in the middle of the
+		territory polygon. <br>
+		<u>Important</u>: a report in the literature does not necessarily mean that the species is currently
+		present in the territory! There are errors in literature, misidentifications, and some species have
+		been locally or globally extirpated or eradicated. <br><br>
+		The patterns and colours of the icon give 4 additional indications (see the legend under the map
+		for the signification of the different colours and patterns): <br>
+		<ul>
+			<li>
+				Presence status: the colour of the ring (green: Present; orange: Possible; red:
+				Absent)
+			</li>
+			<li>
+				Introduction status: a white 'i' in the middle of the circle indicates that the species has been introduced,
+				if the presence ring is green it means that the species established itself or that we don't know the current presence status,
+				if the presence ring is red it means that the species did not established itself.
+			</li>
+			<li>
+				Threat status: the pattern of the ring (not dashed: not threatened or no information;
+				dashed: any status indicating that the species has a national threatened). <br>
+				<u>Important</u>: This is the national threatened status, not the global IUCN one.
+			</li>
+			<li>
+				Salinity status = milieu: the colours in the middle circle (blue: Marine; green: Brackish;
+				light blue: freshwater; dark green: Land).
+			</li>
+		</ul>
+		<br>
+		<strong>How to interpret the map</strong> <br>
+		<ul>
+			<li>
+			The icon in a territory polygon indicates that the species has been reported at least once in
+			the territory, BUT NOT NECESSARILY that it is present IN THE ENTIRE TERRITORY.
+			</li>
+			<li>
+			It is particularly the case for large territory such as Brazil, USA, Canada, Russia, China,
+			India, Indonesia, Australia, etc.
+			</li>
+			<li>
+			For example, a number of freshwater species present in western European territories are
+			also present in the western part of Russia, but not beyond the Ural mountains. Still the
+			icon for Russia is placed in its Asian part.
+			</li>
+			<li>
+			The icon is placed approximately in the middle of the territory, even for the species that
+			are marine only.
+			</li>
+			<li>
+			For marine species, it does not mean either that the species is present in all oceanic coasts
+			of the territories (e.g., Altlantic and Pacific for USA and Canada).
+			</li>
+			<li>
+			So the map needs to be interpreted carefully, but we think it helps to give a quick view
+			of the distribution by territory, in a better way than the textual list of territories when it is
+			over a dozen territories.
+			</li>
+		</ul>
+	</div>
+
+	<div id="SpeciesMAp">
+		<iframe class="iframe1" src="countryListMap.php?ID=1043&GenusName=Sardinella&SpeciesName=aurita" width="1030" height="560" style="border:none;" name="Match Centre"></iframe>
+    </div>
+	<!-- ********************************************************************************-->
+
+
+
+
+<!-- Present -->
+
+	<div class="pheader" id="table1">
+		<small>Table 1:  Present in 95 territories  (endemic, native, introduced)</small>
+	</div>
+	
+	<table cellpadding="0" cellspacing="0" border="1" width="10%" align="center" id="dataTable2" class="basic">
+		<thead>
+		<tr>
+			<th width="2%">Continent</th>
+			<th width="2%" colspan="2">Territory</th>
+			<!-- <th width="5%">ABB</th> -->
+			<th width="2%">Occurrence</th>
+			<!--<th width="35%"></th>-->
+			<th width="2%">Main Ref.</th>
+		</tr>
+		</thead>
+		<tbody>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Albania&genusname=Sardinella&speciesname=aurita&vc_code=008&speccode=1043">Albania</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=008">ALB</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Algeria&genusname=Sardinella&speciesname=aurita&vc_code=012&speccode=1043">Algeria</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=012">DZA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=121103&speccode=1043" target="_blank">121103</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Angola&genusname=Sardinella&speciesname=aurita&vc_code=024&speccode=1043">Angola</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=024">AGO</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=3166&speccode=1043" target="_blank">3166</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Anguilla&genusname=Sardinella&speciesname=aurita&vc_code=660&speccode=1043">Anguilla</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=660">AIA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Antigua and Barbuda&genusname=Sardinella&speciesname=aurita&vc_code=028&speccode=1043">Antigua and Barbuda</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=028">ATG</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Argentina&genusname=Sardinella&speciesname=aurita&vc_code=032&speccode=1043">Argentina</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=032">ARG</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Aruba&genusname=Sardinella&speciesname=aurita&vc_code=533&speccode=1043">Aruba</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=533">ABW</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Bahamas&genusname=Sardinella&speciesname=aurita&vc_code=044&speccode=1043">Bahamas</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=044">BHS</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=5521&speccode=1043" target="_blank">5521</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Barbados&genusname=Sardinella&speciesname=aurita&vc_code=052&speccode=1043">Barbados</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=052">BRB</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Belize&genusname=Sardinella&speciesname=aurita&vc_code=084&speccode=1043">Belize</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=084">BLZ</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Benin&genusname=Sardinella&speciesname=aurita&vc_code=204&speccode=1043">Benin</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=204">BEN</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=2945&speccode=1043" target="_blank">2945</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Bermuda&genusname=Sardinella&speciesname=aurita&vc_code=060&speccode=1043">Bermuda</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=060">BMU</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Bosnia and Herzegovina&genusname=Sardinella&speciesname=aurita&vc_code=070&speccode=1043">Bosnia and Herzegovina</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=070">BIH</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6683&speccode=1043" target="_blank">6683</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Brazil&genusname=Sardinella&speciesname=aurita&vc_code=076&speccode=1043">Brazil</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=076">BRA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=British Virgin Islands (GB)&genusname=Sardinella&speciesname=aurita&vc_code=092&speccode=1043">British Virgin Islands (GB)</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=092">VGB</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Bulgaria&genusname=Sardinella&speciesname=aurita&vc_code=100&speccode=1043">Bulgaria</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=100">BGR</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Cabo Verde&genusname=Sardinella&speciesname=aurita&vc_code=132&speccode=1043">Cabo Verde</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=132">CPV</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=94080&speccode=1043" target="_blank">94080</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Cameroon&genusname=Sardinella&speciesname=aurita&vc_code=120&speccode=1043">Cameroon</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=120">CMR</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=51193&speccode=1043" target="_blank">51193</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Canary Islands&genusname=Sardinella&speciesname=aurita&vc_code=724A&speccode=1043">Canary Islands</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=724A">CNY</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6808&speccode=1043" target="_blank">6808</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Cayman Islands&genusname=Sardinella&speciesname=aurita&vc_code=136&speccode=1043">Cayman Islands</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=136">CYM</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Colombia&genusname=Sardinella&speciesname=aurita&vc_code=170&speccode=1043">Colombia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=170">COL</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Congo (Brazzaville)&genusname=Sardinella&speciesname=aurita&vc_code=178&speccode=1043">Congo (Brazzaville)</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=178">COG</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=86940&speccode=1043" target="_blank">86940</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Congo (Kinshasa) Dem. Rep.&genusname=Sardinella&speciesname=aurita&vc_code=180&speccode=1043">Congo (Kinshasa) Dem. Rep.</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=180">COD</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=86940&speccode=1043" target="_blank">86940</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Costa Rica&genusname=Sardinella&speciesname=aurita&vc_code=188&speccode=1043">Costa Rica</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=188">CRI</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Côte d'Ivoire / Ivory coast&genusname=Sardinella&speciesname=aurita&vc_code=384&speccode=1043">Côte d'Ivoire / Ivory coast</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=384">CIV</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=101082&speccode=1043" target="_blank">101082</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Croatia&genusname=Sardinella&speciesname=aurita&vc_code=191&speccode=1043">Croatia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=191">HRV</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6683&speccode=1043" target="_blank">6683</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Cuba&genusname=Sardinella&speciesname=aurita&vc_code=192&speccode=1043">Cuba</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=192">CUB</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=54206&speccode=1043" target="_blank">54206</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Curaçao&genusname=Sardinella&speciesname=aurita&vc_code=531&speccode=1043">Curaçao</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=531">CUW</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Cyprus&genusname=Sardinella&speciesname=aurita&vc_code=196&speccode=1043">Cyprus</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=196">CYP</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Dominica&genusname=Sardinella&speciesname=aurita&vc_code=212&speccode=1043">Dominica</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=212">DMA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Dominican Republic&genusname=Sardinella&speciesname=aurita&vc_code=214&speccode=1043">Dominican Republic</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=214">DOM</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Egypt&genusname=Sardinella&speciesname=aurita&vc_code=818&speccode=1043">Egypt</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=818">EGY</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=121229&speccode=1043" target="_blank">121229</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Equatorial Guinea&genusname=Sardinella&speciesname=aurita&vc_code=226&speccode=1043">Equatorial Guinea</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=226">GNQ</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=France&genusname=Sardinella&speciesname=aurita&vc_code=250&speccode=1043">France</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=250">FRA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=116450&speccode=1043" target="_blank">116450</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=French Guiana&genusname=Sardinella&speciesname=aurita&vc_code=254&speccode=1043">French Guiana</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=254">GUF</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Gabon&genusname=Sardinella&speciesname=aurita&vc_code=266&speccode=1043">Gabon</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=266">GAB</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=127434&speccode=1043" target="_blank">127434</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Gambia&genusname=Sardinella&speciesname=aurita&vc_code=270&speccode=1043">Gambia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=270">GMB</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4102&speccode=1043" target="_blank">4102</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Georgia&genusname=Sardinella&speciesname=aurita&vc_code=268&speccode=1043">Georgia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=268">GEO</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Ghana&genusname=Sardinella&speciesname=aurita&vc_code=288&speccode=1043">Ghana</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=288">GHA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=66928&speccode=1043" target="_blank">66928</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Gibraltar&genusname=Sardinella&speciesname=aurita&vc_code=292&speccode=1043">Gibraltar</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=292">GIB</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Greece&genusname=Sardinella&speciesname=aurita&vc_code=300&speccode=1043">Greece</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=300">GRC</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=113897&speccode=1043" target="_blank">113897</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Grenada&genusname=Sardinella&speciesname=aurita&vc_code=308&speccode=1043">Grenada</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=308">GRD</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Guadeloupe&genusname=Sardinella&speciesname=aurita&vc_code=312&speccode=1043">Guadeloupe</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=312">GLP</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Guatemala&genusname=Sardinella&speciesname=aurita&vc_code=320&speccode=1043">Guatemala</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=320">GTM</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Guinea&genusname=Sardinella&speciesname=aurita&vc_code=324&speccode=1043">Guinea</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=324">GIN</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Guinea-Bissau&genusname=Sardinella&speciesname=aurita&vc_code=624&speccode=1043">Guinea-Bissau</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=624">GNB</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=26999&speccode=1043" target="_blank">26999</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Guyana&genusname=Sardinella&speciesname=aurita&vc_code=328&speccode=1043">Guyana</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=328">GUY</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Haiti&genusname=Sardinella&speciesname=aurita&vc_code=332&speccode=1043">Haiti</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=332">HTI</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Honduras&genusname=Sardinella&speciesname=aurita&vc_code=340&speccode=1043">Honduras</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=340">HND</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Israel&genusname=Sardinella&speciesname=aurita&vc_code=376&speccode=1043">Israel</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=376">ISR</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=121114&speccode=1043" target="_blank">121114</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Italy&genusname=Sardinella&speciesname=aurita&vc_code=380&speccode=1043">Italy</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=380">ITA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Jamaica&genusname=Sardinella&speciesname=aurita&vc_code=388&speccode=1043">Jamaica</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=388">JAM</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Lebanon&genusname=Sardinella&speciesname=aurita&vc_code=422&speccode=1043">Lebanon</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=422">LBN</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=124113&speccode=1043" target="_blank">124113</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Liberia&genusname=Sardinella&speciesname=aurita&vc_code=430&speccode=1043">Liberia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=430">LBR</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Libya&genusname=Sardinella&speciesname=aurita&vc_code=434&speccode=1043">Libya</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=434">LBY</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=58989&speccode=1043" target="_blank">58989</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Madeira Islands&genusname=Sardinella&speciesname=aurita&vc_code=620A&speccode=1043">Madeira Islands</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=620A">MRA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=74541&speccode=1043" target="_blank">74541</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Malta&genusname=Sardinella&speciesname=aurita&vc_code=470&speccode=1043">Malta</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=470">MLT</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=33971&speccode=1043" target="_blank">33971</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Martinique&genusname=Sardinella&speciesname=aurita&vc_code=474&speccode=1043">Martinique</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=474">MTQ</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Mauritania&genusname=Sardinella&speciesname=aurita&vc_code=478&speccode=1043">Mauritania</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=478">MRT</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=5377&speccode=1043" target="_blank">5377</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Mexico&genusname=Sardinella&speciesname=aurita&vc_code=484&speccode=1043">Mexico</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=484">MEX</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Monaco&genusname=Sardinella&speciesname=aurita&vc_code=492&speccode=1043">Monaco</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=492">MCO</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Montenegro&genusname=Sardinella&speciesname=aurita&vc_code=499&speccode=1043">Montenegro</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=499">MNE</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Montserrat&genusname=Sardinella&speciesname=aurita&vc_code=500&speccode=1043">Montserrat</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=500">MSR</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Morocco&genusname=Sardinella&speciesname=aurita&vc_code=504&speccode=1043">Morocco</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=504">MAR</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=5286&speccode=1043" target="_blank">5286</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Namibia&genusname=Sardinella&speciesname=aurita&vc_code=516&speccode=1043">Namibia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=516">NAM</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=27121&speccode=1043" target="_blank">27121</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Netherlands Antilles&genusname=Sardinella&speciesname=aurita&vc_code=532&speccode=1043">Netherlands Antilles</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=532">ANT</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Nicaragua&genusname=Sardinella&speciesname=aurita&vc_code=558&speccode=1043">Nicaragua</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=558">NIC</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Nigeria&genusname=Sardinella&speciesname=aurita&vc_code=566&speccode=1043">Nigeria</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=566">NGA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Panama&genusname=Sardinella&speciesname=aurita&vc_code=591&speccode=1043">Panama</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=591">PAN</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Portugal&genusname=Sardinella&speciesname=aurita&vc_code=620&speccode=1043">Portugal</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=620">PRT</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=2849&speccode=1043" target="_blank">2849</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Puerto Rico&genusname=Sardinella&speciesname=aurita&vc_code=630&speccode=1043">Puerto Rico</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=630">PRI</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Romania&genusname=Sardinella&speciesname=aurita&vc_code=642&speccode=1043">Romania</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=642">ROU</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=2849&speccode=1043" target="_blank">2849</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Russia / Russian Federation&genusname=Sardinella&speciesname=aurita&vc_code=643&speccode=1043">Russia / Russian Federation</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=643">RUS</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=126062&speccode=1043" target="_blank">126062</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Saint Kitts and Nevis&genusname=Sardinella&speciesname=aurita&vc_code=659&speccode=1043">Saint Kitts and Nevis</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=659">KNA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Saint Lucia&genusname=Sardinella&speciesname=aurita&vc_code=662&speccode=1043">Saint Lucia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=662">LCA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Saint Vincent and Grenadines&genusname=Sardinella&speciesname=aurita&vc_code=670&speccode=1043">Saint Vincent and Grenadines</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=670">VCT</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=São Tomé and Príncipe&genusname=Sardinella&speciesname=aurita&vc_code=678&speccode=1043">São Tomé and Príncipe</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=678">STP</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=34088&speccode=1043" target="_blank">34088</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Senegal&genusname=Sardinella&speciesname=aurita&vc_code=686&speccode=1043">Senegal</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=686">SEN</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Sierra Leone&genusname=Sardinella&speciesname=aurita&vc_code=694&speccode=1043">Sierra Leone</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=694">SLE</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=12749&speccode=1043" target="_blank">12749</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Slovenia&genusname=Sardinella&speciesname=aurita&vc_code=705&speccode=1043">Slovenia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=705">SVN</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6683&speccode=1043" target="_blank">6683</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=South Africa&genusname=Sardinella&speciesname=aurita&vc_code=710&speccode=1043">South Africa</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=710">ZAF</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=3259&speccode=1043" target="_blank">3259</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Spain&genusname=Sardinella&speciesname=aurita&vc_code=724&speccode=1043">Spain</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=724">ESP</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=26178&speccode=1043" target="_blank">26178</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Suriname&genusname=Sardinella&speciesname=aurita&vc_code=740&speccode=1043">Suriname</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=740">SUR</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Syria&genusname=Sardinella&speciesname=aurita&vc_code=760&speccode=1043">Syria</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=760">SYR</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Togo&genusname=Sardinella&speciesname=aurita&vc_code=768&speccode=1043">Togo</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=768">TGO</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=91660&speccode=1043" target="_blank">91660</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Trinidad and Tobago&genusname=Sardinella&speciesname=aurita&vc_code=780&speccode=1043">Trinidad and Tobago</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=780">TTO</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Tunisia&genusname=Sardinella&speciesname=aurita&vc_code=788&speccode=1043">Tunisia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=788">TUN</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=121101&speccode=1043" target="_blank">121101</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Türkiye&genusname=Sardinella&speciesname=aurita&vc_code=792&speccode=1043">Türkiye</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=792">TUR</a></td>
+			<td>native						<img src="/images/mapicons/PTM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PTM.gif' > <br />
+			Present						<br />Threatened <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=57855&speccode=1043" target="_blank">57855</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Turks and Caicos Islands&genusname=Sardinella&speciesname=aurita&vc_code=796&speccode=1043">Turks and Caicos Islands</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=796">TCA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Ukraine&genusname=Sardinella&speciesname=aurita&vc_code=804&speccode=1043">Ukraine</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=804">UKR</a></td>
+			<td>native						<img src="/images/mapicons/PNB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNB.gif' > <br />
+			Present						 <br />
+			Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=171&speccode=1043" target="_blank">171</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Uruguay&genusname=Sardinella&speciesname=aurita&vc_code=858&speccode=1043">Uruguay</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=858">URY</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=117371&speccode=1043" target="_blank">117371</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=US America (contiguous states)&genusname=Sardinella&speciesname=aurita&vc_code=840&speccode=1043">US America (contiguous states)</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=840">USA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=US Virgin Islands (US)&genusname=Sardinella&speciesname=aurita&vc_code=850&speccode=1043">US Virgin Islands (US)</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=850">VIR</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Venezuela&genusname=Sardinella&speciesname=aurita&vc_code=862&speccode=1043">Venezuela</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=862">VEN</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Western Sahara&genusname=Sardinella&speciesname=aurita&vc_code=732&speccode=1043">Western Sahara</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=732">ESH</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=121226&speccode=1043" target="_blank">121226</a>			</td>
+		</tr>
+				</tbody>
+	</table>
+<!-- end -->
+
+
+<!-- Potential -->
+
+	<div class="pheader" id="table2">
+		<br><small>Table 2:  Possible in 4 territories  (stray, questionable)</small>
+	</div>
+
+	
+	<table cellpadding="0" cellspacing="0" border="1" width="10%" align="center" id="dataTable3" class="basic">
+		<thead>
+		<tr>
+			<th width="2%">Continent</th>
+			<th width="2%" colspan="2">Territory</th>
+			<!-- <th width="5%">ABB</th> -->
+			<th width="2%">Occurrence</th>
+			<!--<th width="35%"></th>-->
+			<th width="2%">Main Ref.</th>
+		</tr>
+		</thead>
+		<tbody>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=China&genusname=Sardinella&speciesname=aurita&vc_code=156&speccode=1043">China</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=156">CHN</a></td>
+			<td>questionable						<img src="/images/mapicons/ONM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/ONM.gif'> <br />
+			Possible						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=47439&speccode=1043" target="_blank">47439</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Hong Kong&genusname=Sardinella&speciesname=aurita&vc_code=344&speccode=1043">Hong Kong</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=344">HKG</a></td>
+			<td>questionable						<img src="/images/mapicons/ONM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/ONM.gif'> <br />
+			Possible						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=31075&speccode=1043" target="_blank">31075</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Taiwan / Chinese Taipei&genusname=Sardinella&speciesname=aurita&vc_code=156A&speccode=1043">Taiwan / Chinese Taipei</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=156A">TWN</a></td>
+			<td>questionable						<img src="/images/mapicons/ONMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/ONMB.gif'> <br />
+			Possible						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=47843&speccode=1043" target="_blank">47843</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Viet Nam&genusname=Sardinella&speciesname=aurita&vc_code=704&speccode=1043">Viet Nam</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=704">VNM</a></td>
+			<td>questionable						<img src="/images/mapicons/ONM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/ONM.gif'> <br />
+			Possible						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=9706&speccode=1043" target="_blank">9706</a>			</td>
+		</tr>
+				</tbody>
+	</table>
+
+<!-- end -->
+
+
+<!-- Absent -->
+
+	<br>
+		<div class="pheader" id="table4">
+	<small>Table 4:  Reported from 99 territories.</small>
+	</div>
+	<table cellpadding="0" cellspacing="0" border="1" width="10%" align="center" id="dataTable" class="basic">
+		<thead>
+		<tr>
+			<th width="2%">Continent</th>
+			<th width="2%" colspan="2">Territory</th>
+			<!-- <th width="5%">ABB</th> -->
+			<th width="2%">Occurrence</th>
+			<!--<th width="35%"></th>-->
+			<th width="2%">Main Ref.</th>
+		</tr>
+		</thead>
+		<tbody>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Albania&genusname=Sardinella&speciesname=aurita&vc_code=008&speccode=1043">Albania</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=008">ALB</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Algeria&genusname=Sardinella&speciesname=aurita&vc_code=012&speccode=1043">Algeria</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=012">DZA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=121103&speccode=1043" target="_blank">121103</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Angola&genusname=Sardinella&speciesname=aurita&vc_code=024&speccode=1043">Angola</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=024">AGO</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=3166&speccode=1043" target="_blank">3166</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Anguilla&genusname=Sardinella&speciesname=aurita&vc_code=660&speccode=1043">Anguilla</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=660">AIA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Antigua and Barbuda&genusname=Sardinella&speciesname=aurita&vc_code=028&speccode=1043">Antigua and Barbuda</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=028">ATG</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Argentina&genusname=Sardinella&speciesname=aurita&vc_code=032&speccode=1043">Argentina</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=032">ARG</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Aruba&genusname=Sardinella&speciesname=aurita&vc_code=533&speccode=1043">Aruba</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=533">ABW</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Bahamas&genusname=Sardinella&speciesname=aurita&vc_code=044&speccode=1043">Bahamas</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=044">BHS</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=5521&speccode=1043" target="_blank">5521</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Barbados&genusname=Sardinella&speciesname=aurita&vc_code=052&speccode=1043">Barbados</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=052">BRB</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Belize&genusname=Sardinella&speciesname=aurita&vc_code=084&speccode=1043">Belize</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=084">BLZ</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Benin&genusname=Sardinella&speciesname=aurita&vc_code=204&speccode=1043">Benin</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=204">BEN</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=2945&speccode=1043" target="_blank">2945</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Bermuda&genusname=Sardinella&speciesname=aurita&vc_code=060&speccode=1043">Bermuda</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=060">BMU</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Bosnia and Herzegovina&genusname=Sardinella&speciesname=aurita&vc_code=070&speccode=1043">Bosnia and Herzegovina</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=070">BIH</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6683&speccode=1043" target="_blank">6683</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Brazil&genusname=Sardinella&speciesname=aurita&vc_code=076&speccode=1043">Brazil</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=076">BRA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=British Virgin Islands (GB)&genusname=Sardinella&speciesname=aurita&vc_code=092&speccode=1043">British Virgin Islands (GB)</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=092">VGB</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Bulgaria&genusname=Sardinella&speciesname=aurita&vc_code=100&speccode=1043">Bulgaria</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=100">BGR</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Cabo Verde&genusname=Sardinella&speciesname=aurita&vc_code=132&speccode=1043">Cabo Verde</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=132">CPV</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=94080&speccode=1043" target="_blank">94080</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Cameroon&genusname=Sardinella&speciesname=aurita&vc_code=120&speccode=1043">Cameroon</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=120">CMR</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=51193&speccode=1043" target="_blank">51193</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Canary Islands&genusname=Sardinella&speciesname=aurita&vc_code=724A&speccode=1043">Canary Islands</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=724A">CNY</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6808&speccode=1043" target="_blank">6808</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Cayman Islands&genusname=Sardinella&speciesname=aurita&vc_code=136&speccode=1043">Cayman Islands</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=136">CYM</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=China&genusname=Sardinella&speciesname=aurita&vc_code=156&speccode=1043">China</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=156">CHN</a></td>
+			<td>questionable						<img src="/images/mapicons/ONM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/ONM.gif'> <br />
+			Possible						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=47439&speccode=1043" target="_blank">47439</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Colombia&genusname=Sardinella&speciesname=aurita&vc_code=170&speccode=1043">Colombia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=170">COL</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Congo (Brazzaville)&genusname=Sardinella&speciesname=aurita&vc_code=178&speccode=1043">Congo (Brazzaville)</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=178">COG</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=86940&speccode=1043" target="_blank">86940</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Congo (Kinshasa) Dem. Rep.&genusname=Sardinella&speciesname=aurita&vc_code=180&speccode=1043">Congo (Kinshasa) Dem. Rep.</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=180">COD</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=86940&speccode=1043" target="_blank">86940</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Costa Rica&genusname=Sardinella&speciesname=aurita&vc_code=188&speccode=1043">Costa Rica</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=188">CRI</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Côte d'Ivoire / Ivory coast&genusname=Sardinella&speciesname=aurita&vc_code=384&speccode=1043">Côte d'Ivoire / Ivory coast</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=384">CIV</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=101082&speccode=1043" target="_blank">101082</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Croatia&genusname=Sardinella&speciesname=aurita&vc_code=191&speccode=1043">Croatia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=191">HRV</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6683&speccode=1043" target="_blank">6683</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Cuba&genusname=Sardinella&speciesname=aurita&vc_code=192&speccode=1043">Cuba</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=192">CUB</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=54206&speccode=1043" target="_blank">54206</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Curaçao&genusname=Sardinella&speciesname=aurita&vc_code=531&speccode=1043">Curaçao</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=531">CUW</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Cyprus&genusname=Sardinella&speciesname=aurita&vc_code=196&speccode=1043">Cyprus</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=196">CYP</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Dominica&genusname=Sardinella&speciesname=aurita&vc_code=212&speccode=1043">Dominica</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=212">DMA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Dominican Republic&genusname=Sardinella&speciesname=aurita&vc_code=214&speccode=1043">Dominican Republic</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=214">DOM</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Egypt&genusname=Sardinella&speciesname=aurita&vc_code=818&speccode=1043">Egypt</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=818">EGY</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=121229&speccode=1043" target="_blank">121229</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Equatorial Guinea&genusname=Sardinella&speciesname=aurita&vc_code=226&speccode=1043">Equatorial Guinea</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=226">GNQ</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=France&genusname=Sardinella&speciesname=aurita&vc_code=250&speccode=1043">France</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=250">FRA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=116450&speccode=1043" target="_blank">116450</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=French Guiana&genusname=Sardinella&speciesname=aurita&vc_code=254&speccode=1043">French Guiana</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=254">GUF</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Gabon&genusname=Sardinella&speciesname=aurita&vc_code=266&speccode=1043">Gabon</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=266">GAB</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=127434&speccode=1043" target="_blank">127434</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Gambia&genusname=Sardinella&speciesname=aurita&vc_code=270&speccode=1043">Gambia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=270">GMB</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4102&speccode=1043" target="_blank">4102</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Georgia&genusname=Sardinella&speciesname=aurita&vc_code=268&speccode=1043">Georgia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=268">GEO</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Ghana&genusname=Sardinella&speciesname=aurita&vc_code=288&speccode=1043">Ghana</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=288">GHA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=66928&speccode=1043" target="_blank">66928</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Gibraltar&genusname=Sardinella&speciesname=aurita&vc_code=292&speccode=1043">Gibraltar</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=292">GIB</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Greece&genusname=Sardinella&speciesname=aurita&vc_code=300&speccode=1043">Greece</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=300">GRC</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=113897&speccode=1043" target="_blank">113897</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Grenada&genusname=Sardinella&speciesname=aurita&vc_code=308&speccode=1043">Grenada</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=308">GRD</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Guadeloupe&genusname=Sardinella&speciesname=aurita&vc_code=312&speccode=1043">Guadeloupe</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=312">GLP</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Guatemala&genusname=Sardinella&speciesname=aurita&vc_code=320&speccode=1043">Guatemala</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=320">GTM</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Guinea&genusname=Sardinella&speciesname=aurita&vc_code=324&speccode=1043">Guinea</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=324">GIN</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Guinea-Bissau&genusname=Sardinella&speciesname=aurita&vc_code=624&speccode=1043">Guinea-Bissau</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=624">GNB</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=26999&speccode=1043" target="_blank">26999</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Guyana&genusname=Sardinella&speciesname=aurita&vc_code=328&speccode=1043">Guyana</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=328">GUY</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Haiti&genusname=Sardinella&speciesname=aurita&vc_code=332&speccode=1043">Haiti</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=332">HTI</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Honduras&genusname=Sardinella&speciesname=aurita&vc_code=340&speccode=1043">Honduras</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=340">HND</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Hong Kong&genusname=Sardinella&speciesname=aurita&vc_code=344&speccode=1043">Hong Kong</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=344">HKG</a></td>
+			<td>questionable						<img src="/images/mapicons/ONM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/ONM.gif'> <br />
+			Possible						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=31075&speccode=1043" target="_blank">31075</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Israel&genusname=Sardinella&speciesname=aurita&vc_code=376&speccode=1043">Israel</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=376">ISR</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=121114&speccode=1043" target="_blank">121114</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Italy&genusname=Sardinella&speciesname=aurita&vc_code=380&speccode=1043">Italy</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=380">ITA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Jamaica&genusname=Sardinella&speciesname=aurita&vc_code=388&speccode=1043">Jamaica</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=388">JAM</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Lebanon&genusname=Sardinella&speciesname=aurita&vc_code=422&speccode=1043">Lebanon</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=422">LBN</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=124113&speccode=1043" target="_blank">124113</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Liberia&genusname=Sardinella&speciesname=aurita&vc_code=430&speccode=1043">Liberia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=430">LBR</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Libya&genusname=Sardinella&speciesname=aurita&vc_code=434&speccode=1043">Libya</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=434">LBY</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=58989&speccode=1043" target="_blank">58989</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Madeira Islands&genusname=Sardinella&speciesname=aurita&vc_code=620A&speccode=1043">Madeira Islands</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=620A">MRA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=74541&speccode=1043" target="_blank">74541</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Malta&genusname=Sardinella&speciesname=aurita&vc_code=470&speccode=1043">Malta</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=470">MLT</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=33971&speccode=1043" target="_blank">33971</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Martinique&genusname=Sardinella&speciesname=aurita&vc_code=474&speccode=1043">Martinique</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=474">MTQ</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Mauritania&genusname=Sardinella&speciesname=aurita&vc_code=478&speccode=1043">Mauritania</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=478">MRT</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=5377&speccode=1043" target="_blank">5377</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Mexico&genusname=Sardinella&speciesname=aurita&vc_code=484&speccode=1043">Mexico</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=484">MEX</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Monaco&genusname=Sardinella&speciesname=aurita&vc_code=492&speccode=1043">Monaco</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=492">MCO</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Montenegro&genusname=Sardinella&speciesname=aurita&vc_code=499&speccode=1043">Montenegro</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=499">MNE</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Montserrat&genusname=Sardinella&speciesname=aurita&vc_code=500&speccode=1043">Montserrat</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=500">MSR</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Morocco&genusname=Sardinella&speciesname=aurita&vc_code=504&speccode=1043">Morocco</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=504">MAR</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=5286&speccode=1043" target="_blank">5286</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Namibia&genusname=Sardinella&speciesname=aurita&vc_code=516&speccode=1043">Namibia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=516">NAM</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=27121&speccode=1043" target="_blank">27121</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Netherlands Antilles&genusname=Sardinella&speciesname=aurita&vc_code=532&speccode=1043">Netherlands Antilles</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=532">ANT</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Nicaragua&genusname=Sardinella&speciesname=aurita&vc_code=558&speccode=1043">Nicaragua</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=558">NIC</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Nigeria&genusname=Sardinella&speciesname=aurita&vc_code=566&speccode=1043">Nigeria</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=566">NGA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Panama&genusname=Sardinella&speciesname=aurita&vc_code=591&speccode=1043">Panama</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=591">PAN</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Portugal&genusname=Sardinella&speciesname=aurita&vc_code=620&speccode=1043">Portugal</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=620">PRT</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=2849&speccode=1043" target="_blank">2849</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Puerto Rico&genusname=Sardinella&speciesname=aurita&vc_code=630&speccode=1043">Puerto Rico</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=630">PRI</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Romania&genusname=Sardinella&speciesname=aurita&vc_code=642&speccode=1043">Romania</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=642">ROU</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=2849&speccode=1043" target="_blank">2849</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Russia / Russian Federation&genusname=Sardinella&speciesname=aurita&vc_code=643&speccode=1043">Russia / Russian Federation</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=643">RUS</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=126062&speccode=1043" target="_blank">126062</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Saint Kitts and Nevis&genusname=Sardinella&speciesname=aurita&vc_code=659&speccode=1043">Saint Kitts and Nevis</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=659">KNA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Saint Lucia&genusname=Sardinella&speciesname=aurita&vc_code=662&speccode=1043">Saint Lucia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=662">LCA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Saint Vincent and Grenadines&genusname=Sardinella&speciesname=aurita&vc_code=670&speccode=1043">Saint Vincent and Grenadines</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=670">VCT</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=São Tomé and Príncipe&genusname=Sardinella&speciesname=aurita&vc_code=678&speccode=1043">São Tomé and Príncipe</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=678">STP</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=34088&speccode=1043" target="_blank">34088</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Senegal&genusname=Sardinella&speciesname=aurita&vc_code=686&speccode=1043">Senegal</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=686">SEN</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Sierra Leone&genusname=Sardinella&speciesname=aurita&vc_code=694&speccode=1043">Sierra Leone</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=694">SLE</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=12749&speccode=1043" target="_blank">12749</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Slovenia&genusname=Sardinella&speciesname=aurita&vc_code=705&speccode=1043">Slovenia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=705">SVN</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6683&speccode=1043" target="_blank">6683</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=South Africa&genusname=Sardinella&speciesname=aurita&vc_code=710&speccode=1043">South Africa</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=710">ZAF</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=3259&speccode=1043" target="_blank">3259</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Spain&genusname=Sardinella&speciesname=aurita&vc_code=724&speccode=1043">Spain</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=724">ESP</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=26178&speccode=1043" target="_blank">26178</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Suriname&genusname=Sardinella&speciesname=aurita&vc_code=740&speccode=1043">Suriname</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=740">SUR</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Syria&genusname=Sardinella&speciesname=aurita&vc_code=760&speccode=1043">Syria</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=760">SYR</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Taiwan / Chinese Taipei&genusname=Sardinella&speciesname=aurita&vc_code=156A&speccode=1043">Taiwan / Chinese Taipei</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=156A">TWN</a></td>
+			<td>questionable						<img src="/images/mapicons/ONMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/ONMB.gif'> <br />
+			Possible						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=47843&speccode=1043" target="_blank">47843</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Togo&genusname=Sardinella&speciesname=aurita&vc_code=768&speccode=1043">Togo</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=768">TGO</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=91660&speccode=1043" target="_blank">91660</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Trinidad and Tobago&genusname=Sardinella&speciesname=aurita&vc_code=780&speccode=1043">Trinidad and Tobago</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=780">TTO</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Tunisia&genusname=Sardinella&speciesname=aurita&vc_code=788&speccode=1043">Tunisia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=788">TUN</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=121101&speccode=1043" target="_blank">121101</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Türkiye&genusname=Sardinella&speciesname=aurita&vc_code=792&speccode=1043">Türkiye</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=792">TUR</a></td>
+			<td>native						<img src="/images/mapicons/PTM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PTM.gif'> <br />
+			Present						<br />Threatened <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=57855&speccode=1043" target="_blank">57855</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Turks and Caicos Islands&genusname=Sardinella&speciesname=aurita&vc_code=796&speccode=1043">Turks and Caicos Islands</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=796">TCA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Ukraine&genusname=Sardinella&speciesname=aurita&vc_code=804&speccode=1043">Ukraine</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=804">UKR</a></td>
+			<td>native						<img src="/images/mapicons/PNB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNB.gif'> <br />
+			Present						 <br />
+			Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=171&speccode=1043" target="_blank">171</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Uruguay&genusname=Sardinella&speciesname=aurita&vc_code=858&speccode=1043">Uruguay</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=858">URY</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=117371&speccode=1043" target="_blank">117371</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=US America (contiguous states)&genusname=Sardinella&speciesname=aurita&vc_code=840&speccode=1043">US America (contiguous states)</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=840">USA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=US Virgin Islands (US)&genusname=Sardinella&speciesname=aurita&vc_code=850&speccode=1043">US Virgin Islands (US)</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=850">VIR</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Venezuela&genusname=Sardinella&speciesname=aurita&vc_code=862&speccode=1043">Venezuela</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=862">VEN</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=188&speccode=1043" target="_blank">188</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Viet Nam&genusname=Sardinella&speciesname=aurita&vc_code=704&speccode=1043">Viet Nam</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=704">VNM</a></td>
+			<td>questionable						<img src="/images/mapicons/ONM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/ONM.gif'> <br />
+			Possible						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=9706&speccode=1043" target="_blank">9706</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1059&ctry=Western Sahara&genusname=Sardinella&speciesname=aurita&vc_code=732&speccode=1043">Western Sahara</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=732">ESH</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=121226&speccode=1043" target="_blank">121226</a>			</td>
+		</tr>
+				</tbody>
+	</table>
+<!-- end -->
+
+	<div style="width:800px; margin-left:auto; margin-right:auto;">
+	<p>
+		<i><img align="left" src="/images/png/BioFresh.png" alt="" width="50"><img align="right" src="/images/gifs/EU_FP7.gif" width="50" alt="">The map in this page was supported by BioFresh that has received funding from the <br> European Union's Seventh Programme for research, technological development and demonstration under grant agreement No 226874 </i>
+	</p>
+	</div>
+
+	<!-- footer -->
+	<div class="sfooter">
+						<div class="onethird lalign"><a href="/search.php">Back to Search</a></div>
+						<div class="onethird calign"></div>
+						<div class="onethird ralign"><a href="#">Back to Top</a></div>
+					</div>
+	<!-- development log -->
+	<div class="devlog">
+		cfm script by <a href="/collaborators/CollaboratorSummary.php?id=405">eagbayani</a>, 10.05.99&nbsp;,&nbsp;
+		php script by <a href="/collaborators/CollaboratorSummary.php?id=1812">rolavides</a>, 04/02/08&nbsp;,&nbsp;
+		last modified by <a href="/collaborators/CollaboratorSummary.php?id=2600">sortiz</a>, 06.27.17
+	</div>
+	<h1>
+
+	<!--[START] Modified by VCAgbay for faster loading of country list page, Jan. 12, 2021-->
+     <!--script defer="defer" type="text/javascript">
+	var centerLatArr = <--?php echo json_encode($centerLatArr); ?>;
+	var centerLonArr = <--?php echo json_encode($centerLonArr); ?>;
+	var filenameArr = <--?php echo json_encode($filenameArr2); ?>;
+	var countryArr = <--?php echo json_encode($countryArr); ?>;
+	var cpArr = <--?php echo json_encode($cpArr);  ?>;
+	var statusArr = <--?php echo json_encode($statusArr); ?>;
+	var threatArr = <--?php echo json_encode($threatArr); ?>;
+	var salArr = <--?php echo json_encode($salArr); ?>;
+	var stArr = <--?php echo json_encode($stArr); ?>;
+
+	// DONT TOUCH
+		function handler(request) {
+			json = new OpenLayers.Format.JSON();
+			// if the response was XML, try the parsed doc
+			// alert(request.responseXML);
+			// otherwise, you've got the response text
+			// coords = json.read(request.responseText);
+			// alert(request.responseText);
+			// and don't forget you've got status codes
+			// alert(request.status);
+			// and of course you can get headers
+			// alert(request.getAllResponseHeaders());
+			// etc.
+		}
+		// var request = OpenLayers.Request.GET({
+		// 	url: "http://fishbase/stacys_tools/mapping/getLatLongTest1.php",
+		// 	callback: handler
+		// });
+		var options = {
+				//maxExtent: new OpenLayers.Bounds(-180.025, -89.975, 179.975, 90.025),
+				restrictedExtent: new OpenLayers.Bounds(-180.025, -89.975, 179.975, 90.025),
+	            //minResolution: "auto",
+	            minResolution: 0.05,
+	            minExtent: new OpenLayers.Bounds(-1, -1, 1, 1),
+	            maxResolution: 0.375,
+	            maxExtent: new OpenLayers.Bounds(-180, -90, 180, 90),
+	            numZoomLevels: 5,
+
+
+
+			}
+        var map = new OpenLayers.Map('map',options);
+
+
+		//var wms =new OpenLayers.Layer.WMS(
+        //           "HYP_HR:HYP_HR - Tiled", "http://fishbase.ca/geoserver/HYP_HR/wms",
+        //            {
+        //                "LAYERS": 'HYP_HR:HYP_HR',
+        //                "STYLES": '',
+        //                // "sphericalMercator": true
+        //            },
+        //            {
+        //            	transitionEffect: 'resize'
+        //            }
+        //
+        //        );
+
+        var wms =new OpenLayers.Layer.WMS(
+                   "world_rob:world_rob - Tiled", "http://www.fishbase.ca/geoserver/world_rob/wms",
+                    {
+                        "LAYERS": 'world_rob:world_rob',
+                        "STYLES": '',
+                        // "sphericalMercator": true
+                    },
+                    {
+                    	transitionEffect: 'resize'
+                    }
+
+                );
+
+        // var label =new OpenLayers.Layer.WMS(
+        //             "world_rob:rob_label - Tiled", "http://192.168.204.72:8080/geoserver/world_rob/wms",
+        //             {
+        //                 "LAYERS": 'world_rob:rob_label',
+        //                 transparent: true
+        //             },
+        //             {
+        //             	visibility: false,
+        //             	transitionEffect: 'resize'
+        //             }
+        //         );
+
+        var vectorLayer = new OpenLayers.Layer.Vector("Overlay");
+
+
+		// map.events.on({ "zoomend": function (e) {
+		//     if (this.getZoom() >= 1) {
+		//       label.setVisibility(true);
+		//     }
+		//     else {
+		//       label.setVisibility(false);
+		//     }
+		//   }
+		// });
+     // DONT TOUCH
+
+
+		function createFeatures() {
+            //var extent = map.getExtent();
+            var features = [];
+			var uLon = 120;
+			var uLat = 14;
+
+			var robProjection = new Robinson(360, 0, 0, 0);
+
+			 for(var i=0; i < centerLatArr.length; i++) {
+			 	var one = robProjection.project(centerLatArr[i],centerLonArr[i]);
+                features.push(new OpenLayers.Feature.Vector(
+                    new OpenLayers.Geometry.Point(one.pointx,one.pointy),
+					{description: '<strong>'+countryArr[i]+ '</strong>' + '<br/>' + cpArr[i] + '(' + stArr[i] + ')' + statusArr[i] + '<br />' + threatArr[i] + salArr[i]} ,
+					// {externalGraphic: 'mapicons/ANB.gif', graphicHeight: 6, graphicWidth: 6}
+					{externalGraphic: '/images/mapicons/' + filenameArr[i], graphicHeight: 20, graphicWidth: 20}
+				));
+            }
+
+            // for(var i=0; i<10; ++i) {
+                // features.push(new OpenLayers.Feature.Vector(
+                    // new OpenLayers.Geometry.Point(uLon, uLat),
+					// {some:'data'},
+					// {externalGraphic: 'mapicons/ANB.gif', graphicHeight: 21, graphicWidth: 16}
+				// ));
+
+				// uLon++;
+				// uLat++;
+            // }
+
+            return features;
+        }
+
+		/*function createFeatures(x) {
+            var features = [];
+
+            for(var i=0; i<x.length; ++i) {
+                features.push(new OpenLayers.Feature.Vector(
+                    new OpenLayers.Geometry.Point(x[i][0], x[i][1])
+				));
+            }
+            return features;
+        }*/
+
+		var feature = new OpenLayers.Feature.Vector(
+			new OpenLayers.Geometry.Point(120, 14),
+			{some:'data'},
+			{externalGraphic: 'mapicons/ANB.gif', graphicHeight: 21, graphicWidth: 16}
+		);
+
+		vectorLayer.addFeatures(createFeatures());
+        map.addLayers([wms, vectorLayer]);
+        map.zoomToMaxExtent();
+
+
+    //Add a selector control to the vectorLayer with popup functions
+    var controls = {
+      selector: new OpenLayers.Control.SelectFeature(vectorLayer, { onSelect: createPopup, onUnselect: destroyPopup })
+    };
+
+    function createPopup(feature) {
+      feature.popup = new OpenLayers.Popup.FramedCloud("pop",
+          feature.geometry.getBounds().getCenterLonLat(),
+          null,
+          '<div class="markerContent">'+feature.attributes.description+'</div>',
+          null,
+          true,
+          function() { controls['selector'].unselectAll(); }
+      );
+      //feature.popup.closeOnMove = true;
+      map.addPopup(feature.popup);
+    }
+
+    function destroyPopup(feature) {
+      feature.popup.destroy();
+      feature.popup = null;
+    }
+
+    map.addControl(controls['selector']);
+    controls['selector'].activate();
+
+     map.addControl(new OpenLayers.Control.MousePosition({  numDigits: 0 }));
+      </script-->
+	  <!--[END] Modified by VCAgbay for faster loading of country list page, Jan. 12, 2021-->
+  <script>
+$('.hastip').tooltipsy({
+    offset: [10, 0],
+    css: {
+        'padding': '10px',
+        'min-width': '100px',
+        'color': '#303030',
+        'background-color': '#f5f5b5',
+        'border': '1px solid #deca7e',
+        '-moz-box-shadow': '0 0 10px rgba(0, 0, 0, .5)',
+        '-webkit-box-shadow': '0 0 10px rgba(0, 0, 0, .5)',
+        'box-shadow': '0 0 10px rgba(0, 0, 0, .5)',
+        'text-shadow': 'none',
+        'text-align':' left'
+    }
+});
+
+$( "#howto" ).click(function() {
+	if($( "#showhowto" ).is(":visible")){
+		$( "#showhowto" ).hide();
+		$("#howto").text("How to read map");
+
+	}else{
+		$( "#showhowto" ).show();
+		$("#howto").text("Hide");
+	}
+});
+$( "#hidehowto" ).click(function() {
+  $( "#showhowto" ).hide();
+});
+  </script>
+</body>
+</html>

@@ -1,0 +1,738 @@
+
+
+    <!-- Display Cookie Consent Banner -->
+    <link rel="stylesheet" type="text/css" href="/css/cookie-consent.css">
+
+    <div id="cookie-consent-container" style="display:none;">
+        <div id="cookie-consent-banner">
+            <div class="cookie-consent-banner-item">
+                <p>
+                   This website uses cookies to enhance your browsing experience and ensure the functionality of our site. For more detailed information about the types of cookies we use and how we protect your privacy, please visit our <a href='../cookieMoreinfo.php' target='_blank'>Privacy Information</a> page.
+                </p>
+            </div>
+            <div class="cookie-consent-banner-item">
+                <button id="accept-all">Accept All</button>
+                <button id="accept-necessary">Accept Necessary Cookies Only</button>
+                <button id="cookie-settings">Cookie Settings</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Overlay -->
+    <div id="overlay"></div>
+
+    <!-- Cookie Settings Dialog -->
+    <div id="cookie-settings-dialog">
+        <span id="close-dialog">&times;</span>
+        <h3>Cookie Settings</h3>
+        <p>This website uses different types of cookies to enhance your experience. Please select your preferences below:</p>
+
+        <label>
+           <div class="cookie-categ">
+                <span>Strictly Necessary</span>
+                <label class="switch">
+
+                    <input type="checkbox" id="necessary-toggle" checked disabled>
+                    <span class="slider"></span>
+                </label>
+            </div>
+            <p>
+                These cookies are essential for the website to function properly. They include session cookies, which help maintain your session while you navigate the site, as well as cookies that remember your language preferences and other essential functionalities. Without these cookies, certain features of the website cannot be provided.
+            </p>
+        </label>
+
+        <label>
+            <div class="cookie-categ">
+                <span>Performance</span>
+                <label class="switch">
+                    <input type="checkbox" id="performance-toggle">
+                    <span class="slider"></span>
+                </label>
+            </div>
+            <p>
+                These cookies help us understand how visitors interact with our website by collecting and reporting information anonymously. For example, we use Google Analytics to generate web statistics, which helps us improve our website's performance and user experience. These cookies may track information such as the pages visited, time spent on the site, and any errors encountered.
+            </p>
+        </label>
+
+        <button id="save-close">Save and Close</button>
+    </div>
+    <script src='/libs/jquery/scripts/cookie.js'></script>
+<!DOCTYPE html>
+<html xmlns="https://www.w3.org/1999/xhtml" xml:lang="en" lang="en" xmlns:fb="http://ogp.me/ns/fb#">
+
+<head>
+	<meta property="og:title" content="Solea solea summary page" />
+	<meta property="og:type" content="website" />
+	<meta property="og:url" content="https://www.fishbase.us/summary/Solea-solea.html" />
+	<meta property="og:image" content="https://www.fishbase.us/images/thumbnails/jpg/tn_Sosol_u4.jpg" />
+	<meta property="og:site_name" content="FishBase" />
+	<meta property="fb:app_id" content="149230358545215" />
+
+	<meta charset="utf-8">
+	<meta name='keywords' content="Solea solea, Common sole, , Soles, gamefish , maturity">
+	<title>Solea solea,  Common sole  : fisheries, aquaculture, gamefish, aquarium</title>
+	<link rel="stylesheet" href="/fishbase.css" type="text/css">
+	<link rel="stylesheet" href="/css/speciessummary_layout.css" type="text/css">
+
+	<link rel="stylesheet" href="/css/spsum.css" type="text/css">
+	<link href="/libs/jquery/css/jquery-ui-custom.css" rel="stylesheet" type="text/css"/>
+	<script language="javascript" src="/includes/ajax/ajax.js"></script>
+	<script type="text/javascript" src="/libs/jquery/jquery.js"></script>
+	<script src='/libs/jquery/jquery-ui-min.js'></script>
+	<script src='/libs/jquery/scripts/speciessummary.js'></script>
+	<script src="/jquery/ImageAspectRatio.js"></script>
+	<!--
+	<script>
+	  window.fbAsyncInit = function() {
+		FB.init({
+		  appId      : '149230358545215', // App ID
+		  channelUrl : 'https://www.fishbase.us/channel.php', // Channel File
+		  status     : true, // check login status
+		  cookie     : true, // enable cookies to allow the server to access the session
+		  xfbml      : true  // parse XFBML
+		});
+		// Track likes in google analytics
+		FB.Event.subscribe('edge.create', function(targetUrl) {
+			_gaq.push(['_trackSocial', 'facebook', 'like', targetUrl]);
+		});
+		// Track unlikes in google analytics
+		FB.Event.subscribe('edge.remove', function(targetUrl) {
+		  _gaq.push(['_trackSocial', 'facebook', 'unlike', targetUrl]);
+		});
+		// Track Share in google analytics
+		FB.Event.subscribe('message.send', function(targetUrl) {
+		  _gaq.push(['_trackSocial', 'facebook', 'send', targetUrl]);
+		});
+		// Additional initialization code here
+	  };
+
+	  // Load the SDK Asynchronously
+	  (function(d){
+		 var js, id = 'facebook-jssdk', ref = d.getElementsByTagName('script')[0];
+		 if (d.getElementById(id)) {return;}
+		 js = d.createElement('script'); js.id = id; js.async = true;
+		 js.src = "//connect.facebook.net/en_US/all.js";
+		 ref.parentNode.insertBefore(js, ref);
+	   }(document));
+	</script>
+
+	<script>(function(d, s, id) {
+	  var js, fjs = d.getElementsByTagName(s)[0];
+	  if (d.getElementById(id)) return;
+	  js = d.createElement(s); js.id = id;
+	  js.src = "//connect.facebook.net/en_US/all.js#xfbml=1&appId=149230358545215";
+	  fjs.parentNode.insertBefore(js, fjs);
+	}(document, 'script', 'facebook-jssdk'));</script>
+	-->
+	</head>
+
+<body>
+	<!-- AD section -->
+	<div id="ss-ad">
+			</div>
+
+	<div id="ss-container">
+		<!-- Search Box -->
+		<div id="search-box" title="Search FishBase" style="display:none">
+			<p>Common name (e.g. trout)</p>
+			<form name="fn_comnames" action="/ComNames/CommonNameSearchList.php" method="post">
+				<input type="hidden" name="crit1_fieldname" value="COMNAMES.ComName">
+				<input type="hidden" name="lang" value="English">
+				<input type="hidden" name="resultPage" value="1" />
+				<input type="hidden" name="crit1_fieldtype" value="CHAR">
+
+				<select name="crit1_operator" size="1">
+					<option value="CONTAINS">contains</option>
+					<option value="BEGINS_WITH">begins with</option>
+					<option value="BEGINS_WITH">begins with</option>
+					<option value="ENDS_WITH">ends with</option>
+					<option value="EQUAL" selected>is</option>
+				</select>
+				<input type="text" name="CommonName" id="CommonName" value=""/>
+				<input type="submit" value="search" />
+			</form>
+
+			<p>Genus + Species (e.g. Gadus morhua)</p>
+			<form name="fn_genspec" action="/Nomenclature/ScientificNameSearchList.php?" method="post">
+				<input name="gs" id="gs" size="35" value=""/>
+				<input type="hidden" name="group" value="summary" />
+				<input type="submit" value="search"/>
+			</form>
+		</div>
+		<!-- Top Menu -->
+		<div id="ss-topmenu" class="slabel7">
+			<!-- <fb:like href="https://www.fishbase.us/summary/Solea-solea.html" layout="button_count" width="50" ref="top_sspage"></fb:like> -->
+			<!-- Begin Mod 03/15/17 Shelumiel Ortiz
+			<a href='https://fishbase.us/donate/donate.php'  ><img src='/images/gifs/DonateButton.gif' width='90' alt=''></a>
+			End Mod 03/15/17 Shelumiel Ortiz -->
+			<div>
+				
+		<div id='ss-heading'>
+		<div class='logo'>
+		<a href='/search.php'>
+			<img src='/images/png/fb3.png' alt='Back to search' title='Go back to Search page'>
+		</a>
+		</div>
+		<nav>
+		<ul class='menu-list'>
+			<li class='menu-item'>
+				<a href='#' title='About this page' style='min-height: 23px;'>About this page <span class='arrow'>▾</span></a>
+				<ul class='submenu'>
+					<li><a href='/manual/English/fishbasethe_SPECIES_table.htm' title='More Info on species'>More Info</a></li>
+					<li><a href='/manual/French/FishBaseNomenclature.htm#00358710' title='Plus d info'>Plus d'info</a></li>
+					<li><a href='/manual/Portuguese/Nomenclature.htm#The_Species_table' title='Mais info'>Mais info</a></li>
+				</ul>
+			</li>
+			<li class='menu-item'>
+				<a href='#' title='Languages' style='min-height: 23px;'>Languages <span class='arrow'>▾</span></a>
+				<ul class='submenu'>
+					<li><a href='/summary/SpeciesSummary.php?id=525&lang=arabic' title='Arabic'>Arabic</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=525&lang=bahasa' title='Bahasa Malay/Indonesian'>Bahasa Malay/Indonesian</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=525&lang=bangla' title='Bangla'>Bangla</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=525&lang=scchinese' title='Simplified Chinese'>Chinese(Si)</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=525&lang=chinese' title='Traditional Chinese'>Chinese(Tr)</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=525&lang=german' title='German'>Deutsch</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=525&lang=English' title='English'>English</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=525&lang=spanish' title='Spanish'>Español</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=525&lang=farsi' title='Farsi'>Farsi</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=525&lang=french' title='French'>Français</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=525&lang=greek' title='Greek'>Greek</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=525&lang=hindi' title='Hindi'>Hindi</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=525&lang=italian' title='Italian'>Italiano</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=525&lang=japanese' title='Japanese'>Japanese</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=525&lang=laos' title='Lao'>Lao</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=525&lang=dutch' title='Dutch'>Nederlands</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=525&lang=portuguese' title='Portuguese-Brasil'>Português(Br)</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=525&lang=portuguese_po' title='Portuguese-Portugal'>Português(Pt)</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=525&lang=russian' title='Russian'>Russian</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=525&lang=swedish' title='Swedish'>Swedish</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=525&lang=thai' title='Thai'>Thai</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=525&lang=vietnamese' title='Vietnamese'>Vietnamese</a></li>
+					<li><a href='/summary/SpeciesSummary.php?id=525&lang=myanmar' title='Myanmar'>Myanmar</a></li>
+				</ul>
+			</li>
+			<li class='menu-item'>
+				<a href='#' title='Send us a Feedback' style='min-height: 23px;'>User feedbacks <span class='arrow'>▾</span></a>
+				<ul class='submenu'>
+					<li><a href='javascript:document.mailx.submit()' title='Send us your Comments & Corrections'>Comments & Corrections&emsp13;</a></li>
+					<li><a href='../facebooklinks.php' title='Explore our community support' target='_blank'>Facebook</a></li>
+				</ul>
+			</li>
+			<li class='menu-item'>
+				<a href='../summary/citation.php' title='How to cite FishBase' style='min-height: 23px;'>Citation</a>
+			</li>
+			<li class='menu-item'>
+				<a href='#' title='Uploads Solea solea' style='min-height: 23px;'>Uploads <span class='arrow'>▾</span></a>
+				<ul class='submenu'>
+					<li><a href='https://www.fishbase.us/FishWatcher/url_addform.php?speccode=525' title='Attach your web site to this page'>Attach website</a></li>
+					<li><a href='https://www.fishbase.us/tools/UploadPhoto/start.php?speccode=525' title='Upload photo -  Solea solea'>Upload photo</a></li>
+					<li><a href='/tools/UploadVideo/start_info.php?speccode=525' title='Upload video - Solea solea'>Upload video</a></li>
+					<li><a href='https://www.fishbase.us/tools/upload-ref/start.php?speccode=525'>Upload references&emsp13;</a></li>
+					<li><a href='https://www.fishbase.us/FishWatcher/checkpassword.php?Genus=Solea&Species=solea&vtable=contribution_a'>Fish Watcher</a></li>
+				</ul>
+			</li>
+			<li class='menu-item'>
+				<a fref='#' title='Restricted - Solea solea' style='min-height: 23px;'>Related species <span class='arrow'>▾</span></a>
+				<ul class='submenu'>
+					<li><a style = 'width:128px;' href='../identification/SpeciesList.php?genus=Solea' title='Species in Solea'>Species in <i>Solea</i></a></li>
+					<li><a style = 'width:128px;' href='/identification/SpeciesList.php?famcode=441&areacode=&spines=&fins=' title='Species in Soleidae'>Species in <i>Soleidae</a></i></li>
+				<li style='background: #02CDE5; text-align:center;'>- Classification -</li>
+						<li><a style = 'width:128px;' href='/summary/FamilySummary.php?ID=441' class='sciname' title='Family'>Soleidae</a></li>
+						<li><a style = 'width:128px;' href='/summary/OrdersSummary.php?order=Pleuronectiformes' class='sciname' title='Order'>Pleuronectiformes</a></li>
+						<li><a style = 'width:128px; color:#D9D9D9;' href='#' class='sciname' title='Class'>Teleostei</a></li>
+						<li><a style = 'width:128px; color:#D9D9D9;' href='#' class='sciname' title='Phylum'>Chordata</a></li>
+						<li><a style = 'width:128px; color:#D9D9D9;' href='#' class='sciname' title='Kingdom'>Animalia</a></li>
+				</ul>
+			</li>
+		</ul>
+	</nav>
+	<div class='logo'>
+		<a id='search-button' href='#'>
+		<img src='/images/png/search-logo-new.png' alt='Search' title='Search names'>
+		</a>
+	</div>
+	<div  class='logo'>
+		<a href='https://www.facebook.com/FishBaseProject/' target='_blank'>
+			<img src='/images/png/search-fb.png' height='35' border='0'/>
+		</a>
+	</div>
+	<div  class='logo'>
+		<a href='/donate/donate.php'><img src='/images/gifs/DonateButton.gif' width='90' alt=''></a>
+	</div>
+	</div>			</div>
+		</div>
+
+		<!-- Sci name, Author, FBname section -->
+		<div id="ss-sciname">
+			<h1>
+				<span class='sciname'><b><a href='http://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?genid=618' alt='Catalog of Fishes - Genera' title='Catalog of Fishes - Genera' target='_blank'>Solea</a></b></span> <span class='sciname'><b><a href='http://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=23460' alt='Catalog of Fishes - Species' title='Catalog of Fishes - Species' target='_blank'>solea</a></b></span> (<span class='sheader6 noLinkDesign'><a href='http://en.wikipedia.org/wiki/Carl_Linnaeus' alt='Wiki' title='Wiki' target='_blank'>Linnaeus</a></span>, <span class='sheader6 noLinkDesign'><a href='http://researcharchive.calacademy.org/research/ichthyology/catalog/getref.asp?id=2787' alt='Catalog of Fishes - References' title='Catalog of Fishes - References' target='_blank'>1758</a></span>)			</h1>
+			<span class='sheader2'>
+				Common sole			</span>
+		</div>
+		<!-- Map and photo container -->
+
+		
+		<div id="ss-photomap-container">
+							<!-- Aquamaps -->
+				<div id="ss-map">
+					Add your observation in <a href='https://www.fishbase.us/FishWatcher/checkpassword.php?Genus=Solea&Species=solea&vtable=contribution_a'>Fish Watcher</a><div class="aquamaps"><center>
+<table border='1' cellpadding='2' cellspacing='0' style='font-size : xx-small; font-family : Arial;' width = '350'>
+	<tr>
+		<td align='center'>
+<a href='#' onmouseover='javascript:document.getElementById(&quot;pix&quot;).src=&quot;/images/aquamaps/native/pic_Fis-23272.jpg&quot;'>
+Native range</a> |
+	<a href='#' onmouseover='javascript:document.getElementById(&quot;pix&quot;).src=&quot;/images/aquamaps/suitable/pic_Fis-23272.jpg&quot;'>
+	All suitable habitat</a> |
+	<a href='#' onmouseover='javascript:document.getElementById(&quot;pix&quot;).src=&quot;/images/aquamaps/pointmap/pic_Fis-23272.jpg&quot;'>
+	Point map</a> |
+	<a href='#' onmouseover='javascript:document.getElementById(&quot;pix&quot;).src=&quot;/images/aquamaps/2050/pic_Fis-23272.jpg&quot;'>
+	Year 2050</a></td>
+	</tr>
+	<tr>
+		<td align='center'>
+			<a target='am_Fis-23272' href='//www.aquamaps.org/preMap.php?cache=1&SpecID=Fis-23272'>
+				<img id='pix' src='/images/aquamaps/native/pic_Fis-23272.jpg' alt=''>
+			</a>
+		</td>
+	</tr>
+	<tr>
+		<td align='center' style='font-size : xx-small;'>This map was computer-generated and has not yet been reviewed.</td>
+	</tr>
+	<tr>
+		<td align='center' style='font-size : xx-small;'><font style='font-family : Arial;'>
+		<a target='fb_Fis-23272' href='http:///summary/SpeciesSummary.php?genusname=Solea&speciesname=solea'><i>Solea solea</i></a>
+		&nbsp;
+		<a target='am_org' href='http://www.aquamaps.org'>AquaMaps</a>
+		&nbsp;
+		Data sources: 	<a target='gbif_Fis-23272' href='http://data.gbif.org/occurrences/searchProviders.htm?c[0].s=0&c[0].p=0&c[0].o=Solea solea&c[1].s=28&c[1].p=0&c[1].o=0'>GBIF</a>
+						<a target='obis_Fis-23272' href='http://www.iobis.org/OBISWEB/ObisControllerServlet?category=all&names=data&tableName=0&searchName=127160&x=51&y=9'>OBIS</a>
+		</font></td>
+	</tr>
+</table></center></div>				</div>
+
+						<!-- Species Photo -->
+						<div id="ss-photo">
+				<span>
+					Upload your <a href='https://www.fishbase.us/tools/UploadPhoto/start.php?speccode=525'>photos</a>&nbsp;and&nbsp;<a href='/tools/UploadVideo/start_info.php?speccode=525'>videos</a><BR />				</span>
+				<span class="slabel8">
+				<a href='../photos/ThumbnailsSummary.php?ID=525'>Pictures</a> | <a href='../photos/SpeciesStampsList.php?speccode=525'>Stamps, coins, misc.</a> | <a href='https://www.google.com/images?hl=en&q=Solea+solea&btnG=Search+Images&gbv=2'>Google image</a><div><a style='text-decoration:none;' href='/photos/ThumbnailsSummary.php?ID=525'><img style='margin-top: 0; margin-bottom: 0;' name='prefimage' src='/images/thumbnails/jpg/tn_Sosol_u4.jpg' title ='Image of Solea solea (Common sole)' alt='Image of Solea solea (Common sole)' border='0' ></a></div><span class='sciname slabel8'>Solea solea</span><br/><span class='slabelPicAuthor' >
+					Picture by 
+					<a href='/collaborators/CollaboratorSummary.php?ID=889'>
+					Canosa, C. & B.F. Souto</a><br />
+					</span><!--<script src="/libs/jquery/jquery.js"></script>-->
+<link rel="stylesheet" href="/css/swipeslider.css">
+<script src="/libs/jquery/swipeslider/swipeslider.min.js"></script>
+<script>
+$(window).load(function() {
+	if($("#ss-photo-full").length > 0){			//the photo is full width
+		$('#image-slider').swipeslider({sliderHeight:'27%', autoPlayTimeout: 8000});
+	}else{
+		$('#image-slider').swipeslider({sliderHeight:'52%', autoPlayTimeout: 8000});
+	}
+});
+</script>
+<style>
+.swipslider{
+	max-width: 310px;
+	margin:	auto;
+}
+
+</style>					<!--<span class='sciname'>
+											</span>
+					<br/>
+					<span class="slabel8">
+											</span>-->
+				</span>
+			</div> <!-- ss-photo -->
+		</div> <!-- ss-photomap-container -->
+
+		<!-- Main Content -->
+		<div id="ss-main">
+			<p> <!-- CLASSIFICATION / NAMES -->
+			<h1 class='slabel sleft bottomBorder'>
+				Classification / Names  				<span class="addLinks"> <!-- not bold -->
+				<span class='slabel1 '><a href='/ComNames/CommonNamesList.php?ID=525&GenusName=Solea&SpeciesName=solea&StockCode=541' alt='Common names for Solea solea' title='Common names for Solea solea' target='_blank'>Common names</a></span> | <span class='slabel1 '><a href='../Nomenclature/SynonymsList.php?ID=525&SynCode=23272&GenusName=Solea&SpeciesName=solea' alt='Synonyms for Solea solea' title='Synonyms for Solea solea' target='_blank'>Synonyms</a></span> | Catalog of Fishes(<A href='http://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?genid=618' target='_blank'>genus</A>, <A href='http://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=23460' target='_blank'>species</A>) | <span class='slabel1'><a href='http://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=173002' target='_blank'>ITIS</a></span> | <span class='slabel1'><a href='http://www.catalogueoflife.org/col/search/all/key/Solea+solea/match/1' target='_blank'>CoL</a></span> | <a href='http://www.marinespecies.org/aphia.php?p=taxdetails&id=127160' target='_blank'>WoRMS</a> | <span class='slabel1 ' style='color:gray;'>Cloffa</span>				</span>
+			</h1>
+				<div class="smallSpace">
+				Teleostei (teleosts) > <span class='slabel1 '><a href='/summary/OrdersSummary.php?order=Pleuronectiformes' alt='Pleuronectiformes for Solea solea' title='Pleuronectiformes for Solea solea' target='_blank'>Pleuronectiformes</a></span> (Flatfishes) > <span class='slabel1 '><a href='/summary/FamilySummary.php?ID=441' alt='Soleidae for Solea solea' title='Soleidae for Solea solea' target='_blank'>Soleidae</a></span> (Soles)<br/>						<span>
+							<!-- [START] 02/2022 Mirror Update, incorporated ETYFish in etymology by VCAgbay -->
+							Etymology: <span style="font-style: italic;">Solea:</span> <span>Latin, solea = sandal (shoe); refered to the flat shape of the fish (Ref. <a href='/references/FBRefSummary.php?ID=45335' target='_blank'>45335</a>)</span>.<br>More on author: <span class='slabel1'><a href='http://en.wikipedia.org/wiki/Carl_Linnaeus' alt='Wiki' title='Wiki' target='_blank'>Linnaeus</a></span>.						</span>
+					</div>
+			</p>
+			
+			<!-- start Environment / Climate / Range -->
+			<p>
+				<h1 class='slabel bottomBorder'>
+					Environment: milieu / climate zone / depth range / distribution range					<span class="addLinks">
+						<span class='slabel1 '><a href='../Ecology/FishEcologySummary.php?StockCode=541&GenusName=Solea&SpeciesName=solea' alt='Ecology for Solea solea' title='Ecology for Solea solea' target='_blank'>Ecology</a></span>					</span>
+				</h1>
+				<div class="smallSpace">
+				<span>
+					Marine; brackish;  demersal; oceanodromous (Ref. <A href='../references/FBRefSummary.php?ID=51243'>51243</A>); depth range 0 - 150 m (Ref. <A href='../references/FBRefSummary.php?ID=35388'>35388</A>), usually 10 - 60 m (Ref. <A href='../references/FBRefSummary.php?ID=6302'>6302</A>). Subtropical; 8&deg;C - 24&deg;C (Ref. <A href='../references/FBRefSummary.php?ID=4944'>4944</A>); 64&deg;N -   14&deg;N, 25&deg;W -   38&deg;E (Ref. <A href='../references/FBRefSummary.php?ID=54889'>54889</A>)				</span>
+				</div>
+			</p>
+
+			<!-- start Distribution -->
+			<p>
+				<h1 class='slabel bottomBorder'>
+					Distribution					<span class ='addLinks'>
+					<span class='slabel1 '><a href='/country/CountryList.php?ID=525&GenusName=Solea&SpeciesName=solea' alt='Territories for Solea solea' title='Territories for Solea solea' target='_blank'>Territories</a></span> | <span class='slabel1 '><a href='../country/FaoAreaList.php?ID=525&GenusName=Solea&SpeciesName=solea&fc=441&StockCode=541&Scientific=Solea+solea' alt='FAO areas for Solea solea' title='FAO areas for Solea solea' target='_blank'>FAO areas</a></span> | <span class='slabel1 '><a href='../TrophicEco/EcosysList.php?ID=525&GenusName=Solea&SpeciesName=solea' alt='Ecosystems for Solea solea' title='Ecosystems for Solea solea' target='_blank'>Ecosystems</a></span> | <span class='slabel1 '><a href='../museum/OccurrencesList.php?genus=Solea&species=solea' alt='Occurrences for Solea solea' title='Occurrences for Solea solea' target='_blank'>Occurrences</a></span> | <a href='/map/OccurrenceMapList.php?genus=Solea&species=solea'>Point map</a> | <span class='slabel1 ' style='color:gray;'>Introductions</span> | <span class='slabel1 ' style='color:gray;'>Faunafri</span>				</span>
+				</h1>
+				<div class="smallSpace">
+				<span>
+					Eastern Atlantic:  southward from Trondheim Fjord (including North Sea and western Baltic) and Mediterranean Sea (including Sea of Marmara, Bosporus and southwestern Black Sea) (Ref. <a href='../references/FBRefSummary.php?ID=4710'>4710</a>). Elsewhere, southward to Senegal (Ref. <a href='../references/FBRefSummary.php?ID=4710'>4710</a>), including Cape Verde (Ref. <a href='../references/FBRefSummary.php?ID=5304'>5304</a>).<BR />				</span>
+				</div>
+			</p>
+
+			<p><!-- start Length at First Maturity/Size/Weight/Age -->
+				<h1 class='slabel bottomBorder'>
+					Length at first maturity / Size / Weight / Age<br />				</h1>
+				<div class="smallSpace">
+				<span>
+					Maturity: L<sub>m</sub> <a href=../Reproduction/MaturityList.php?ID=525>30.3</a>&nbsp range ? - ? cm<BR /> Max length : 70.0 cm SL male/unsexed; (Ref. <A href='../references/FBRefSummary.php?ID=4710'>4710</A>); common length : 35.0 cm SL male/unsexed; (Ref. <A href='../references/FBRefSummary.php?ID=5504'>5504</A>); max. published weight: 3.0 kg (Ref. <A href='../references/FBRefSummary.php?ID=5504'>5504</A>); max. reported age: 26 years (Ref. <A href='../references/FBRefSummary.php?ID=32766'>32766</A>)				</span>
+				</div>
+			</p>
+
+			<!-- start Morphology -->
+						<p>
+				<h1 class='slabel bottomBorder'>
+					Short description					<span class="addLinks">
+					<span class='slabel1 '><a href='../keys/ListIDKeys.php?ID=525&GenusName=Solea&SpeciesName=solea' alt='Identification keys for Solea solea' title='Identification keys for Solea solea' target='_blank'>Identification keys</a></span> | <span class='slabel1 '><a href='../physiology/MorphDataList.php?ID=525&GenusName=Solea&SpeciesName=solea' alt='Morphology for Solea solea' title='Morphology for Solea solea' target='_blank'>Morphology</a></span> | <span class='slabel1 '><a href='../physiology/MorphMetList.php?ID=525&GenusName=Solea&SpeciesName=solea' alt='Morphometrics for Solea solea' title='Morphometrics for Solea solea' target='_blank'>Morphometrics</a></span>					</span>
+				</h1>
+				<div class="smallSpace">
+				<span>
+					<a href=../glossary/Glossary.php?language=english&sc=is&q=dorsal%20fin>Dorsal</a> <a href=../glossary/Glossary.php?language=english&sc=is&q=spine>spines</a> (total): 0; <a href=../glossary/Glossary.php?language=english&sc=is&q=dorsal%20fin>Dorsal</a> <a href=../glossary/Glossary.php?language=english&sc=is&q=soft%20ray>soft rays</a> (total): 69 - 97; <a href=../glossary/Glossary.php?language=english&sc=is&q=anal%20fin>Anal</a> <a href=../glossary/Glossary.php?language=english&sc=is&q=spine>spines</a>: 0; <a href=../glossary/Glossary.php?language=english&sc=is&q=anal%20fin>Anal</a> <a href=../glossary/Glossary.php?language=english&sc=is&q=soft%20ray>soft rays</a>: 53 - 80; <a href=../glossary/Glossary.php?language=english&sc=is&q=vertebrae>Vertebrae</a>: 46 - 52. This species is distinguished by the following characters:  body oval, flat and asymmetric; eyes located on right side of head, except in reversed individuals (Ref. <a href='../references/FBRefSummary.php?ID=57416'>57416</a>). Upper eye less than its own diameter from dorsal profile of head (Ref. <a href='../references/FBRefSummary.php?ID=4710'>4710</a>). Anterior nostril on blind side not enlarged (Ref. <a href='../references/FBRefSummary.php?ID=4710'>4710</a>, <a href='../references/FBRefSummary.php?ID=57416'>57416</a>), but surrounded by small rim (Ref. <a href='../references/FBRefSummary.php?ID=57416'>57416</a>). Its distance from front margin of head 1.5-1.9x in its distance from cleft of mouth; anterior nostril on eyed side with backward-pointing tube not or only barely reaching front border of lower eye (Ref. <a href='../references/FBRefSummary.php?ID=4710'>4710</a>). Preopercle covered by skin and opercle entirely scaled; mouth arched and inferior; dorsal and anal fins lacking spinous rays and united to caudal fin by well-developed membrane, but caudal peduncle distinct; dorsal fin originating on horizontal axis through upper eye; pectoral fin on eyed side asymmetrical, with 7-10 rays, and on blind side slightly shorter; straight part of lateral line visible, supratemporal part slightly arched above eyes; body covered with rectangular ctenoid scales (Ref. <a href='../references/FBRefSummary.php?ID=57416'>57416</a>).  
+<br>Body shape&nbsp;(<a href="#" onClick='window.open("/images/png/BodyShapes.png","bshape","height=551,width=409")'>shape guide</a>): short and / or deep;&nbsp;Cross section: flattened.				</span>
+				</div>
+			</p>
+			
+			<!-- Start Biology -->
+			<p>
+			<form action='/glossary/Glossary.php' method='get'>
+			<div class='sleft'>
+				<h1 class='slabel bottomBorder'>
+					Biology					<span class="floatRight">
+						<span class='uploads'>
+				&nbsp;&nbsp;&nbsp;
+				Glossary
+				<input  type='text' name='q' id='q' size='10' maxlength='25' />
+				</span>
+				<span class='submit slabel6'>
+				<input  type='submit' value='Search'> (e.g.  epibenthic)
+				</span>
+			<BR />					</span>
+				</h1>
+			</div>
+
+			</form>
+			<div class="smallSpace">
+			<span>
+				Adults occur at a temperature range of 8.0-24.0°C (Ref. <a href='../references/FBRefSummary.php?ID=4944'>4944</a>).  Usually solitary.  They burrow into sandy and muddy bottoms.  Retreat to deeper water during winter (Ref. <a href='../references/FBRefSummary.php?ID=9988'>9988</a>).  Juveniles are found during the first 2 to 3 years in coastal nurseries (bays and nurseries) before migrating to deeper waters (Ref. <a href='../references/FBRefSummary.php?ID=92286'>92286</a>).  Adults feed on worms, mollusks and small crustaceans at night.  Waden sea is the most important nursery area.  Batch spawner (Ref. <a href='../references/FBRefSummary.php?ID=51846'>51846</a>).  Recruitment is very variable.  Frequently found pelagically during spawning migrations (Ref. <a href='../references/FBRefSummary.php?ID=35388'>35388</a>).  Marketed fresh and frozen; utilized steamed, fried, broiled, microwaved and baked (Ref. <a href='../references/FBRefSummary.php?ID=9988'>9988</a>).			</span>
+			</div>
+			</p>
+
+			<!-- start Reproduction -->
+			<p>
+				<h1 class='slabel bottomBorder'>
+					Life cycle and mating behavior					<span class ='addLinks'>
+					<span class='slabel1 '><a href='/Reproduction/MaturityList.php?ID=525&GenusName=Solea&SpeciesName=solea&fc=441' alt='Maturity for Solea solea' title='Maturity for Solea solea' target='_blank'>Maturity</a></span> | <span class='slabel1 '><a href='../Reproduction/FishReproSummary.php?ID=525&GenusName=Solea&SpeciesName=solea&fc=441&StockCode=541' alt='Reproduction for Solea solea' title='Reproduction for Solea solea' target='_blank'>Reproduction</a></span> | <span class='slabel1 '><a href='/Reproduction/SpawningList.php?ID=525&GenusName=Solea&SpeciesName=solea&fc=441&StockCode=541' alt='Spawning for Solea solea' title='Spawning for Solea solea' target='_blank'>Spawning</a></span> | <span class='slabel1 '><a href='../Reproduction/FishEggInfoSummary.php?ID=525&GenusName=Solea&SpeciesName=solea&fc=441&StockCode=541' alt='Eggs for Solea solea' title='Eggs for Solea solea' target='_blank'>Eggs</a></span> | <span class='slabel1 '><a href='/Reproduction/FecundityList.php?ID=525&GenusName=Solea&SpeciesName=solea&fc=441&StockCode=541' alt='Fecundity for Solea solea' title='Fecundity for Solea solea' target='_blank'>Fecundity</a></span> | <span class='slabel1 '><a href='../Reproduction/LarvaeInfoList.php?ID=525&GenusName=Solea&SpeciesName=solea&stockcode=541' alt='Larvae for Solea solea' title='Larvae for Solea solea' target='_blank'>Larvae</a></span>				</span>
+				</h1>
+				<div class="smallSpace">
+				<span>
+				Spawning takes place in shallow coastal waters at temperatures of 6 - 12°C.  Reproduction starts after 3-5 years of age, when 25-30cm size is reached. Spawning happens  mainly during the months of February-May (for example, off the coasts of Galicia), although in warmer areas
+(such as the Mediterranean), it can occur at the beginning of the winter. Incubation lasts about 5 days (at 1 2°) and larval phase 35 days (at 18°C).
+    				</span>
+				</div>
+			</p>
+
+
+
+			<p> <!-- Main Reference -->
+				<h1 class='slabel bottomBorder'>
+					Main reference  					<span class='slabel1 addLinks'>
+						<span class='slabel1 '><a href='https://www.fishbase.us/tools/upload-ref/start.php?speccode=525' alt='Upload your references for Solea solea' title='Upload your references for Solea solea' target='_blank'>Upload your references</a></span> | <span class='slabel1 '><a href='/references/SummaryRefList.php?ID=525&GenusName=Solea&SpeciesName=solea' alt='References for Solea solea' title='References for Solea solea' target='_blank'>References</a></span> | <span style="color:gray;">Coordinator</span> | <span class='slabel1 '><a href='/collaborators/CollaboratorsList.php?ID=525&Genus=Solea&Species=solea' alt='Collaborators for Solea solea' title='Collaborators for Solea solea' target='_blank'>Collaborators</a></span><BR />					</span>
+				</h1>
+				<div class="smallSpace">
+				<span>
+					<b>Desoutter, M.</b>, 1992. Soleidae. p. 860-865. In C. Levêque, D. Paugy, and G.G. Teugels (eds.) Faune des poissons d'eaux douces et saumâtres d'Afrique de l'Ouest Tome 2. Faune Tropicale n° 28. Musée Royal de l'Afrique Centrale, Tervuren, Belgique and O.R.S.T.O.M., Paris, France, 902. (Ref. <A href='../references/FBRefSummary.php?ID=7395'>7395</A>)<BR />				</span>
+				</div>
+			</p>
+
+			<!-- Start IUCN redlist status -->
+			<p>
+							<div class='sleft sonehalf'>
+					<h1 class='slabel bottomBorder'>
+						IUCN Red List Status   (Ref. <A href='../references/FBRefSummary.php?ID=130435'>130435</A>: Version 2025-2 (Global))<BR />					</h1>
+					<div class="smallSpace">
+					<span>
+						<span class='box' style='background-color:#ffff00'>&nbsp;</span><span class=&quot;black&quot;>&nbsp;<a class=&quot;black&quot; href=https://www.iucnredlist.org/species/198739/15595369 target=&quot;_blank&quot;>Data deficient (DD)</a></span>&nbsp;; Date assessed: <span class='black'>15 July 2014</span>					</span>
+					</div><br>
+				</div>
+					<!-- CITES  -->
+			<div class=''>
+				<h1 class='slabel bottomBorder'>
+					CITES  <BR />
+				</h1>
+				<div class="smallSpace">
+				<span>
+					Not Evaluated				</span>
+				</div><br>
+			</div>
+			<!--Begin Mod 10/16/17 Shelumiel Ortiz-->
+			<!--CMS -->
+			<div class='sonehalf'>
+				<h1 class='slabel bottomBorder'>
+					CMS (Ref. <A href='../references/FBRefSummary.php?ID=116361'>116361</A>)<BR />				</h1>
+				<div class="smallSpace">
+				<span>
+					Not Evaluated				</span>
+				</div><br>
+			</div>
+			<!--End Mod 10/16/17 Shelumiel Ortiz-->
+
+			<!-- Threat to humans -->
+			<div class='rlalign sonehalf'>
+				<h1 class='slabel bottomBorder'>
+					Threat to humans  <BR />				</h1>
+				<div class="smallSpace">
+				<span>
+					<span class='box' style='background-color:#3cb371'>&nbsp;</span> Harmless				</span>
+				</div>
+			</div><br>
+			</p>
+			<br><br><br><br>
+			<!-- Start human uses-->
+			<p>
+				<h1 class='slabel bottomBorder'>
+					Human uses  				</h1>
+				<div class="smallSpace">
+				<span>
+					Fisheries: highly commercial; aquaculture: commercial; gamefish: yes; aquarium: public aquariums				</span>
+				</div>
+
+				<div class="smallSpace">
+				<span>
+					FAO - Aquaculture systems: <a target='_blank' href='https://www.fao.org/fishery/statistics-query/en?dataset=aquaculture' title='FAO Aquaculture Production'>production search</a>Fisheries: <a target='_blank' href='https://www.fao.org/fishery/en/aqspecies/3367/en' title='FAO Species fact sheets' target='_blank'>species profile</a>, <a target='_blank' href='https://www.fao.org/fishery/statistics-query/en?dataset=capture&timeseries=capture_quantity' title='FAO Capture Production'>landings search</a>; Publication: <a href='http://www.fao.org/fishery/publications/query/Solea solea,Common sole*' title='FAO publications' target='_blank'>search</a>  | FIRMS - <a href='http://firms.fao.org/firms/search/species/SOL' title='FIRMS Fishery Marine Resources fact sheets' target='_blank'>Stock assessments</a> | <a href='https://www.fishsource.org/fishbase_query?genus=Solea&specific_descriptor=solea' target='_blank' title='Information for Solea solea fisheries on FishSource'>FishSource</a> | <span class='slabel1'><a href='http://www.seaaroundus.org/data/#/taxa/600525' target='_blank'>Sea Around Us</a></span>				</span>
+				</div><br>
+			</p>
+			<!-- Start CITES -->
+						<!-- start More Information -->
+			<div id='ss-moreinfo-container'>
+				<p>
+					<h1 class='slabel bottomBorder'>
+						More information					</h1>
+					<div class="form-cont">
+						<div class="col-cont">
+							<div class="categ">
+								<span class="categ-title"> Trophic ecology </span><br>
+								<span class='slabel1 categlink'><a href='../TrophicEco/FoodItemsList.php?vstockcode=541&genus=Solea&species=solea' alt='Food items (preys) for Solea solea' title='Food items (preys) for Solea solea' target='_blank'>Food items (preys)</a></span><BR />								<span class='slabel1 categlink'><a href='/TrophicEco/DietCompoList.php?ID=525&GenusName=Solea&SpeciesName=solea&fc=441&StockCode=541' alt='Diet composition for Solea solea' title='Diet composition for Solea solea' target='_blank'>Diet composition</a></span><BR />								<span class='slabel1 categlink' style='color:gray;'>Food consumption</span><BR />								<span class='slabel1 categlink' style='color:gray;'>Food rations</span><BR />								<span class='slabel1 categlink'><a href='../TrophicEco/PredatorList.php?ID=525&GenusName=Solea&SpeciesName=solea' alt='Predators for Solea solea' title='Predators for Solea solea' target='_blank'>Predators</a></span><BR />							</div>
+							<div class="categ">
+								<span class="categ-title"> Ecology </span><br>
+								<span class='slabel1 categlink'><a href='../Ecology/FishEcologySummary.php?StockCode=541&GenusName=Solea&SpeciesName=solea' alt='Ecology for Solea solea' title='Ecology for Solea solea' target='_blank'>Ecology</a></span><BR />								<!-- <span class='slabel1 categlink' style='color:gray;'>
+									Home ranges
+								</span><br> -->
+							</div>
+							<div class="categ">
+								<span class="categ-title"> Population dynamics </span><br>
+								<span class='slabel1 categlink'><a href='/popdyn/PopGrowthList.php?ID=525&GenusName=Solea&SpeciesName=solea&fc=441' alt='Growth parameters for Solea solea' title='Growth parameters for Solea solea' target='_blank'>Growth parameters</a></span><BR />								<span class='slabel1 categlink'><a href='/popdyn/PopCharList.php?ID=525&GenusName=Solea&SpeciesName=solea&fc=441' alt='Max. ages / sizes for Solea solea' title='Max. ages / sizes for Solea solea' target='_blank'>Max. ages / sizes</a></span><BR />								<span class='slabel1 categlink'><a href='/popdyn/LWRelationshipList.php?ID=525&GenusName=Solea&SpeciesName=solea&fc=441' alt='Length-weight rel. for Solea solea' title='Length-weight rel. for Solea solea' target='_blank'>Length-weight rel.</a></span><BR />								<span class='slabel1 categlink'><a href='../popdyn/LLRelationshipList.php?ID=525&GenusName=Solea&SpeciesName=solea&fc=441' alt='Length-length rel. for Solea solea' title='Length-length rel. for Solea solea' target='_blank'>Length-length rel.</a></span><BR />								<span class='slabel1 categlink'><a href='../popdyn/LengthFreqList.php?ID=525' alt='Length-frequencies for Solea solea' title='Length-frequencies for Solea solea' target='_blank'>Length-frequencies</a></span><BR />								<span class='slabel1 categlink'><a href='../summary/biomass.php?id=525' alt='Mass conversion for Solea solea' title='Mass conversion for Solea solea' target='_blank'>Mass conversion</a></span><BR />								<span class='slabel1 categlink'><a href='/Recruitment/RecruitmentList.php?ID=525&GenusName=Solea&SpeciesName=solea' alt='Recruitment for Solea solea' title='Recruitment for Solea solea' target='_blank'>Recruitment</a></span><BR />								<span class='slabel1 categlink'><a href='../Abundance/AbundanceList.php?ID=525&GenusName=Solea&SpeciesName=solea' alt='Abundance for Solea solea' title='Abundance for Solea solea' target='_blank'>Abundance</a></span><BR />							</div>
+						</div>
+						<div class="col-cont">
+							<div class="categ">
+								<span class="categ-title"> Life cycle </span><br>
+								<span class='slabel1 categlink'><a href='../Reproduction/FishReproSummary.php?ID=525&GenusName=Solea&SpeciesName=solea&fc=441&StockCode=541' alt='Reproduction for Solea solea' title='Reproduction for Solea solea' target='_blank'>Reproduction</a></span><BR />								<span class='slabel1 categlink'><a href='/Reproduction/MaturityList.php?ID=525&GenusName=Solea&SpeciesName=solea&fc=441' alt='Maturity for Solea solea' title='Maturity for Solea solea' target='_blank'>Maturity</a></span><BR />								<span class='slabel1 categlink'><a href='/Reproduction/MaturityGillsList.php?ID=525&GenusName=Solea&SpeciesName=solea&fc=441' alt='Maturity/Gills rel. for Solea solea' title='Maturity/Gills rel. for Solea solea' target='_blank'>Maturity/Gills rel.</a></span><BR />								<span class='slabel1 categlink'><a href='/Reproduction/FecundityList.php?ID=525&GenusName=Solea&SpeciesName=solea&fc=441&StockCode=541' alt='Fecundity for Solea solea' title='Fecundity for Solea solea' target='_blank'>Fecundity</a></span><BR />								<span class='slabel1 categlink'><a href='/Reproduction/SpawningList.php?ID=525&GenusName=Solea&SpeciesName=solea&fc=441&StockCode=541' alt='Spawning for Solea solea' title='Spawning for Solea solea' target='_blank'>Spawning</a></span><BR />								<span class='slabel1 categlink' style='color:gray;'>Spawning aggregations</span><BR />								<span class='slabel1 categlink'><a href='../Reproduction/FishEggInfoSummary.php?ID=525&GenusName=Solea&SpeciesName=solea&fc=441&StockCode=541' alt='Eggs for Solea solea' title='Eggs for Solea solea' target='_blank'>Eggs</a></span><BR />								<span class='slabel1 categlink'><a href='../Reproduction/FishEggDevList.php?ID=525&GenusName=Solea&SpeciesName=solea&StockCode=541' alt='Egg development for Solea solea' title='Egg development for Solea solea' target='_blank'>Egg development</a></span><BR />								<span class='slabel1 categlink'><a href='../Reproduction/LarvaeInfoList.php?ID=525&GenusName=Solea&SpeciesName=solea&stockcode=541' alt='Larvae for Solea solea' title='Larvae for Solea solea' target='_blank'>Larvae</a></span><BR />								<span class='slabel1 categlink'><a href='../Reproduction/LarvaeDynaSummary.php?GenusName=Solea&SpeciesName=solea&StockCode=541&ID=525' alt='Larval dynamics for Solea solea' title='Larval dynamics for Solea solea' target='_blank'>Larval dynamics</a></span><BR />							</div>
+							<div class="categ">
+								<span class="categ-title"> Distribution </span><br>
+								<span class='slabel1 categlink'><a href='/country/CountryList.php?ID=525&GenusName=Solea&SpeciesName=solea' alt='Territories for Solea solea' title='Territories for Solea solea' target='_blank'>Territories</a></span><BR />								<span class='slabel1 categlink'><a href='../country/FaoAreaList.php?ID=525&GenusName=Solea&SpeciesName=solea&fc=441&StockCode=541&Scientific=Solea+solea' alt='FAO areas for Solea solea' title='FAO areas for Solea solea' target='_blank'>FAO areas</a></span><BR />								<span class='slabel1 categlink'><a href='../TrophicEco/EcosysList.php?ID=525&GenusName=Solea&SpeciesName=solea' alt='Ecosystems for Solea solea' title='Ecosystems for Solea solea' target='_blank'>Ecosystems</a></span><BR />								<span class='slabel1 categlink'><a href='../museum/OccurrencesList.php?genus=Solea&species=solea' alt='Occurrences for Solea solea' title='Occurrences for Solea solea' target='_blank'>Occurrences</a></span><BR />								<span class='slabel1 categlink' style='color:gray;'>Introductions</span><BR />								<span class='slabel1 categlink' style='color:gray;'>BRUVS - Videos</span><BR />							</div>
+						</div>
+						<div class="col-cont">
+							<div class="categ">
+								<span class="categ-title"> Anatomy </span><br>
+								<span class='slabel1 categlink' style='color:gray;'>Gill area</span><BR />								<span class='slabel1 categlink' style='color:gray;'>Brain</span><BR />								<span class='slabel1 categlink' style='color:gray;'>Otolith</span><BR />							</div>
+							<div class="categ">
+								<span class="categ-title"> Physiology </span><br>
+								<span class='slabel1 categlink'><a href='../Aquaculture/ProcessingList.php?speccode=525&GenusName=Solea&SpeciesName=solea' alt='Body composition for Solea solea' title='Body composition for Solea solea' target='_blank'>Body composition</a></span><BR />								<span class='slabel1 categlink'><a href='../Nutrients/NutrientsList.php?speccode=525&GenusName=Solea&SpeciesName=solea' alt='Nutrients for Solea solea' title='Nutrients for Solea solea' target='_blank'>Nutrients</a></span><BR />								<span class='slabel1 categlink'><a href='../physiology/OxygenDataList.php?ID=525&GenusName=Solea&SpeciesName=solea&fc=441&StockCode=541' alt='Oxygen consumption for Solea solea' title='Oxygen consumption for Solea solea' target='_blank'>Oxygen consumption</a></span><BR />								<span class='slabel1 categlink'><a href='../physiology/SwimTypeList.php?ID=525' alt='Swimming type for Solea solea' title='Swimming type for Solea solea' target='_blank'>Swimming type</a></span><BR />								<span class='slabel1 categlink' style='color:gray;'>Swimming speed</span><BR />								<span class='slabel1 categlink'><a href='../physiology/VisionList.php?id=525' alt='Visual pigments for Solea solea' title='Visual pigments for Solea solea' target='_blank'>Visual pigments</a></span><BR />								<span class='slabel1 categlink' style='color:gray;'>Fish sound</span><BR />								<span class='slabel1 categlink'><a href='../diseases/DiseasesList.php?ID=525&StockCode=541' alt='Diseases & Parasites for Solea solea' title='Diseases & Parasites for Solea solea' target='_blank'>Diseases & Parasites</a></span><BR />								<span class='slabel1 categlink' style='color:gray;'>Toxicity (LC50s)</span><BR />							</div>
+							<div class="categ">
+								<span class="categ-title"> Genetics </span><br>
+								<span class='slabel1 categlink'><a href='../Genetics/GenomeList.php?ID=525&GenusName=Solea&SpeciesName=solea' alt='Genome for Solea solea' title='Genome for Solea solea' target='_blank'>Genome</a></span><BR />								<span class='slabel1 categlink'><a href='../Genetics/FishGeneticsList.php?ID=525&GenusName=Solea&SpeciesName=solea' alt='Genetics for Solea solea' title='Genetics for Solea solea' target='_blank'>Genetics</a></span><BR />								<span class='slabel1 categlink' style='color:gray;'>Heterozygosity</span><BR />								<span class='slabel1 categlink' style='color:gray;'>Heritability</span><BR />								<span class='slabel1 categlink' style='color:gray;'>Genetic Diversity</span><BR />							</div>
+						</div>
+						<div class="col-cont">
+							<div class="categ">
+								<span class="categ-title"> Human related </span><br>
+								<span class='slabel1 categlink' style='color:gray;'>Aquaculture systems</span><BR />								<span class='slabel1 categlink' style='color:gray;'>Aquaculture profiles</span><BR />								<span class='slabel1 categlink' style='color:gray;'>Strains</span><BR />								<span class='slabel1 categlink' style='color:gray;'>Ciguatera cases</span><BR />								<span class='slabel1 categlink'><a href='../photos/SpeciesStampsList.php?speccode=525' alt='Stamps, coins, misc. for Solea solea' title='Stamps, coins, misc. for Solea solea' target='_blank'>Stamps, coins, misc.</a></span><BR />							</div>
+							<div class="categ">
+								<span class="categ-title"> Outreach </span><br>
+								<span class='slabel1 categlink'><a href='/collaborators/CollaboratorsList.php?ID=525&Genus=Solea&Species=solea' alt='Collaborators for Solea solea' title='Collaborators for Solea solea' target='_blank'>Collaborators</a></span><BR />							</div>
+							<div class="categ">
+								<span class="categ-title"> Taxonomy </span><br>
+								<span class='slabel1 categlink'><a href='/ComNames/CommonNamesList.php?ID=525&GenusName=Solea&SpeciesName=solea&StockCode=541' alt='Common names for Solea solea' title='Common names for Solea solea' target='_blank'>Common names</a></span><BR />								<span class='slabel1 categlink'><a href='../Nomenclature/SynonymsList.php?ID=525&SynCode=23272&GenusName=Solea&SpeciesName=solea' alt='Synonyms for Solea solea' title='Synonyms for Solea solea' target='_blank'>Synonyms</a></span><BR />								<span class='slabel1 categlink'><a href='../physiology/MorphDataList.php?ID=525&GenusName=Solea&SpeciesName=solea' alt='Morphology for Solea solea' title='Morphology for Solea solea' target='_blank'>Morphology</a></span><BR />								<span class='slabel1 categlink'><a href='../physiology/MorphMetList.php?ID=525&GenusName=Solea&SpeciesName=solea' alt='Morphometrics for Solea solea' title='Morphometrics for Solea solea' target='_blank'>Morphometrics</a></span><BR />								<span class='slabel1 categlink'><a href='../photos/ThumbnailsSummary.php?ID=525' alt='Pictures for Solea solea' title='Pictures for Solea solea' target='_blank'>Pictures</a></span><BR />							</div>
+							<div class="categ">
+								<span class="categ-title"> References </span><br>
+								<span class='slabel1 categlink'><a href='/references/SummaryRefList.php?ID=525&GenusName=Solea&SpeciesName=solea' alt='References for Solea solea' title='References for Solea solea' target='_blank'>References</a></span><BR />							</div>
+						</div>
+					</div>
+				</p>
+			</div>
+			<!-- start Tools -->
+			<p>
+				<h1 class='slabel bottomBorder fontSize10'>Tools<BR /></h1>
+				<div class="smallSpace">
+				<span>
+					<span class='slabel1 '><a href='../FBQuiz/QuizBiodiv_main.php?speccode=525' alt='Bio-Quiz for Solea solea' title='Bio-Quiz for Solea solea' target='_blank'>Bio-Quiz</a></span> | <span class='slabel1 '><a href='../FieldGuide/FieldGuideSummary.php?GenusName=Solea&SpeciesName=solea&pda=1&sps=' alt='E-book for Solea solea' title='E-book for Solea solea' target='_blank'>E-book</a></span> | <span class='slabel1 '><a href='../FieldGuide/FieldGuideSummary.php?GenusName=Solea&SpeciesName=solea&sps=&print=' alt='Field guide for Solea solea' title='Field guide for Solea solea' target='_blank'>Field guide</a></span> | <span class='slabel1 '><a href='../keys/ListIDKeys.php?ID=525&GenusName=Solea&SpeciesName=solea' alt='Identification keys for Solea solea' title='Identification keys for Solea solea' target='_blank'>Identification keys</a></span> | <span class='slabel1 '><a href='../report/LFAnalysis_step01.php?speccode=525' alt='Length-frequency wizard for Solea solea' title='Length-frequency wizard for Solea solea' target='_blank'>Length-frequency wizard</a></span> | <span class='slabel1 '><a href='/popdyn/KeyFactsSummary_1.php?ID=525&GenusName=Solea&SpeciesName=solea&vStockCode=541&fc=441' alt='Life-history tool for Solea solea' title='Life-history tool for Solea solea' target='_blank'>Life-history tool</a></span> | <span class='slabel1 '><a href='../map/OccurrenceMapList.php?genus=Solea&species=solea' alt='Point map for Solea solea' title='Point map for Solea solea' target='_blank'>Point map</a></span> | 						<!--a href="/tools/Classification/ClassificationTree.php?genus=Solea&species=solea#Soleasolea"> Classification Tree</a-->
+						<span class='slabel1 '><a href='http://www.fishbase.us/CatchMSY/intro.php?genus=Solea&species=solea' alt='Catch-MSY for Solea solea' title='Catch-MSY for Solea solea' target='_blank'>Catch-MSY</a></span> | 				</span>
+				</div>
+			</p>
+			<!-- start Special reports -->
+			<p>
+				<h1 class='slabel bottomBorder fontSize10'>Special reports<BR /> </h1>
+				<div class="smallSpace">
+				<span>
+					<span class='slabel1 '><a href='/Aquaculture/AquamaintList.php?speccode=525&fbx=&rde=' alt='Check for Aquarium maintenance for Solea solea' title='Check for Aquarium maintenance for Solea solea' target='_blank'>Check for Aquarium maintenance</a></span> | <span class='slabel1 '><a href='/summary/FactSheetList.php?speccode=525&src=1' alt='Check for Species Fact Sheets for Solea solea' title='Check for Species Fact Sheets for Solea solea' target='_blank'>Check for Species Fact Sheets</a></span> | <span class='slabel1 '><a href='/summary/FactSheetList.php?speccode=525&src=2' alt='Check for Aquaculture Fact Sheets for Solea solea' title='Check for Aquaculture Fact Sheets for Solea solea' target='_blank'>Check for Aquaculture Fact Sheets</a></span>				</span>
+				</div>
+			</p>
+			<!-- Start Download Zone / Download XML : Kit Elloran -->
+			<p>
+				<h1 class='slabel bottomBorder'>Download XML<BR /></h1>
+				<div class="smallSpace">
+				<span>
+					<span class='slabel1 '><a href='../webservice/summary/fb/showXML.php?identifier=FB-525&ProviderDbase=03' alt='Summary page for Solea solea' title='Summary page for Solea solea' target='_blank'>Summary page</a></span> | <span class='slabel1 '><a href='../webservice/Occurrence/PointData.php?Genus=Solea&Species=solea' alt='Point data for Solea solea' title='Point data for Solea solea' target='_blank'>Point data</a></span> | <span class='slabel1 '><a href='../webservice/comnames/ComNamesXML.php?Genus=Solea&Species=solea' alt='Common names for Solea solea' title='Common names for Solea solea' target='_blank'>Common names</a></span> | <span class='slabel1 '><a href='../webservice/photos/FishPicsList.php?Genus=Solea&Species=solea&type=' alt='Photos for Solea solea' title='Photos for Solea solea' target='_blank'>Photos</a></span>				</span>
+				</div>
+			</p>
+			<!-- start Internet Sources -->
+			<p>
+				<h1 class='slabel bottomBorder fontSize10'>
+					Internet sources<BR />				</h1>
+				<div class="smallSpace">
+				<span>
+					<a href='http://aforo.cmima.csic.es/relatedImages_en.jsp?&genus=Solea&species=solea' target='_blank'>AFORO (otoliths)</a> | <a href='http://aquaticcommons.org/cgi/search/archive/advanced?keywords=Solea+solea' target='_blank'>Aquatic Commons</a> | <span class='slabel1'><a href='http://www.biodiversitylibrary.org/search?SearchTerm=Solea+solea#/names' target='_blank'>BHL</a></span> | <span class='slabel1'>Cloffa</span> | <span class='slabel1'><a href='https://www.fishbase.us/FishWatcher/SpeciesURLList.php?speccode=525' target='_blank'>Websites from users</a></span> | <span class='slabel1'><a href='https://www.fishbase.us/FishWatcher/CollectionsList.php?speccode=525&what=Species' target='_blank'>Check FishWatcher</a></span> | <span class='slabel1'><a href='https://science-libraries.canada.ca/eng/search/?q=Solea+solea' target='_blank'>CISTI</a></span> | <a href='http://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp' target='_blank'>Catalog of Fishes</a>: <A href='http://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?genid=618' target='_blank'>genus</A>, <A href='http://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=23460' target='_blank'>species</A> | <span class='slabel1'><a href='http://www.discoverlife.org/20/q?search=Solea+solea&b=FB525' target='_blank'>DiscoverLife</a></span> | <a href="//doris.ffessm.fr/fiche2.asp?fiche_numero=135" target="_blank">DORIS</a> | <span class='slabel1'><a href='#' onClick='javascript:document.forms.fn_ecotox.submit()' target='_blank'>ECOTOX</a></span> | FAO - Aquaculture systems: <a target='_blank' href='https://www.fao.org/fishery/statistics-query/en?dataset=aquaculture' title='FAO Aquaculture Production'>production search</a>Fisheries: <a target='_blank' href='https://www.fao.org/fishery/en/aqspecies/3367/en' title='FAO Species fact sheets' target='_blank'>species profile</a>, <a target='_blank' href='https://www.fao.org/fishery/statistics-query/en?dataset=capture&timeseries=capture_quantity' title='FAO Capture Production'>landings search</a>; Publication: <a href='http://www.fao.org/fishery/publications/query/Solea solea,Common sole*' title='FAO publications' target='_blank'>search</a>  | <span class='slabel1'>Faunafri</span> | <a href='http://www.fishipedia.fr/fr/poissons/solea-solea' target='_blank'>Fishipedia</a> | <span class='slabel1'>Fishtrace</span> | <a href='http://www.globalbioticinteractions.org/?interactionType=interactsWith&sourceTaxon=FBC%3AFB%3ASpecCode%3A525' target='_blank'>GloBI</a> | <span class='slabel1'><a href='https://books.google.com/books?ie=UTF-8&q=%22Solea+solea%22 OR %22Common+sole%22&btnG=Search' target='_blank'>Google Books</a></span> | <span class='slabel1'><a href='https://scholar.google.com/scholar?q=%22Solea+solea%22 OR %22Common+sole%22&ie=UTF-8&oe=UTF-8&hl=en&btnG=Search' target='_blank'>Google Scholar</a></span> | <span class='slabel1'><a href='https://www.google.com/search?q=%22Solea+solea%22+%22Common+sole%22&time=7&x=44&y=7' target='_blank'>Google</a></span> | <a href="https://igfa.org/Records/Fish-Records.aspx?Fish=Sole&LC=ATR">IGFA World Record</a> | <span class='slabel1'><a href='../topic/NatDBaseList.php?ID=525&fbGenus=Solea&fbSpecies=solea&LDB=' target='_blank'>National databases</a></span> | <span class='slabel1'><a href='https://www.onezoom.org/life/@Solea_solea' target='_blank'>OneZoom</a></span> | <span class='slabel1'><a href='https://tree.opentreeoflife.org/opentree/argus/opentree15.1@ott93302' target='_blank'>Open Tree of Life</a></span> | <a href='http://oto.biodiv.tw/eng/showmulti.php?sc=Solea+solea' target='_blank'>Otolith Atlas of Taiwan Fishes</a> | <span class='slabel1'><a href='../report/ShowAquariumList.php?speccode=525' target='_blank'>Public aquariums</a></span> | <span class='slabel1'><a href='https://www.ncbi.nlm.nih.gov/entrez/query.fcgi?CMD=search&DB=pubmed&term=Solea+solea' target='_blank'>PubMed</a></span> | Reef Life Survey | Socotra Atlas | <span class='slabel1'><a href='https://treebase.org/treebase-web/search/taxonSearch.html' target='_blank'>TreeBase</a></span> | <span class='slabel1'><a href='http://tolweb.org/tree?group=' target='_blank'>Tree of Life</a></span> | Wikipedia: <span class='slabel1'><a href='https://en.wikipedia.org/wiki/Special:Search?search=Solea+solea&go=Go' target='_blank'>Go</a></span>, <span class='slabel1'><a href='https://en.wikipedia.org/wiki/Special:Search?search=Solea+solea&fulltext=Search' target='_blank'>Search</a></span> |  | <span class='slabel1'><a href='http://www.organismnames.com/query.htm?q=Solea+solea&Submit.x=20&Submit.y=7&searchType=simple&so=a0' target='_blank'>Zoological Record</a></span>				</span>
+				</div>
+			</p>
+			<!-- Estimation -->
+			<p>
+				<h1 class='slabel bottomBorder'>
+					Estimates based on models				</h1>
+
+				<table id="estimates_model">
+					<tr class="em_row">
+						<td class="emlabel">
+							Phylogenetic diversity index <br>(Ref. <a href='../references/FBRefSummary.php?ID=82804' target='_blank'>82804</a>)						</td>
+						<td class="emvalue">
+							PD<sub>50</sub> = 0.5020&nbsp;[Uniqueness, from 0.5 = low to 2.0 = high].						</td>
+					</tr>
+										<tr class="em_row">
+						<td class="emlabel">
+							Bayesian length-weight
+						</td>
+						<td class="emvalue">
+							a=0.00661 (0.00576 - 0.00758), b=3.08 (3.04 - 3.12), in cm total length, based on LWR estimates for this species (Ref. <A href='../references/FBRefSummary.php?ID=93245'>93245</A>).						</td>
+					</tr>
+										<tr class="em_row">
+						<td class="emlabel">
+							Trophic level  <br>(Ref. <a 	href='../manual/English/fishbasetrophic_ecology00002692.htm'>69278</a>)						</td>
+						<td class="emvalue">
+							3.2 &nbsp; &plusmn;0.1 se; based on diet studies.						</td>
+					</tr>
+										<tr class="em_row">
+						<td class="emlabel">
+							Generation time						</td>
+						<td class="emvalue">
+							3.9 (3.2 - 4.6) years. Estimated as median ln(3)/K based on 31<a href='/popdyn/PopGrowthList.php?ID=525&fc=441'> growth studies.</a>						</td>
+					</tr>
+															<tr class="em_row">
+						<td class="emlabel">
+							Resilience <br>(Ref. <a href='../references/FBRefSummary.php?ID=120179' target='_blank'>120179</a>)						</td>
+						<td class="emvalue">
+							Medium, minimum population doubling time 1.4 - 4.4 years (K=0.21-0.33; tm=3-5; tmax=26; Fec=100,000).						</td>
+					</tr>
+															<tr class="em_row">
+						<td class="emlabel">
+							Rate of population increase						</td>
+						<td class="emvalue">
+							 Prior r = 0.50, 95% CL = 0.33 - 0.75, Based on 40 full stock assessments.						</td>
+					</tr>
+															<tr class="em_row">
+						<td class="emlabel">
+						Fishing Vulnerability<br>(Ref. <A href='../references/FBRefSummary.php?ID=59153'>59153</A>)						</td>
+						<td class="emvalue">
+						Low to moderate vulnerability (35 of 100). <a class='info' title='<div class="legend">
+	<div class="categ"><b>Legend</b></div>
+		<div class="item"><span class="range">&nbsp;0 &lt; value &le; 25</span>: Low vulnerability</div>
+		<div class="item"><span class="range">25 &lt; value &le; 35</span>: Low to moderate vulnerability</div>
+		<div class="item"><span class="range">35 &lt; value &le; 45</span>: Moderate vulnerability</div>
+		<div class="item"><span class="range">45 &lt; value &le; 55</span>: Moderate to high vulnerability</div>
+		<div class="item"><span class="range">55 &lt; value &le; 65</span>: High vulnerability</div>
+		<div class="item"><span class="range">65 &lt; value &le; 75</span>: High to very high vulnerability</div>
+		<div class="item"><span class="range">&emsp;&emsp;&emsp;&emsp;&emsp;value &gt; 75</span>: Very high vulnerability</div>
+	</div>'>&#128712;</a>						</td>
+					</tr>
+															<tr class="em_row">
+						<td class="emlabel">
+							Climate Vulnerability<br>(Ref. <A href='../references/FBRefSummary.php?ID=125649'>125649</A>)						</td>
+						<td class="emvalue">
+							Moderate vulnerability (38 of 100). <a class='info' title='<div class="legend">
+	<div class="categ"><b>Legend</b></div>
+		<div class="item"><span class="range">&nbsp;0 &lt; value &le; 25</span>: Low vulnerability</div>
+		<div class="item"><span class="range">25 &lt; value &le; 35</span>: Low to moderate vulnerability</div>
+		<div class="item"><span class="range">35 &lt; value &le; 45</span>: Moderate vulnerability</div>
+		<div class="item"><span class="range">45 &lt; value &le; 55</span>: Moderate to high vulnerability</div>
+		<div class="item"><span class="range">55 &lt; value &le; 65</span>: High vulnerability</div>
+		<div class="item"><span class="range">65 &lt; value &le; 75</span>: High to very high vulnerability</div>
+		<div class="item"><span class="range">&emsp;&emsp;&emsp;&emsp;&emsp;value &gt; 75</span>: Very high vulnerability</div>
+	</div>'>&#128712;</a>						</td>
+					</tr>
+															<tr class="em_row">
+						<td class="emlabel">
+						Price category<br>(Ref. <A href='../references/FBRefSummary.php?ID=80766'>80766</A>)						</td>
+						<td class="emvalue">
+							<span id="pricecateg">
+								<a href="#price" onclick="getDetails('../includes/ajax/price.js.php?id=525', 'pricecateg'); return false;">
+								Very high</a></span>.
+						</td>
+					</tr>
+															<tr class="em_row">
+						<td class="emlabel">
+							Nutrients<br>(Ref. <A href='../references/FBRefSummary.php?ID=124155'>124155</A>)						</td>
+						<td class="emvalue">
+							Calcium = 79.8 [29.8, 184.5] mg/100g; Iron = 0.915 [0.416, 1.919] mg/100g; Protein = 18.3 [16.6, 20.1] %; Omega3 = 0.224 [0.141, 0.343] g/100g; Selenium = 17.2 [6.8, 47.5] μg/100g; VitaminA = 4.77 [1.36, 16.81] μg/100g; Zinc = 0.453 [0.263, 1.007] mg/100g (wet weight); based on <a href='../Nutrients/NutrientsList.php?speccode=525&GenusName=Solea&SpeciesName=solea'>nutrient studies.</a>						</td>
+					</tr>
+									</table>
+			</p>
+		</div> <!-- Main Content -->
+
+		<!-- Footer -->
+		<div id="ss-footer">
+			<!-- [START] For GDPR compliance, modified by VCAgbay 03/2022 -->
+						<!-- [END] For GDPR compliance, modified by VCAgbay 03/2022 -->
+			<!--
+			<div class='ss-moreinfo'>
+				<fb:like href="https://www.fishbase.us/summary/" send="true" layout="button_count" width="400" show_faces="true" ref="bottom_sspage"></fb:like>
+			</div>
+			-->
+			<!--- Random Species --->
+			<hr>
+			<div class='slabel7 calign'>
+				<a href='/summary/RandomSpecies.php'>Random Species</a>			</div>
+
+			<div class="sfooter">
+						<div class="onethird lalign"><a href="/search.php">Back to Search</a></div>
+						<div class="onethird calign">
+	<form name='mailx' method='post' action='https://fishbase.ca/mail/MailForm.php'>
+		<input type='hidden' name='code' value='5'>
+		<input type='hidden' name='pagefrom' value='http://www.fishbase.se/summary/Solea-solea.html - Stockholm, Sweden'>
+		<a href='javascript:document.mailx.submit()'>Comments & Corrections</a>
+	</form>
+	</div>
+						<div class="onethird ralign"><a href="#">Back to Top</a></div>
+					</div>
+			<div class="sleft slabel7 ss-clearboth" style="display:none">
+				<BR />Accessed through: <b>Not available</b><div class='sleft'>
+								<span class='sleft slabel7'>FishBase mirror site : <strong>Stockholm, Sweden</strong></span>
+							</div>Page last modified by : <a href="/collaborators/CollaboratorSummary.php?id=321">mrius-barile</a> - 20 July 2016<FORM name='fn_ecotox' target='_blank' action='https://cfpub.epa.gov/ecotox/quick_query.htm' method='post' style='visibility : hidden;'>
+		<input type='hidden'name='rbSpecSearchKing' value='ANIMAL'>
+		<input type='hidden' name='txAdvancedSpecEntries' value='Solea solea'>
+		<input type='hidden' name='rbSpecSearchGroup' value='SCIENTIFICNAME'>
+		<input type='hidden' name='rbSpecSearchType' value='CONTAINS'>
+		</FORM><span class='slabel7' >Total processing time for the page : 0.2111 seconds</span>			</div>
+		</div>
+	</div> <!--- close ss-container -->
+	</body>
+</html>

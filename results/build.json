@@ -1,0 +1,160 @@
+{
+ "spot": {
+  "name": "Ahmed's shore spot, Mediterranean beach east of the Damietta mouth",
+  "lat": 31.522667,
+  "lon": 31.849778,
+  "timezone": "Africa/Cairo"
+ },
+ "shore": {
+  "coastline_way_id": 1467821146,
+  "window_m": 2000,
+  "sea_reference_check": {
+   "reference": "marine model grid cell 31.5417N 31.8750E",
+   "bearing_deg": 48.5,
+   "difference_from_seaward_deg": 36.6,
+   "consistent": true
+  },
+  "distance_to_water_m": 15.9,
+  "shoreline_bearing_deg": 102.0,
+  "shoreline_way_direction_deg": 282.0,
+  "seaward_bearing_deg": 12.0,
+  "seaward_method": "right-hand normal of the OSM coastline way's direction of travel (OSM convention: water on the right)",
+  "tangent_pca_vs_way_order_diff_deg": 156.3,
+  "nearest_vertex_bearing_deg": 186.3,
+  "beach_way_ids": [
+   1014100176
+  ],
+  "beach_present": true,
+  "breakwater_or_groyne_way_ids": [
+   1014100178,
+   1014100179
+  ],
+  "nearest_breakwater_m": 1191.0,
+  "overpass_elements": 5
+ },
+ "history_rows": 104856,
+ "forecast_rows": 168,
+ "history_start": "2015-01-01 02:00",
+ "history_end": "2026-12-18 01:00",
+ "forecast_start": "2026-12-18 02:00",
+ "forecast_end": "2026-12-25 01:00",
+ "data_quality_history": {
+  "wave_height": {
+   "present": true,
+   "non_null": 43488,
+   "rows": 104856,
+   "coverage_pct": 41.47
+  },
+  "wave_period": {
+   "present": true,
+   "non_null": 43488,
+   "rows": 104856,
+   "coverage_pct": 41.47
+  },
+  "sea_surface_temperature": {
+   "present": true,
+   "non_null": 35346,
+   "rows": 104856,
+   "coverage_pct": 33.71
+  },
+  "sea_level_height_msl": {
+   "present": false
+  },
+  "wind_speed_10m": {
+   "present": true,
+   "non_null": 104736,
+   "rows": 104856,
+   "coverage_pct": 99.89
+  },
+  "pressure_msl": {
+   "present": true,
+   "non_null": 104736,
+   "rows": 104856,
+   "coverage_pct": 99.89
+  },
+  "precipitation": {
+   "present": true,
+   "non_null": 104736,
+   "rows": 104856,
+   "coverage_pct": 99.89
+  },
+  "ocean_current_velocity": {
+   "present": true,
+   "non_null": 9720,
+   "rows": 104856,
+   "coverage_pct": 9.27
+  }
+ },
+ "data_quality_forecast": {
+  "wave_height": {
+   "present": true,
+   "non_null": 168,
+   "rows": 168,
+   "coverage_pct": 100.0
+  },
+  "wave_period": {
+   "present": true,
+   "non_null": 168,
+   "rows": 168,
+   "coverage_pct": 100.0
+  },
+  "sea_surface_temperature": {
+   "present": true,
+   "non_null": 168,
+   "rows": 168,
+   "coverage_pct": 100.0
+  },
+  "sea_level_height_msl": {
+   "present": true,
+   "non_null": 168,
+   "rows": 168,
+   "coverage_pct": 100.0
+  },
+  "wind_speed_10m": {
+   "present": true,
+   "non_null": 168,
+   "rows": 168,
+   "coverage_pct": 100.0
+  },
+  "pressure_msl": {
+   "present": true,
+   "non_null": 168,
+   "rows": 168,
+   "coverage_pct": 100.0
+  },
+  "precipitation": {
+   "present": true,
+   "non_null": 168,
+   "rows": 168,
+   "coverage_pct": 100.0
+  },
+  "ocean_current_velocity": {
+   "present": true,
+   "non_null": 168,
+   "rows": 168,
+   "coverage_pct": 100.0
+  }
+ },
+ "score_hash_history": "fb95667b76c797c2df09d1d7c8849c3abe2be9f7a56d9445d81e4c370bbdf6a3",
+ "score_hash_forecast": "4a5fed79ebf34689d2c924d71c2960da64da0eb0dc0bb9fa1bec0e3e7921b96e",
+ "windows_forecast": 7,
+ "band_cuts": [
+  [
+   81.56925992353437,
+   "excellent"
+  ],
+  [
+   71.31315863388939,
+   "good"
+  ],
+  [
+   59.356253993419244,
+   "fair"
+  ],
+  [
+   53.47132952300384,
+   "poor"
+  ]
+ ],
+ "band_cut_basis": "percentiles 90/70/40/15 of the historical hourly base score at this spot"
+}

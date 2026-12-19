@@ -1,0 +1,2724 @@
+
+
+    <!-- Display Cookie Consent Banner -->
+    <link rel="stylesheet" type="text/css" href="/css/cookie-consent.css">
+
+    <div id="cookie-consent-container" style="display:none;">
+        <div id="cookie-consent-banner">
+            <div class="cookie-consent-banner-item">
+                <p>
+                   This website uses cookies to enhance your browsing experience and ensure the functionality of our site. For more detailed information about the types of cookies we use and how we protect your privacy, please visit our <a href='../cookieMoreinfo.php' target='_blank'>Privacy Information</a> page.
+                </p>
+            </div>
+            <div class="cookie-consent-banner-item">
+                <button id="accept-all">Accept All</button>
+                <button id="accept-necessary">Accept Necessary Cookies Only</button>
+                <button id="cookie-settings">Cookie Settings</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Overlay -->
+    <div id="overlay"></div>
+
+    <!-- Cookie Settings Dialog -->
+    <div id="cookie-settings-dialog">
+        <span id="close-dialog">&times;</span>
+        <h3>Cookie Settings</h3>
+        <p>This website uses different types of cookies to enhance your experience. Please select your preferences below:</p>
+
+        <label>
+           <div class="cookie-categ">
+                <span>Strictly Necessary</span>
+                <label class="switch">
+
+                    <input type="checkbox" id="necessary-toggle" checked disabled>
+                    <span class="slider"></span>
+                </label>
+            </div>
+            <p>
+                These cookies are essential for the website to function properly. They include session cookies, which help maintain your session while you navigate the site, as well as cookies that remember your language preferences and other essential functionalities. Without these cookies, certain features of the website cannot be provided.
+            </p>
+        </label>
+
+        <label>
+            <div class="cookie-categ">
+                <span>Performance</span>
+                <label class="switch">
+                    <input type="checkbox" id="performance-toggle">
+                    <span class="slider"></span>
+                </label>
+            </div>
+            <p>
+                These cookies help us understand how visitors interact with our website by collecting and reporting information anonymously. For example, we use Google Analytics to generate web statistics, which helps us improve our website's performance and user experience. These cookies may track information such as the pages visited, time spent on the site, and any errors encountered.
+            </p>
+        </label>
+
+        <button id="save-close">Save and Close</button>
+    </div>
+    <script src='/libs/jquery/scripts/cookie.js'></script>
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "https://www.w3.org/TR/html4/loose.dtd">
+<html lang="en">
+<head>
+	<meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+	<title>Territory List  - Anguilla anguilla</title>
+	<link rel="stylesheet" href="/fishbase.css" type="text/css">
+	<link rel="stylesheet" href="/css/printscreen.css" type="text/css" media="print">
+	<link rel="stylesheet" href="/css/screen.css" type="text/css" media="screen">
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.0.3/jquery.min.js"></script>
+	<script src="//code.jquery.com/ui/1.10.4/jquery-ui.js"></script>
+	<script type="text/javascript" src="/libs/jquery/tablesorter/jquery.tablesorter.min.js"></script>
+	<!--[START] Modified by VCAgbay for faster loading of country list page, Jan. 12, 2021-->
+	<!--script src="/jquery/OpenLayers/OpenLayers.js"></script-->
+	<!--script type="text/javascript" src="/jquery/robinson.js"></script-->
+	<!--[END] Modified by VCAgbay for faster loading of country list page, Jan. 12, 2021-->
+	<script type="text/javascript" src="/jquery/tooltipsy.js"></script>
+	<script type="text/javascript" src="/jquery/qtip.js"></script>
+	<script type="text/javascript">
+	$(document).ready(function() {
+
+			//Begin Mod 01/30/18 Shelumiel Ortiz
+	        //$("#dataTable").tablesorter( { textExtraction: "complex", widgets: ['zebra'], sortList: [[0,0], [1,0]],sortForce: [[0,0]] } );
+	        //$("#dataTable2").tablesorter( { textExtraction: "complex", widgets: ['zebra'], sortList: [[0,0],[1,0]],sortForce: [[0,0]]  } );
+	        //$("#dataTable3").tablesorter( { textExtraction: "complex", widgets: ['zebra'], sortList: [[0,0], [1,0]],sortForce: [[0,0]] } );
+			//$("#dataTable4").tablesorter( { textExtraction: "complex", widgets: ['zebra'], sortList: [[0,0], [1,0]],sortForce: [[0,0]] } );
+			$("#dataTable").tablesorter( { textExtraction: "complex", widgets: ['zebra'], sortList: [[0,0], [1,0]]} );
+	        $("#dataTable2").tablesorter( { textExtraction: "complex", widgets: ['zebra'], sortList: [[0,0],[1,0]]} );
+	        $("#dataTable3").tablesorter( { textExtraction: "complex", widgets: ['zebra'], sortList: [[0,0], [1,0]]} );
+			//End Mod 01/30/18 Shelumiel Ortiz
+			$("#SpeciesMAp").show();
+			document.getElementById("myButton1").value="Hide Map";
+	    }
+	);
+
+ function toggleMap() {
+  var x = document.getElementById("SpeciesMAp");
+  if (x.style.display === "none") {
+    x.style.display = "block";
+	document.getElementById("myButton1").value="Hide Map";
+  } else {
+    x.style.display = "none";
+	document.getElementById("myButton1").value="View Map";
+  }
+}
+	</script>
+	</head>
+<body>
+	<!-- navigational header -->
+	<div class="navsheader" id="top">
+				<div class="onethird lalign">
+					<a href="/search.php" alt="Go back to Search page">
+						<img src="/images/png/fb-nav.png" height="35"/>
+					</a>
+				</div>
+				<div class="onethird calign"><span class="babelctrl">			<script type="text/javascript">
+				function r( id ) {
+					var babelurl = document.getElementById( id ).value;
+					if ( babelurl )
+						top.location.href = babelurl;
+				}
+
+				window.addEventListener('pageshow', function (event) {
+				var select = document.getElementById('babelctrl');
+				if (select) {
+					for (var i = 0; i < select.options.length; i++) {
+						if (select.options[i].defaultSelected) {
+							select.selectedIndex = i;
+							break;
+						}
+					}
+				}
+			});
+			</script><label for="babelctrl">Language:&nbsp</label><select id="babelctrl" name="babelctrl" onchange="r(this.id);"><option value="/routing.helper.php?id=35&lang=bahasa">Bahasa Malay/Indonesian</option>
+<option value="/routing.helper.php?id=35&lang=bangla">Bangla</option>
+<option value="/routing.helper.php?id=35&lang=scchinese">Chinese (Simplified)</option>
+<option value="/routing.helper.php?id=35&lang=chinese">Chinese (Traditional)</option>
+<option value="/routing.helper.php?id=35&lang=german">Deutsch</option>
+<option value="/routing.helper.php?id=35" selected="selected">English</option>
+<option value="/routing.helper.php?id=35&lang=spanish">Español</option>
+<option value="/routing.helper.php?id=35&lang=farsi">Farsi</option>
+<option value="/routing.helper.php?id=35&lang=french">Français</option>
+<option value="/routing.helper.php?id=35&lang=greek">Greek</option>
+<option value="/routing.helper.php?id=35&lang=hindi">Hindi</option>
+<option value="/routing.helper.php?id=35&lang=italian">Italiano</option>
+<option value="/routing.helper.php?id=35&lang=laos">Lao</option>
+<option value="/routing.helper.php?id=35&lang=dutch">Nederlands</option>
+<option value="/routing.helper.php?id=35&lang=portuguese">Português (Br)</option>
+<option value="/routing.helper.php?id=35&lang=portuguese_po">Português (Pt)</option>
+<option value="/routing.helper.php?id=35&lang=russian">Russian</option>
+<option value="/routing.helper.php?id=35&lang=swedish">Swedish</option>
+<option value="/routing.helper.php?id=35&lang=thai">Thai</option>
+<option value="/routing.helper.php?id=35&lang=vietnamese">Vietnamese</option>
+<option value="/routing.helper.php?id=35&lang=japanese">Japanese</option>
+<option value="/routing.helper.php?id=35&lang=arabic">Arabic</option>
+<option value="/routing.helper.php?id=35&lang=turkish">Turkish</option>
+<option value="/routing.helper.php?id=35&lang=myanmar">Myanmar</option></select></span><br>
+			<a href="/country/FaoAreaList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla&Scientific=Anguilla+anguilla">FAO areas</a> |
+			<a href="/TrophicEco/EcosysList.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla">Ecosystem</a> |
+			<a href="/museum/OccurrencesList.php?genus=Anguilla&species=anguilla">Occurences</a> |
+			<a href="/map/CRIAMapper/CRIAMapViewer.php?genus=Anguilla&species=anguilla">Point Map</a>
+		</div>
+				<div class="onethird ralign"><a href="/manual/English/FishbaseThe_Countries_Table.htm" target="_blank">More info</a>&nbsp;|
+<a href="/manual/French/FishbaseRpartition.htm#00392ac9" target="_blank">Plus d'info.</a>&nbsp;|
+<a href="/manual/Portuguese/Distribution.htm#The_country_table" target="_blank">Mais info</a></div>
+			</div>	<br>
+	<!-- body -->
+	<div class="pheader">
+		<span class="genusHeader">
+		<a href="/summary/SpeciesSummary.php?genusname=Anguilla&speciesname=anguilla">Anguilla anguilla</a></span> was reported from
+		71 territories
+		<hr style="width:400px;">
+	</div>
+	<div class="info" style="margin-top: -30px; margin-left: auto;margin-right: auto; text-align: left; width: 530px;">
+		<br>
+		<br><a href="#table1">Table 1</a>: the species is currently present in 63 of them (endemic, native, introduced);
+		<br><a href="#table2">Table 2</a>: possible in 0 of them (stray, questionable);
+		<br><a href="#table3">Table 3</a>: absent from 8 of them (extirpated, not established, misidentification, error).
+		<br><a href="#table4">Table 4</a>: all reports listed together.
+	</div>
+	<br>
+	<div style="width:650px; margin-left:auto; margin-right:auto; text-align:left;">
+		<u><strong>Distribution</strong></u>: Atlantic Ocean: Atlantic coast from Scandinavia to Morocco; Baltic, Black and Mediterranean Seas; rivers of North Atlantic, Baltic and Mediterranean seas (Ref. <a href='../references/FBRefSummary.php?ID=172'>172</a>, Ref. <a href='../references/FBRefSummary.php?ID=51442'>51442</a>). Continuous introductions to Asia and South and Central America. Spawning area in western Atlantic (Sargasso Sea). At least one country reports adverse ecological impact after introduction. Recent genomic DNA studies show that the European eel exhibits isolation by distance, implying that non-random mating and restricted gene flow among eels from different location exists (Ref. <a href='../references/FBRefSummary.php?ID=43723'>43723</a>). The existence of 3 genetically distinct sub-populations is suggested: a Northern European subpopulation (consisting mainly of the Icelandic stocks); a Western European subpopulation (including the Baltic, the Mediterranean and Black Sea); a Southern sub-population (including stocks of Morocco) (Ref. <a href='../references/FBRefSummary.php?ID=43723'>43723</a>, <a href='../references/FBRefSummary.php?ID=89139'>89139</a>).
+		
+	</div>
+
+
+	<div class="infonav" style="width:950px; padding:0px;">
+		<div class="onethird lalign">
+		</div>
+		<div class="onethird calign" >
+		</div>
+
+		<div class="onethird ralign">
+			<!-- n = 71 -->
+			<!--Begin Mod 06/27/17 Shelumiel Ortiz-->
+						<!-- <form name="mailx_$i" method='post' action='https://fishbase.ca/mail/MailForm.php'> -->
+			<!--  -->
+			<!-- <input type="hidden" name="code" value="5">
+			<input type="hidden" name="pagefrom" value='http://www.fishbase.se/Country/35'>
+			<a href="javascript:document.mailx_$i.submit()">Comments & Corrections</a>
+			</form> -->
+			<!--End Mod 06/27/17 Shelumiel Ortiz-->
+			
+	<form name='mailx' method='post' action='https://fishbase.ca/mail/MailForm.php'>
+		<input type='hidden' name='code' value='5'>
+		<input type='hidden' name='pagefrom' value='http://www.fishbase.se/Country/35 - Stockholm, Sweden'>
+		<a href='javascript:document.mailx.submit()'>Comments & Corrections</a>
+	</form>
+			</div>
+	</div>
+
+
+
+    <input onclick="toggleMap()" type="button" value="View Map" id="myButton1"></input>
+
+	<div class="infonav">
+		<a id="howto" href="javascript:;" >How to read map</a>
+	</div>
+	<!-- ********************************************************************************-->
+	<div id="showhowto" style="display:none; width:650px; margin-left:auto; margin-right:auto; text-align:left;">
+
+
+		<strong>How to read the map</strong><br><br>
+		The literature species report in a territory is represented by an icon (a circle) in the middle of the
+		territory polygon. <br>
+		<u>Important</u>: a report in the literature does not necessarily mean that the species is currently
+		present in the territory! There are errors in literature, misidentifications, and some species have
+		been locally or globally extirpated or eradicated. <br><br>
+		The patterns and colours of the icon give 4 additional indications (see the legend under the map
+		for the signification of the different colours and patterns): <br>
+		<ul>
+			<li>
+				Presence status: the colour of the ring (green: Present; orange: Possible; red:
+				Absent)
+			</li>
+			<li>
+				Introduction status: a white 'i' in the middle of the circle indicates that the species has been introduced,
+				if the presence ring is green it means that the species established itself or that we don't know the current presence status,
+				if the presence ring is red it means that the species did not established itself.
+			</li>
+			<li>
+				Threat status: the pattern of the ring (not dashed: not threatened or no information;
+				dashed: any status indicating that the species has a national threatened). <br>
+				<u>Important</u>: This is the national threatened status, not the global IUCN one.
+			</li>
+			<li>
+				Salinity status = milieu: the colours in the middle circle (blue: Marine; green: Brackish;
+				light blue: freshwater; dark green: Land).
+			</li>
+		</ul>
+		<br>
+		<strong>How to interpret the map</strong> <br>
+		<ul>
+			<li>
+			The icon in a territory polygon indicates that the species has been reported at least once in
+			the territory, BUT NOT NECESSARILY that it is present IN THE ENTIRE TERRITORY.
+			</li>
+			<li>
+			It is particularly the case for large territory such as Brazil, USA, Canada, Russia, China,
+			India, Indonesia, Australia, etc.
+			</li>
+			<li>
+			For example, a number of freshwater species present in western European territories are
+			also present in the western part of Russia, but not beyond the Ural mountains. Still the
+			icon for Russia is placed in its Asian part.
+			</li>
+			<li>
+			The icon is placed approximately in the middle of the territory, even for the species that
+			are marine only.
+			</li>
+			<li>
+			For marine species, it does not mean either that the species is present in all oceanic coasts
+			of the territories (e.g., Altlantic and Pacific for USA and Canada).
+			</li>
+			<li>
+			So the map needs to be interpreted carefully, but we think it helps to give a quick view
+			of the distribution by territory, in a better way than the textual list of territories when it is
+			over a dozen territories.
+			</li>
+		</ul>
+	</div>
+
+	<div id="SpeciesMAp">
+		<iframe class="iframe1" src="countryListMap.php?ID=35&GenusName=Anguilla&SpeciesName=anguilla" width="1030" height="560" style="border:none;" name="Match Centre"></iframe>
+    </div>
+	<!-- ********************************************************************************-->
+
+
+
+
+<!-- Present -->
+
+	<div class="pheader" id="table1">
+		<small>Table 1:  Present in 63 territories  (endemic, native, introduced)</small>
+	</div>
+	
+	<table cellpadding="0" cellspacing="0" border="1" width="10%" align="center" id="dataTable2" class="basic">
+		<thead>
+		<tr>
+			<th width="2%">Continent</th>
+			<th width="2%" colspan="2">Territory</th>
+			<!-- <th width="5%">ABB</th> -->
+			<th width="2%">Occurrence</th>
+			<!--<th width="35%"></th>-->
+			<th width="2%">Main Ref.</th>
+		</tr>
+		</thead>
+		<tbody>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Albania&genusname=Anguilla&speciesname=anguilla&vc_code=008&speccode=35">Albania</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=008">ALB</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Algeria&genusname=Anguilla&speciesname=anguilla&vc_code=012&speccode=35">Algeria</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=012">DZA</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Austria&genusname=Anguilla&speciesname=anguilla&vc_code=040&speccode=35">Austria</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=040">AUT</a></td>
+			<td>native						<img src="/images/mapicons/PTF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PTF.gif' > <br />
+			Present						<br />Threatened <br />
+			Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=87703&speccode=35" target="_blank">87703</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Azores Islands&genusname=Anguilla&speciesname=anguilla&vc_code=620B&speccode=35">Azores Islands</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=620B">AZZ</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Belarus&genusname=Anguilla&speciesname=anguilla&vc_code=112&speccode=35">Belarus</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=112">BLR</a></td>
+			<td>native						<img src="/images/mapicons/PNF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNF.gif' > <br />
+			Present						 <br />
+			Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=683&speccode=35" target="_blank">683</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Belgium&genusname=Anguilla&speciesname=anguilla&vc_code=056&speccode=35">Belgium</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=056">BEL</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=683&speccode=35" target="_blank">683</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Bosnia and Herzegovina&genusname=Anguilla&speciesname=anguilla&vc_code=070&speccode=35">Bosnia and Herzegovina</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=070">BIH</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Bulgaria&genusname=Anguilla&speciesname=anguilla&vc_code=100&speccode=35">Bulgaria</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=100">BGR</a></td>
+			<td>native						<img src="/images/mapicons/PNBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNBF.gif' > <br />
+			Present						 <br />
+			Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Canary Islands&genusname=Anguilla&speciesname=anguilla&vc_code=724A&speccode=35">Canary Islands</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=724A">CNY</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6808&speccode=35" target="_blank">6808</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Channel Islands&genusname=Anguilla&speciesname=anguilla&vc_code=830&speccode=35">Channel Islands</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=830">CHA</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Croatia&genusname=Anguilla&speciesname=anguilla&vc_code=191&speccode=35">Croatia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=191">HRV</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Cyprus&genusname=Anguilla&speciesname=anguilla&vc_code=196&speccode=35">Cyprus</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=196">CYP</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Czechia&genusname=Anguilla&speciesname=anguilla&vc_code=203&speccode=35">Czechia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=203">CZE</a></td>
+			<td>native						<img src="/images/mapicons/PTF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PTF.gif' > <br />
+			Present						<br />Threatened <br />
+			Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=41386&speccode=35" target="_blank">41386</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Denmark&genusname=Anguilla&speciesname=anguilla&vc_code=208&speccode=35">Denmark</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=208">DNK</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=10976&speccode=35" target="_blank">10976</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Egypt&genusname=Anguilla&speciesname=anguilla&vc_code=818&speccode=35">Egypt</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=818">EGY</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=England and Wales (UK)&genusname=Anguilla&speciesname=anguilla&vc_code=826A&speccode=35">England and Wales (UK)</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=826A">GBE</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=49557&speccode=35" target="_blank">49557</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Estonia&genusname=Anguilla&speciesname=anguilla&vc_code=233&speccode=35">Estonia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=233">EST</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=33247&speccode=35" target="_blank">33247</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Faroe Islands&genusname=Anguilla&speciesname=anguilla&vc_code=234&speccode=35">Faroe Islands</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=234">FRO</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Finland&genusname=Anguilla&speciesname=anguilla&vc_code=246&speccode=35">Finland</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=246">FIN</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=France&genusname=Anguilla&speciesname=anguilla&vc_code=250&speccode=35">France</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=250">FRA</a></td>
+			<td>native						<img src="/images/mapicons/PTMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PTMBF.gif' > <br />
+			Present						<br />Threatened <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=116450&speccode=35" target="_blank">116450</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Georgia&genusname=Anguilla&speciesname=anguilla&vc_code=268&speccode=35">Georgia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=268">GEO</a></td>
+			<td>native						<img src="/images/mapicons/PNBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNBF.gif' > <br />
+			Present						 <br />
+			Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=683&speccode=35" target="_blank">683</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Germany&genusname=Anguilla&speciesname=anguilla&vc_code=276&speccode=35">Germany</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=276">DEU</a></td>
+			<td>native						<img src="/images/mapicons/PTMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PTMBF.gif' > <br />
+			Present						<br />Threatened <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=556&speccode=35" target="_blank">556</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Gibraltar&genusname=Anguilla&speciesname=anguilla&vc_code=292&speccode=35">Gibraltar</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=292">GIB</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Greece&genusname=Anguilla&speciesname=anguilla&vc_code=300&speccode=35">Greece</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=300">GRC</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=113897&speccode=35" target="_blank">113897</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Iceland&genusname=Anguilla&speciesname=anguilla&vc_code=352&speccode=35">Iceland</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=352">ISL</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=12462&speccode=35" target="_blank">12462</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Iran&genusname=Anguilla&speciesname=anguilla&vc_code=364&speccode=35">Iran</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=364">IRN</a></td>
+			<td>introduced						<img src="/images/mapicons/PNBFI.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNBFI.gif' > <br />
+			Present			<br />Introduced			 <br />
+			Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=39702&speccode=35" target="_blank">39702</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Ireland&genusname=Anguilla&speciesname=anguilla&vc_code=372&speccode=35">Ireland</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=372">IRL</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Isle of Man&genusname=Anguilla&speciesname=anguilla&vc_code=833&speccode=35">Isle of Man</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=833">IMN</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=9488&speccode=35" target="_blank">9488</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Israel&genusname=Anguilla&speciesname=anguilla&vc_code=376&speccode=35">Israel</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=376">ISR</a></td>
+			<td>introduced						<img src="/images/mapicons/PNMBFI.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBFI.gif' > <br />
+			Present			<br />Introduced			 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=683&speccode=35" target="_blank">683</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Italy&genusname=Anguilla&speciesname=anguilla&vc_code=380&speccode=35">Italy</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=380">ITA</a></td>
+			<td>native						<img src="/images/mapicons/PTMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PTMBF.gif' > <br />
+			Present						<br />Threatened <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Kenya&genusname=Anguilla&speciesname=anguilla&vc_code=404&speccode=35">Kenya</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=404">KEN</a></td>
+			<td>introduced						<img src="/images/mapicons/PNFI.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNFI.gif' > <br />
+			Present			<br />Introduced			 <br />
+			Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=52331&speccode=35" target="_blank">52331</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Latvia&genusname=Anguilla&speciesname=anguilla&vc_code=428&speccode=35">Latvia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=428">LVA</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=683&speccode=35" target="_blank">683</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Lebanon&genusname=Anguilla&speciesname=anguilla&vc_code=422&speccode=35">Lebanon</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=422">LBN</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Libya&genusname=Anguilla&speciesname=anguilla&vc_code=434&speccode=35">Libya</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=434">LBY</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Lithuania&genusname=Anguilla&speciesname=anguilla&vc_code=440&speccode=35">Lithuania</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=440">LTU</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=683&speccode=35" target="_blank">683</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Madeira Islands&genusname=Anguilla&speciesname=anguilla&vc_code=620A&speccode=35">Madeira Islands</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=620A">MRA</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=74541&speccode=35" target="_blank">74541</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Malta&genusname=Anguilla&speciesname=anguilla&vc_code=470&speccode=35">Malta</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=470">MLT</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=33971&speccode=35" target="_blank">33971</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Mauritania&genusname=Anguilla&speciesname=anguilla&vc_code=478&speccode=35">Mauritania</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=478">MRT</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Moldova&genusname=Anguilla&speciesname=anguilla&vc_code=498&speccode=35">Moldova</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=498">MDA</a></td>
+			<td>native						<img src="/images/mapicons/PNF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNF.gif' > <br />
+			Present						 <br />
+			Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=683&speccode=35" target="_blank">683</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Monaco&genusname=Anguilla&speciesname=anguilla&vc_code=492&speccode=35">Monaco</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=492">MCO</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Montenegro&genusname=Anguilla&speciesname=anguilla&vc_code=499&speccode=35">Montenegro</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=499">MNE</a></td>
+			<td>native						<img src="/images/mapicons/PNBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNBF.gif' > <br />
+			Present						 <br />
+			Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=119201&speccode=35" target="_blank">119201</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Morocco&genusname=Anguilla&speciesname=anguilla&vc_code=504&speccode=35">Morocco</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=504">MAR</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Myanmar&genusname=Anguilla&speciesname=anguilla&vc_code=104&speccode=35">Myanmar</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=104">MMR</a></td>
+			<td>introduced						<img src="/images/mapicons/PNFI.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNFI.gif' > <br />
+			Present			<br />Introduced			 <br />
+			Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=94399&speccode=35" target="_blank">94399</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Netherlands&genusname=Anguilla&speciesname=anguilla&vc_code=528&speccode=35">Netherlands</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=528">NLD</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Northern Ireland (UK)&genusname=Anguilla&speciesname=anguilla&vc_code=826C&speccode=35">Northern Ireland (UK)</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=826C">GBN</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Norway&genusname=Anguilla&speciesname=anguilla&vc_code=578&speccode=35">Norway</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=578">NOR</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Poland&genusname=Anguilla&speciesname=anguilla&vc_code=616&speccode=35">Poland</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=616">POL</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=683&speccode=35" target="_blank">683</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Portugal&genusname=Anguilla&speciesname=anguilla&vc_code=620&speccode=35">Portugal</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=620">PRT</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Romania&genusname=Anguilla&speciesname=anguilla&vc_code=642&speccode=35">Romania</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=642">ROU</a></td>
+			<td>native						<img src="/images/mapicons/PNBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNBF.gif' > <br />
+			Present						 <br />
+			Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Russia / Russian Federation&genusname=Anguilla&speciesname=anguilla&vc_code=643&speccode=35">Russia / Russian Federation</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=643">RUS</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=26334&speccode=35" target="_blank">26334</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Scotland (UK)&genusname=Anguilla&speciesname=anguilla&vc_code=826B&speccode=35">Scotland (UK)</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=826B">GBS</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Serbia&genusname=Anguilla&speciesname=anguilla&vc_code=891&speccode=35">Serbia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=891">SRB</a></td>
+			<td>native						<img src="/images/mapicons/PNBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNBF.gif' > <br />
+			Present						 <br />
+			Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Slovakia&genusname=Anguilla&speciesname=anguilla&vc_code=703&speccode=35">Slovakia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=703">SVK</a></td>
+			<td>native						<img src="/images/mapicons/PNF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNF.gif' > <br />
+			Present						 <br />
+			Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=90058&speccode=35" target="_blank">90058</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Slovenia&genusname=Anguilla&speciesname=anguilla&vc_code=705&speccode=35">Slovenia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=705">SVN</a></td>
+			<td>native						<img src="/images/mapicons/PTMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PTMBF.gif' > <br />
+			Present						<br />Threatened <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=119201&speccode=35" target="_blank">119201</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Spain&genusname=Anguilla&speciesname=anguilla&vc_code=724&speccode=35">Spain</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=724">ESP</a></td>
+			<td>native						<img src="/images/mapicons/PTMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PTMBF.gif' > <br />
+			Present						<br />Threatened <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Sweden&genusname=Anguilla&speciesname=anguilla&vc_code=752&speccode=35">Sweden</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=752">SWE</a></td>
+			<td>native						<img src="/images/mapicons/PTMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PTMBF.gif' > <br />
+			Present						<br />Threatened <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Switzerland&genusname=Anguilla&speciesname=anguilla&vc_code=756&speccode=35">Switzerland</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=756">CHE</a></td>
+			<td>native						<img src="/images/mapicons/PNF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNF.gif' > <br />
+			Present						 <br />
+			Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=683&speccode=35" target="_blank">683</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Syria&genusname=Anguilla&speciesname=anguilla&vc_code=760&speccode=35">Syria</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=760">SYR</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Tunisia&genusname=Anguilla&speciesname=anguilla&vc_code=788&speccode=35">Tunisia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=788">TUN</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=TÃ¼rkiye&genusname=Anguilla&speciesname=anguilla&vc_code=792&speccode=35">TÃ¼rkiye</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=792">TUR</a></td>
+			<td>native						<img src="/images/mapicons/PTMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PTMBF.gif' > <br />
+			Present						<br />Threatened <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=58342&speccode=35" target="_blank">58342</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=UK Great Britain & N. Ireland&genusname=Anguilla&speciesname=anguilla&vc_code=826&speccode=35">UK Great Britain & N. Ireland</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=826">GBR</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=90052&speccode=35" target="_blank">90052</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Ukraine&genusname=Anguilla&speciesname=anguilla&vc_code=804&speccode=35">Ukraine</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=804">UKR</a></td>
+			<td>native						<img src="/images/mapicons/PNBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNBF.gif' > <br />
+			Present						 <br />
+			Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=683&speccode=35" target="_blank">683</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Western Sahara&genusname=Anguilla&speciesname=anguilla&vc_code=732&speccode=35">Western Sahara</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=732">ESH</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				</tbody>
+	</table>
+<!-- end -->
+
+
+<!-- Potential -->
+<!-- end -->
+
+
+<!-- Absent -->
+
+
+
+	<div class="pheader" id="table3">
+		<br><small>Table 3:  Absent from 8 territory  (extirpated, not established, misidentification, error)</small>
+	</div>
+	
+	<table cellpadding="0" cellspacing="0" border="1" width="10%" align="center" id="dataTable4" class="basic">
+		<thead>
+		<tr>
+			<th width="2%">Continent</th>
+			<th width="2%" colspan="2">Territory</th>
+			<!-- <th width="5%">ABB</th> -->
+			<th width="2%">Occurrence</th>
+			<!--<th width="35%"></th>-->
+			<th width="2%">Main Ref.</th>
+		</tr>
+		</thead>
+		<tbody>
+				<tr class="even">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Brazil&genusname=Anguilla&speciesname=anguilla&vc_code=076&speccode=35">Brazil</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=076">BRA</a></td>
+			<td>not established						<img src="/images/mapicons/ANMBFI.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/ANMBFI.gif'> <br />
+			Absent			<br />Introduced			 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=1739&speccode=35" target="_blank">1739</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=China&genusname=Anguilla&speciesname=anguilla&vc_code=156&speccode=35">China</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=156">CHN</a></td>
+			<td>not established						<img src="/images/mapicons/ANMBFI.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/ANMBFI.gif'> <br />
+			Absent			<br />Introduced			 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6300&speccode=35" target="_blank">6300</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Eritrea&genusname=Anguilla&speciesname=anguilla&vc_code=F111&speccode=35">Eritrea</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=F111">ERI</a></td>
+			<td>not established						<img src="/images/mapicons/ANFI.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/ANFI.gif'> <br />
+			Absent			<br />Introduced			 <br />
+			Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6529&speccode=35" target="_blank">6529</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Indonesia&genusname=Anguilla&speciesname=anguilla&vc_code=360&speccode=35">Indonesia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=360">IDN</a></td>
+			<td>not established						<img src="/images/mapicons/ANFI.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/ANFI.gif'> <br />
+			Absent			<br />Introduced			 <br />
+			Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=13686&speccode=35" target="_blank">13686</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Japan&genusname=Anguilla&speciesname=anguilla&vc_code=392&speccode=35">Japan</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=392">JPN</a></td>
+			<td>not established						<img src="/images/mapicons/ANMBFI.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/ANMBFI.gif'> <br />
+			Absent			<br />Introduced			 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=1739&speccode=35" target="_blank">1739</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Jordan&genusname=Anguilla&speciesname=anguilla&vc_code=400&speccode=35">Jordan</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=400">JOR</a></td>
+			<td>not established						<img src="/images/mapicons/ANFI.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/ANFI.gif'> <br />
+			Absent			<br />Introduced			 <br />
+			Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=13609&speccode=35" target="_blank">13609</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Taiwan / Chinese Taipei&genusname=Anguilla&speciesname=anguilla&vc_code=156A&speccode=35">Taiwan / Chinese Taipei</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=156A">TWN</a></td>
+			<td>not established						<img src="/images/mapicons/ANFI.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/ANFI.gif'> <br />
+			Absent			<br />Introduced			 <br />
+			Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6300&speccode=35" target="_blank">6300</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=US America (contiguous states)&genusname=Anguilla&speciesname=anguilla&vc_code=840&speccode=35">US America (contiguous states)</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=840">USA</a></td>
+			<td>not established						<img src="/images/mapicons/ANMBFI.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/ANMBFI.gif'> <br />
+			Absent			<br />Introduced			 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=10758&speccode=35" target="_blank">10758</a>			</td>
+		</tr>
+				</tbody>
+	</table>
+
+	<br>
+		<div class="pheader" id="table4">
+	<small>Table 4:  Reported from 71 territories.</small>
+	</div>
+	<table cellpadding="0" cellspacing="0" border="1" width="10%" align="center" id="dataTable" class="basic">
+		<thead>
+		<tr>
+			<th width="2%">Continent</th>
+			<th width="2%" colspan="2">Territory</th>
+			<!-- <th width="5%">ABB</th> -->
+			<th width="2%">Occurrence</th>
+			<!--<th width="35%"></th>-->
+			<th width="2%">Main Ref.</th>
+		</tr>
+		</thead>
+		<tbody>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Albania&genusname=Anguilla&speciesname=anguilla&vc_code=008&speccode=35">Albania</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=008">ALB</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Algeria&genusname=Anguilla&speciesname=anguilla&vc_code=012&speccode=35">Algeria</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=012">DZA</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Austria&genusname=Anguilla&speciesname=anguilla&vc_code=040&speccode=35">Austria</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=040">AUT</a></td>
+			<td>native						<img src="/images/mapicons/PTF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PTF.gif'> <br />
+			Present						<br />Threatened <br />
+			Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=87703&speccode=35" target="_blank">87703</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Azores Islands&genusname=Anguilla&speciesname=anguilla&vc_code=620B&speccode=35">Azores Islands</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=620B">AZZ</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Belarus&genusname=Anguilla&speciesname=anguilla&vc_code=112&speccode=35">Belarus</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=112">BLR</a></td>
+			<td>native						<img src="/images/mapicons/PNF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNF.gif'> <br />
+			Present						 <br />
+			Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=683&speccode=35" target="_blank">683</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Belgium&genusname=Anguilla&speciesname=anguilla&vc_code=056&speccode=35">Belgium</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=056">BEL</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=683&speccode=35" target="_blank">683</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Bosnia and Herzegovina&genusname=Anguilla&speciesname=anguilla&vc_code=070&speccode=35">Bosnia and Herzegovina</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=070">BIH</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Brazil&genusname=Anguilla&speciesname=anguilla&vc_code=076&speccode=35">Brazil</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=076">BRA</a></td>
+			<td>not established						<img src="/images/mapicons/ANMBFI.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/ANMBFI.gif'> <br />
+			Absent			<br />Introduced			 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=1739&speccode=35" target="_blank">1739</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Bulgaria&genusname=Anguilla&speciesname=anguilla&vc_code=100&speccode=35">Bulgaria</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=100">BGR</a></td>
+			<td>native						<img src="/images/mapicons/PNBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNBF.gif'> <br />
+			Present						 <br />
+			Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Canary Islands&genusname=Anguilla&speciesname=anguilla&vc_code=724A&speccode=35">Canary Islands</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=724A">CNY</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6808&speccode=35" target="_blank">6808</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Channel Islands&genusname=Anguilla&speciesname=anguilla&vc_code=830&speccode=35">Channel Islands</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=830">CHA</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=China&genusname=Anguilla&speciesname=anguilla&vc_code=156&speccode=35">China</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=156">CHN</a></td>
+			<td>not established						<img src="/images/mapicons/ANMBFI.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/ANMBFI.gif'> <br />
+			Absent			<br />Introduced			 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6300&speccode=35" target="_blank">6300</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Croatia&genusname=Anguilla&speciesname=anguilla&vc_code=191&speccode=35">Croatia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=191">HRV</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Cyprus&genusname=Anguilla&speciesname=anguilla&vc_code=196&speccode=35">Cyprus</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=196">CYP</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Czechia&genusname=Anguilla&speciesname=anguilla&vc_code=203&speccode=35">Czechia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=203">CZE</a></td>
+			<td>native						<img src="/images/mapicons/PTF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PTF.gif'> <br />
+			Present						<br />Threatened <br />
+			Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=41386&speccode=35" target="_blank">41386</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Denmark&genusname=Anguilla&speciesname=anguilla&vc_code=208&speccode=35">Denmark</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=208">DNK</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=10976&speccode=35" target="_blank">10976</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Egypt&genusname=Anguilla&speciesname=anguilla&vc_code=818&speccode=35">Egypt</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=818">EGY</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=England and Wales (UK)&genusname=Anguilla&speciesname=anguilla&vc_code=826A&speccode=35">England and Wales (UK)</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=826A">GBE</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=49557&speccode=35" target="_blank">49557</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Eritrea&genusname=Anguilla&speciesname=anguilla&vc_code=F111&speccode=35">Eritrea</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=F111">ERI</a></td>
+			<td>not established						<img src="/images/mapicons/ANFI.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/ANFI.gif'> <br />
+			Absent			<br />Introduced			 <br />
+			Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6529&speccode=35" target="_blank">6529</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Estonia&genusname=Anguilla&speciesname=anguilla&vc_code=233&speccode=35">Estonia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=233">EST</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=33247&speccode=35" target="_blank">33247</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Faroe Islands&genusname=Anguilla&speciesname=anguilla&vc_code=234&speccode=35">Faroe Islands</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=234">FRO</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Finland&genusname=Anguilla&speciesname=anguilla&vc_code=246&speccode=35">Finland</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=246">FIN</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=France&genusname=Anguilla&speciesname=anguilla&vc_code=250&speccode=35">France</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=250">FRA</a></td>
+			<td>native						<img src="/images/mapicons/PTMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PTMBF.gif'> <br />
+			Present						<br />Threatened <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=116450&speccode=35" target="_blank">116450</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Georgia&genusname=Anguilla&speciesname=anguilla&vc_code=268&speccode=35">Georgia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=268">GEO</a></td>
+			<td>native						<img src="/images/mapicons/PNBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNBF.gif'> <br />
+			Present						 <br />
+			Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=683&speccode=35" target="_blank">683</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Germany&genusname=Anguilla&speciesname=anguilla&vc_code=276&speccode=35">Germany</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=276">DEU</a></td>
+			<td>native						<img src="/images/mapicons/PTMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PTMBF.gif'> <br />
+			Present						<br />Threatened <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=556&speccode=35" target="_blank">556</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Gibraltar&genusname=Anguilla&speciesname=anguilla&vc_code=292&speccode=35">Gibraltar</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=292">GIB</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Greece&genusname=Anguilla&speciesname=anguilla&vc_code=300&speccode=35">Greece</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=300">GRC</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=113897&speccode=35" target="_blank">113897</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Iceland&genusname=Anguilla&speciesname=anguilla&vc_code=352&speccode=35">Iceland</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=352">ISL</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=12462&speccode=35" target="_blank">12462</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Indonesia&genusname=Anguilla&speciesname=anguilla&vc_code=360&speccode=35">Indonesia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=360">IDN</a></td>
+			<td>not established						<img src="/images/mapicons/ANFI.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/ANFI.gif'> <br />
+			Absent			<br />Introduced			 <br />
+			Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=13686&speccode=35" target="_blank">13686</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Iran&genusname=Anguilla&speciesname=anguilla&vc_code=364&speccode=35">Iran</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=364">IRN</a></td>
+			<td>introduced						<img src="/images/mapicons/PNBFI.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNBFI.gif'> <br />
+			Present			<br />Introduced			 <br />
+			Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=39702&speccode=35" target="_blank">39702</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Ireland&genusname=Anguilla&speciesname=anguilla&vc_code=372&speccode=35">Ireland</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=372">IRL</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Isle of Man&genusname=Anguilla&speciesname=anguilla&vc_code=833&speccode=35">Isle of Man</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=833">IMN</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=9488&speccode=35" target="_blank">9488</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Israel&genusname=Anguilla&speciesname=anguilla&vc_code=376&speccode=35">Israel</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=376">ISR</a></td>
+			<td>introduced						<img src="/images/mapicons/PNMBFI.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBFI.gif'> <br />
+			Present			<br />Introduced			 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=683&speccode=35" target="_blank">683</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Italy&genusname=Anguilla&speciesname=anguilla&vc_code=380&speccode=35">Italy</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=380">ITA</a></td>
+			<td>native						<img src="/images/mapicons/PTMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PTMBF.gif'> <br />
+			Present						<br />Threatened <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Japan&genusname=Anguilla&speciesname=anguilla&vc_code=392&speccode=35">Japan</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=392">JPN</a></td>
+			<td>not established						<img src="/images/mapicons/ANMBFI.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/ANMBFI.gif'> <br />
+			Absent			<br />Introduced			 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=1739&speccode=35" target="_blank">1739</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Jordan&genusname=Anguilla&speciesname=anguilla&vc_code=400&speccode=35">Jordan</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=400">JOR</a></td>
+			<td>not established						<img src="/images/mapicons/ANFI.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/ANFI.gif'> <br />
+			Absent			<br />Introduced			 <br />
+			Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=13609&speccode=35" target="_blank">13609</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Kenya&genusname=Anguilla&speciesname=anguilla&vc_code=404&speccode=35">Kenya</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=404">KEN</a></td>
+			<td>introduced						<img src="/images/mapicons/PNFI.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNFI.gif'> <br />
+			Present			<br />Introduced			 <br />
+			Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=52331&speccode=35" target="_blank">52331</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Latvia&genusname=Anguilla&speciesname=anguilla&vc_code=428&speccode=35">Latvia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=428">LVA</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=683&speccode=35" target="_blank">683</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Lebanon&genusname=Anguilla&speciesname=anguilla&vc_code=422&speccode=35">Lebanon</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=422">LBN</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Libya&genusname=Anguilla&speciesname=anguilla&vc_code=434&speccode=35">Libya</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=434">LBY</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Lithuania&genusname=Anguilla&speciesname=anguilla&vc_code=440&speccode=35">Lithuania</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=440">LTU</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=683&speccode=35" target="_blank">683</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Madeira Islands&genusname=Anguilla&speciesname=anguilla&vc_code=620A&speccode=35">Madeira Islands</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=620A">MRA</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=74541&speccode=35" target="_blank">74541</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Malta&genusname=Anguilla&speciesname=anguilla&vc_code=470&speccode=35">Malta</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=470">MLT</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=33971&speccode=35" target="_blank">33971</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Mauritania&genusname=Anguilla&speciesname=anguilla&vc_code=478&speccode=35">Mauritania</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=478">MRT</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Moldova&genusname=Anguilla&speciesname=anguilla&vc_code=498&speccode=35">Moldova</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=498">MDA</a></td>
+			<td>native						<img src="/images/mapicons/PNF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNF.gif'> <br />
+			Present						 <br />
+			Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=683&speccode=35" target="_blank">683</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Monaco&genusname=Anguilla&speciesname=anguilla&vc_code=492&speccode=35">Monaco</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=492">MCO</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Montenegro&genusname=Anguilla&speciesname=anguilla&vc_code=499&speccode=35">Montenegro</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=499">MNE</a></td>
+			<td>native						<img src="/images/mapicons/PNBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNBF.gif'> <br />
+			Present						 <br />
+			Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=119201&speccode=35" target="_blank">119201</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Morocco&genusname=Anguilla&speciesname=anguilla&vc_code=504&speccode=35">Morocco</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=504">MAR</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Myanmar&genusname=Anguilla&speciesname=anguilla&vc_code=104&speccode=35">Myanmar</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=104">MMR</a></td>
+			<td>introduced						<img src="/images/mapicons/PNFI.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNFI.gif'> <br />
+			Present			<br />Introduced			 <br />
+			Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=94399&speccode=35" target="_blank">94399</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Netherlands&genusname=Anguilla&speciesname=anguilla&vc_code=528&speccode=35">Netherlands</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=528">NLD</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Northern Ireland (UK)&genusname=Anguilla&speciesname=anguilla&vc_code=826C&speccode=35">Northern Ireland (UK)</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=826C">GBN</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Norway&genusname=Anguilla&speciesname=anguilla&vc_code=578&speccode=35">Norway</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=578">NOR</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Poland&genusname=Anguilla&speciesname=anguilla&vc_code=616&speccode=35">Poland</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=616">POL</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=683&speccode=35" target="_blank">683</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Portugal&genusname=Anguilla&speciesname=anguilla&vc_code=620&speccode=35">Portugal</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=620">PRT</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Romania&genusname=Anguilla&speciesname=anguilla&vc_code=642&speccode=35">Romania</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=642">ROU</a></td>
+			<td>native						<img src="/images/mapicons/PNBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNBF.gif'> <br />
+			Present						 <br />
+			Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Russia / Russian Federation&genusname=Anguilla&speciesname=anguilla&vc_code=643&speccode=35">Russia / Russian Federation</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=643">RUS</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=26334&speccode=35" target="_blank">26334</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Scotland (UK)&genusname=Anguilla&speciesname=anguilla&vc_code=826B&speccode=35">Scotland (UK)</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=826B">GBS</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Serbia&genusname=Anguilla&speciesname=anguilla&vc_code=891&speccode=35">Serbia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=891">SRB</a></td>
+			<td>native						<img src="/images/mapicons/PNBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNBF.gif'> <br />
+			Present						 <br />
+			Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Slovakia&genusname=Anguilla&speciesname=anguilla&vc_code=703&speccode=35">Slovakia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=703">SVK</a></td>
+			<td>native						<img src="/images/mapicons/PNF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNF.gif'> <br />
+			Present						 <br />
+			Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=90058&speccode=35" target="_blank">90058</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Slovenia&genusname=Anguilla&speciesname=anguilla&vc_code=705&speccode=35">Slovenia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=705">SVN</a></td>
+			<td>native						<img src="/images/mapicons/PTMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PTMBF.gif'> <br />
+			Present						<br />Threatened <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=119201&speccode=35" target="_blank">119201</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Spain&genusname=Anguilla&speciesname=anguilla&vc_code=724&speccode=35">Spain</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=724">ESP</a></td>
+			<td>native						<img src="/images/mapicons/PTMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PTMBF.gif'> <br />
+			Present						<br />Threatened <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Sweden&genusname=Anguilla&speciesname=anguilla&vc_code=752&speccode=35">Sweden</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=752">SWE</a></td>
+			<td>native						<img src="/images/mapicons/PTMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PTMBF.gif'> <br />
+			Present						<br />Threatened <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Switzerland&genusname=Anguilla&speciesname=anguilla&vc_code=756&speccode=35">Switzerland</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=756">CHE</a></td>
+			<td>native						<img src="/images/mapicons/PNF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNF.gif'> <br />
+			Present						 <br />
+			Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=683&speccode=35" target="_blank">683</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Syria&genusname=Anguilla&speciesname=anguilla&vc_code=760&speccode=35">Syria</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=760">SYR</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Taiwan / Chinese Taipei&genusname=Anguilla&speciesname=anguilla&vc_code=156A&speccode=35">Taiwan / Chinese Taipei</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=156A">TWN</a></td>
+			<td>not established						<img src="/images/mapicons/ANFI.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/ANFI.gif'> <br />
+			Absent			<br />Introduced			 <br />
+			Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6300&speccode=35" target="_blank">6300</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Tunisia&genusname=Anguilla&speciesname=anguilla&vc_code=788&speccode=35">Tunisia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=788">TUN</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=TÃ¼rkiye&genusname=Anguilla&speciesname=anguilla&vc_code=792&speccode=35">TÃ¼rkiye</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=792">TUR</a></td>
+			<td>native						<img src="/images/mapicons/PTMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PTMBF.gif'> <br />
+			Present						<br />Threatened <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=58342&speccode=35" target="_blank">58342</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=UK Great Britain & N. Ireland&genusname=Anguilla&speciesname=anguilla&vc_code=826&speccode=35">UK Great Britain & N. Ireland</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=826">GBR</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=90052&speccode=35" target="_blank">90052</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Ukraine&genusname=Anguilla&speciesname=anguilla&vc_code=804&speccode=35">Ukraine</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=804">UKR</a></td>
+			<td>native						<img src="/images/mapicons/PNBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNBF.gif'> <br />
+			Present						 <br />
+			Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=683&speccode=35" target="_blank">683</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=US America (contiguous states)&genusname=Anguilla&speciesname=anguilla&vc_code=840&speccode=35">US America (contiguous states)</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=840">USA</a></td>
+			<td>not established						<img src="/images/mapicons/ANMBFI.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/ANMBFI.gif'> <br />
+			Absent			<br />Introduced			 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=10758&speccode=35" target="_blank">10758</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=45&ctry=Western Sahara&genusname=Anguilla&speciesname=anguilla&vc_code=732&speccode=35">Western Sahara</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=732">ESH</a></td>
+			<td>native						<img src="/images/mapicons/PNMBF.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMBF.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish,Freshwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6125&speccode=35" target="_blank">6125</a>			</td>
+		</tr>
+				</tbody>
+	</table>
+<!-- end -->
+
+	<div style="width:800px; margin-left:auto; margin-right:auto;">
+	<p>
+		<i><img align="left" src="/images/png/BioFresh.png" alt="" width="50"><img align="right" src="/images/gifs/EU_FP7.gif" width="50" alt="">The map in this page was supported by BioFresh that has received funding from the <br> European Union's Seventh Programme for research, technological development and demonstration under grant agreement No 226874 </i>
+	</p>
+	</div>
+
+	<!-- footer -->
+	<div class="sfooter">
+						<div class="onethird lalign"><a href="/search.php">Back to Search</a></div>
+						<div class="onethird calign"></div>
+						<div class="onethird ralign"><a href="#">Back to Top</a></div>
+					</div>
+	<!-- development log -->
+	<div class="devlog">
+		cfm script by <a href="/collaborators/CollaboratorSummary.php?id=405">eagbayani</a>, 10.05.99&nbsp;,&nbsp;
+		php script by <a href="/collaborators/CollaboratorSummary.php?id=1812">rolavides</a>, 04/02/08&nbsp;,&nbsp;
+		last modified by <a href="/collaborators/CollaboratorSummary.php?id=2600">sortiz</a>, 06.27.17
+	</div>
+	<h1>
+
+	<!--[START] Modified by VCAgbay for faster loading of country list page, Jan. 12, 2021-->
+     <!--script defer="defer" type="text/javascript">
+	var centerLatArr = <--?php echo json_encode($centerLatArr); ?>;
+	var centerLonArr = <--?php echo json_encode($centerLonArr); ?>;
+	var filenameArr = <--?php echo json_encode($filenameArr2); ?>;
+	var countryArr = <--?php echo json_encode($countryArr); ?>;
+	var cpArr = <--?php echo json_encode($cpArr);  ?>;
+	var statusArr = <--?php echo json_encode($statusArr); ?>;
+	var threatArr = <--?php echo json_encode($threatArr); ?>;
+	var salArr = <--?php echo json_encode($salArr); ?>;
+	var stArr = <--?php echo json_encode($stArr); ?>;
+
+	// DONT TOUCH
+		function handler(request) {
+			json = new OpenLayers.Format.JSON();
+			// if the response was XML, try the parsed doc
+			// alert(request.responseXML);
+			// otherwise, you've got the response text
+			// coords = json.read(request.responseText);
+			// alert(request.responseText);
+			// and don't forget you've got status codes
+			// alert(request.status);
+			// and of course you can get headers
+			// alert(request.getAllResponseHeaders());
+			// etc.
+		}
+		// var request = OpenLayers.Request.GET({
+		// 	url: "http://fishbase/stacys_tools/mapping/getLatLongTest1.php",
+		// 	callback: handler
+		// });
+		var options = {
+				//maxExtent: new OpenLayers.Bounds(-180.025, -89.975, 179.975, 90.025),
+				restrictedExtent: new OpenLayers.Bounds(-180.025, -89.975, 179.975, 90.025),
+	            //minResolution: "auto",
+	            minResolution: 0.05,
+	            minExtent: new OpenLayers.Bounds(-1, -1, 1, 1),
+	            maxResolution: 0.375,
+	            maxExtent: new OpenLayers.Bounds(-180, -90, 180, 90),
+	            numZoomLevels: 5,
+
+
+
+			}
+        var map = new OpenLayers.Map('map',options);
+
+
+		//var wms =new OpenLayers.Layer.WMS(
+        //           "HYP_HR:HYP_HR - Tiled", "http://fishbase.ca/geoserver/HYP_HR/wms",
+        //            {
+        //                "LAYERS": 'HYP_HR:HYP_HR',
+        //                "STYLES": '',
+        //                // "sphericalMercator": true
+        //            },
+        //            {
+        //            	transitionEffect: 'resize'
+        //            }
+        //
+        //        );
+
+        var wms =new OpenLayers.Layer.WMS(
+                   "world_rob:world_rob - Tiled", "http://www.fishbase.ca/geoserver/world_rob/wms",
+                    {
+                        "LAYERS": 'world_rob:world_rob',
+                        "STYLES": '',
+                        // "sphericalMercator": true
+                    },
+                    {
+                    	transitionEffect: 'resize'
+                    }
+
+                );
+
+        // var label =new OpenLayers.Layer.WMS(
+        //             "world_rob:rob_label - Tiled", "http://192.168.204.72:8080/geoserver/world_rob/wms",
+        //             {
+        //                 "LAYERS": 'world_rob:rob_label',
+        //                 transparent: true
+        //             },
+        //             {
+        //             	visibility: false,
+        //             	transitionEffect: 'resize'
+        //             }
+        //         );
+
+        var vectorLayer = new OpenLayers.Layer.Vector("Overlay");
+
+
+		// map.events.on({ "zoomend": function (e) {
+		//     if (this.getZoom() >= 1) {
+		//       label.setVisibility(true);
+		//     }
+		//     else {
+		//       label.setVisibility(false);
+		//     }
+		//   }
+		// });
+     // DONT TOUCH
+
+
+		function createFeatures() {
+            //var extent = map.getExtent();
+            var features = [];
+			var uLon = 120;
+			var uLat = 14;
+
+			var robProjection = new Robinson(360, 0, 0, 0);
+
+			 for(var i=0; i < centerLatArr.length; i++) {
+			 	var one = robProjection.project(centerLatArr[i],centerLonArr[i]);
+                features.push(new OpenLayers.Feature.Vector(
+                    new OpenLayers.Geometry.Point(one.pointx,one.pointy),
+					{description: '<strong>'+countryArr[i]+ '</strong>' + '<br/>' + cpArr[i] + '(' + stArr[i] + ')' + statusArr[i] + '<br />' + threatArr[i] + salArr[i]} ,
+					// {externalGraphic: 'mapicons/ANB.gif', graphicHeight: 6, graphicWidth: 6}
+					{externalGraphic: '/images/mapicons/' + filenameArr[i], graphicHeight: 20, graphicWidth: 20}
+				));
+            }
+
+            // for(var i=0; i<10; ++i) {
+                // features.push(new OpenLayers.Feature.Vector(
+                    // new OpenLayers.Geometry.Point(uLon, uLat),
+					// {some:'data'},
+					// {externalGraphic: 'mapicons/ANB.gif', graphicHeight: 21, graphicWidth: 16}
+				// ));
+
+				// uLon++;
+				// uLat++;
+            // }
+
+            return features;
+        }
+
+		/*function createFeatures(x) {
+            var features = [];
+
+            for(var i=0; i<x.length; ++i) {
+                features.push(new OpenLayers.Feature.Vector(
+                    new OpenLayers.Geometry.Point(x[i][0], x[i][1])
+				));
+            }
+            return features;
+        }*/
+
+		var feature = new OpenLayers.Feature.Vector(
+			new OpenLayers.Geometry.Point(120, 14),
+			{some:'data'},
+			{externalGraphic: 'mapicons/ANB.gif', graphicHeight: 21, graphicWidth: 16}
+		);
+
+		vectorLayer.addFeatures(createFeatures());
+        map.addLayers([wms, vectorLayer]);
+        map.zoomToMaxExtent();
+
+
+    //Add a selector control to the vectorLayer with popup functions
+    var controls = {
+      selector: new OpenLayers.Control.SelectFeature(vectorLayer, { onSelect: createPopup, onUnselect: destroyPopup })
+    };
+
+    function createPopup(feature) {
+      feature.popup = new OpenLayers.Popup.FramedCloud("pop",
+          feature.geometry.getBounds().getCenterLonLat(),
+          null,
+          '<div class="markerContent">'+feature.attributes.description+'</div>',
+          null,
+          true,
+          function() { controls['selector'].unselectAll(); }
+      );
+      //feature.popup.closeOnMove = true;
+      map.addPopup(feature.popup);
+    }
+
+    function destroyPopup(feature) {
+      feature.popup.destroy();
+      feature.popup = null;
+    }
+
+    map.addControl(controls['selector']);
+    controls['selector'].activate();
+
+     map.addControl(new OpenLayers.Control.MousePosition({  numDigits: 0 }));
+      </script-->
+	  <!--[END] Modified by VCAgbay for faster loading of country list page, Jan. 12, 2021-->
+  <script>
+$('.hastip').tooltipsy({
+    offset: [10, 0],
+    css: {
+        'padding': '10px',
+        'min-width': '100px',
+        'color': '#303030',
+        'background-color': '#f5f5b5',
+        'border': '1px solid #deca7e',
+        '-moz-box-shadow': '0 0 10px rgba(0, 0, 0, .5)',
+        '-webkit-box-shadow': '0 0 10px rgba(0, 0, 0, .5)',
+        'box-shadow': '0 0 10px rgba(0, 0, 0, .5)',
+        'text-shadow': 'none',
+        'text-align':' left'
+    }
+});
+
+$( "#howto" ).click(function() {
+	if($( "#showhowto" ).is(":visible")){
+		$( "#showhowto" ).hide();
+		$("#howto").text("How to read map");
+
+	}else{
+		$( "#showhowto" ).show();
+		$("#howto").text("Hide");
+	}
+});
+$( "#hidehowto" ).click(function() {
+  $( "#showhowto" ).hide();
+});
+  </script>
+</body>
+</html>

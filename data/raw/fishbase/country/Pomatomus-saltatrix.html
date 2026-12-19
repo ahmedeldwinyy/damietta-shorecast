@@ -1,0 +1,2403 @@
+
+
+    <!-- Display Cookie Consent Banner -->
+    <link rel="stylesheet" type="text/css" href="/css/cookie-consent.css">
+
+    <div id="cookie-consent-container" style="display:none;">
+        <div id="cookie-consent-banner">
+            <div class="cookie-consent-banner-item">
+                <p>
+                   This website uses cookies to enhance your browsing experience and ensure the functionality of our site. For more detailed information about the types of cookies we use and how we protect your privacy, please visit our <a href='../cookieMoreinfo.php' target='_blank'>Privacy Information</a> page.
+                </p>
+            </div>
+            <div class="cookie-consent-banner-item">
+                <button id="accept-all">Accept All</button>
+                <button id="accept-necessary">Accept Necessary Cookies Only</button>
+                <button id="cookie-settings">Cookie Settings</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Overlay -->
+    <div id="overlay"></div>
+
+    <!-- Cookie Settings Dialog -->
+    <div id="cookie-settings-dialog">
+        <span id="close-dialog">&times;</span>
+        <h3>Cookie Settings</h3>
+        <p>This website uses different types of cookies to enhance your experience. Please select your preferences below:</p>
+
+        <label>
+           <div class="cookie-categ">
+                <span>Strictly Necessary</span>
+                <label class="switch">
+
+                    <input type="checkbox" id="necessary-toggle" checked disabled>
+                    <span class="slider"></span>
+                </label>
+            </div>
+            <p>
+                These cookies are essential for the website to function properly. They include session cookies, which help maintain your session while you navigate the site, as well as cookies that remember your language preferences and other essential functionalities. Without these cookies, certain features of the website cannot be provided.
+            </p>
+        </label>
+
+        <label>
+            <div class="cookie-categ">
+                <span>Performance</span>
+                <label class="switch">
+                    <input type="checkbox" id="performance-toggle">
+                    <span class="slider"></span>
+                </label>
+            </div>
+            <p>
+                These cookies help us understand how visitors interact with our website by collecting and reporting information anonymously. For example, we use Google Analytics to generate web statistics, which helps us improve our website's performance and user experience. These cookies may track information such as the pages visited, time spent on the site, and any errors encountered.
+            </p>
+        </label>
+
+        <button id="save-close">Save and Close</button>
+    </div>
+    <script src='/libs/jquery/scripts/cookie.js'></script>
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "https://www.w3.org/TR/html4/loose.dtd">
+<html lang="en">
+<head>
+	<meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+	<title>Territory List  - Pomatomus saltatrix</title>
+	<link rel="stylesheet" href="/fishbase.css" type="text/css">
+	<link rel="stylesheet" href="/css/printscreen.css" type="text/css" media="print">
+	<link rel="stylesheet" href="/css/screen.css" type="text/css" media="screen">
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.0.3/jquery.min.js"></script>
+	<script src="//code.jquery.com/ui/1.10.4/jquery-ui.js"></script>
+	<script type="text/javascript" src="/libs/jquery/tablesorter/jquery.tablesorter.min.js"></script>
+	<!--[START] Modified by VCAgbay for faster loading of country list page, Jan. 12, 2021-->
+	<!--script src="/jquery/OpenLayers/OpenLayers.js"></script-->
+	<!--script type="text/javascript" src="/jquery/robinson.js"></script-->
+	<!--[END] Modified by VCAgbay for faster loading of country list page, Jan. 12, 2021-->
+	<script type="text/javascript" src="/jquery/tooltipsy.js"></script>
+	<script type="text/javascript" src="/jquery/qtip.js"></script>
+	<script type="text/javascript">
+	$(document).ready(function() {
+
+			//Begin Mod 01/30/18 Shelumiel Ortiz
+	        //$("#dataTable").tablesorter( { textExtraction: "complex", widgets: ['zebra'], sortList: [[0,0], [1,0]],sortForce: [[0,0]] } );
+	        //$("#dataTable2").tablesorter( { textExtraction: "complex", widgets: ['zebra'], sortList: [[0,0],[1,0]],sortForce: [[0,0]]  } );
+	        //$("#dataTable3").tablesorter( { textExtraction: "complex", widgets: ['zebra'], sortList: [[0,0], [1,0]],sortForce: [[0,0]] } );
+			//$("#dataTable4").tablesorter( { textExtraction: "complex", widgets: ['zebra'], sortList: [[0,0], [1,0]],sortForce: [[0,0]] } );
+			$("#dataTable").tablesorter( { textExtraction: "complex", widgets: ['zebra'], sortList: [[0,0], [1,0]]} );
+	        $("#dataTable2").tablesorter( { textExtraction: "complex", widgets: ['zebra'], sortList: [[0,0],[1,0]]} );
+	        $("#dataTable3").tablesorter( { textExtraction: "complex", widgets: ['zebra'], sortList: [[0,0], [1,0]]} );
+			//End Mod 01/30/18 Shelumiel Ortiz
+			$("#SpeciesMAp").show();
+			document.getElementById("myButton1").value="Hide Map";
+	    }
+	);
+
+ function toggleMap() {
+  var x = document.getElementById("SpeciesMAp");
+  if (x.style.display === "none") {
+    x.style.display = "block";
+	document.getElementById("myButton1").value="Hide Map";
+  } else {
+    x.style.display = "none";
+	document.getElementById("myButton1").value="View Map";
+  }
+}
+	</script>
+	</head>
+<body>
+	<!-- navigational header -->
+	<div class="navsheader" id="top">
+				<div class="onethird lalign">
+					<a href="/search.php" alt="Go back to Search page">
+						<img src="/images/png/fb-nav.png" height="35"/>
+					</a>
+				</div>
+				<div class="onethird calign"><span class="babelctrl">			<script type="text/javascript">
+				function r( id ) {
+					var babelurl = document.getElementById( id ).value;
+					if ( babelurl )
+						top.location.href = babelurl;
+				}
+
+				window.addEventListener('pageshow', function (event) {
+				var select = document.getElementById('babelctrl');
+				if (select) {
+					for (var i = 0; i < select.options.length; i++) {
+						if (select.options[i].defaultSelected) {
+							select.selectedIndex = i;
+							break;
+						}
+					}
+				}
+			});
+			</script><label for="babelctrl">Language:&nbsp</label><select id="babelctrl" name="babelctrl" onchange="r(this.id);"><option value="/routing.helper.php?id=364&lang=bahasa">Bahasa Malay/Indonesian</option>
+<option value="/routing.helper.php?id=364&lang=bangla">Bangla</option>
+<option value="/routing.helper.php?id=364&lang=scchinese">Chinese (Simplified)</option>
+<option value="/routing.helper.php?id=364&lang=chinese">Chinese (Traditional)</option>
+<option value="/routing.helper.php?id=364&lang=german">Deutsch</option>
+<option value="/routing.helper.php?id=364" selected="selected">English</option>
+<option value="/routing.helper.php?id=364&lang=spanish">Espa�ol</option>
+<option value="/routing.helper.php?id=364&lang=farsi">Farsi</option>
+<option value="/routing.helper.php?id=364&lang=french">Fran�ais</option>
+<option value="/routing.helper.php?id=364&lang=greek">Greek</option>
+<option value="/routing.helper.php?id=364&lang=hindi">Hindi</option>
+<option value="/routing.helper.php?id=364&lang=italian">Italiano</option>
+<option value="/routing.helper.php?id=364&lang=laos">Lao</option>
+<option value="/routing.helper.php?id=364&lang=dutch">Nederlands</option>
+<option value="/routing.helper.php?id=364&lang=portuguese">Portugu�s (Br)</option>
+<option value="/routing.helper.php?id=364&lang=portuguese_po">Portugu�s (Pt)</option>
+<option value="/routing.helper.php?id=364&lang=russian">Russian</option>
+<option value="/routing.helper.php?id=364&lang=swedish">Swedish</option>
+<option value="/routing.helper.php?id=364&lang=thai">Thai</option>
+<option value="/routing.helper.php?id=364&lang=vietnamese">Vietnamese</option>
+<option value="/routing.helper.php?id=364&lang=japanese">Japanese</option>
+<option value="/routing.helper.php?id=364&lang=arabic">Arabic</option>
+<option value="/routing.helper.php?id=364&lang=turkish">Turkish</option>
+<option value="/routing.helper.php?id=364&lang=myanmar">Myanmar</option></select></span><br>
+			<a href="/country/FaoAreaList.php?ID=364&GenusName=Pomatomus&SpeciesName=saltatrix&Scientific=Pomatomus+saltatrix">FAO areas</a> |
+			<a href="/TrophicEco/EcosysList.php?ID=364&GenusName=Pomatomus&SpeciesName=saltatrix">Ecosystem</a> |
+			<a href="/museum/OccurrencesList.php?genus=Pomatomus&species=saltatrix">Occurences</a> |
+			<a href="/map/CRIAMapper/CRIAMapViewer.php?genus=Pomatomus&species=saltatrix">Point Map</a>
+		</div>
+				<div class="onethird ralign"><a href="/manual/English/FishbaseThe_Countries_Table.htm" target="_blank">More info</a>&nbsp;|
+<a href="/manual/French/FishbaseRpartition.htm#00392ac9" target="_blank">Plus d'info.</a>&nbsp;|
+<a href="/manual/Portuguese/Distribution.htm#The_country_table" target="_blank">Mais info</a></div>
+			</div>	<br>
+	<!-- body -->
+	<div class="pheader">
+		<span class="genusHeader">
+		<a href="/summary/SpeciesSummary.php?genusname=Pomatomus&speciesname=saltatrix">Pomatomus saltatrix</a></span> was reported from
+		61 territories
+		<hr style="width:400px;">
+	</div>
+	<div class="info" style="margin-top: -30px; margin-left: auto;margin-right: auto; text-align: left; width: 530px;">
+		<br>
+		<br><a href="#table1">Table 1</a>: the species is currently present in 61 of them (endemic, native, introduced);
+		<br><a href="#table2">Table 2</a>: possible in 0 of them (stray, questionable);
+		<br><a href="#table3">Table 3</a>: absent from 0 of them (extirpated, not established, misidentification, error).
+		<br><a href="#table4">Table 4</a>: all reports listed together.
+	</div>
+	<br>
+	<div style="width:650px; margin-left:auto; margin-right:auto; text-align:left;">
+		<u><strong>Distribution</strong></u>: Circumglobal:  In tropical to subtropical waters;  except the eastern Pacific (Ref. <a href='../references/FBRefSummary.php?ID=33390'>33390</a>).  Eastern Atlantic:  Portugal to South Africa, including the Mediterranean and Black Sea, Madeira, and the Canary Islands.  Western Atlantic:  Canada and Bermuda to Argentina (Ref. <a href='../references/FBRefSummary.php?ID=7251'>7251</a>).  Indian Ocean:  along the coast of East Africa, Madagascar, southern Oman, southwest India, the Malay Peninsula, and Western Australia (Ref. <a href='../references/FBRefSummary.php?ID=11441'>11441</a>).  Southwest Pacific:  Australia except the Northern Territory, and New Zealand (Ref. <a href='../references/FBRefSummary.php?ID=11441'>11441</a>).  Absent from eastern Pacific and northwest Pacific.  Barely entering the  Western Central Pacific region.  Records from the Northern Territory, Australia and from Indonesia appear to be erroneous (Ref. <a href='../references/FBRefSummary.php?ID=9860'>9860</a>).  Occurrence in Taiwan (Ref. <a href='../references/FBRefSummary.php?ID=5193'>5193</a>) and Hawaii (Ref. <a href='../references/FBRefSummary.php?ID=4517'>4517</a>) need verification.
+		
+	</div>
+
+
+	<div class="infonav" style="width:950px; padding:0px;">
+		<div class="onethird lalign">
+		</div>
+		<div class="onethird calign" >
+		</div>
+
+		<div class="onethird ralign">
+			<!-- n = 61 -->
+			<!--Begin Mod 06/27/17 Shelumiel Ortiz-->
+						<!-- <form name="mailx_$i" method='post' action='https://fishbase.ca/mail/MailForm.php'> -->
+			<!--  -->
+			<!-- <input type="hidden" name="code" value="5">
+			<input type="hidden" name="pagefrom" value='http://www.fishbase.se/Country/364'>
+			<a href="javascript:document.mailx_$i.submit()">Comments & Corrections</a>
+			</form> -->
+			<!--End Mod 06/27/17 Shelumiel Ortiz-->
+			
+	<form name='mailx' method='post' action='https://fishbase.ca/mail/MailForm.php'>
+		<input type='hidden' name='code' value='5'>
+		<input type='hidden' name='pagefrom' value='http://www.fishbase.se/Country/364 - Stockholm, Sweden'>
+		<a href='javascript:document.mailx.submit()'>Comments & Corrections</a>
+	</form>
+			</div>
+	</div>
+
+
+
+    <input onclick="toggleMap()" type="button" value="View Map" id="myButton1"></input>
+
+	<div class="infonav">
+		<a id="howto" href="javascript:;" >How to read map</a>
+	</div>
+	<!-- ********************************************************************************-->
+	<div id="showhowto" style="display:none; width:650px; margin-left:auto; margin-right:auto; text-align:left;">
+
+
+		<strong>How to read the map</strong><br><br>
+		The literature species report in a territory is represented by an icon (a circle) in the middle of the
+		territory polygon. <br>
+		<u>Important</u>: a report in the literature does not necessarily mean that the species is currently
+		present in the territory! There are errors in literature, misidentifications, and some species have
+		been locally or globally extirpated or eradicated. <br><br>
+		The patterns and colours of the icon give 4 additional indications (see the legend under the map
+		for the signification of the different colours and patterns): <br>
+		<ul>
+			<li>
+				Presence status: the colour of the ring (green: Present; orange: Possible; red:
+				Absent)
+			</li>
+			<li>
+				Introduction status: a white 'i' in the middle of the circle indicates that the species has been introduced,
+				if the presence ring is green it means that the species established itself or that we don't know the current presence status,
+				if the presence ring is red it means that the species did not established itself.
+			</li>
+			<li>
+				Threat status: the pattern of the ring (not dashed: not threatened or no information;
+				dashed: any status indicating that the species has a national threatened). <br>
+				<u>Important</u>: This is the national threatened status, not the global IUCN one.
+			</li>
+			<li>
+				Salinity status = milieu: the colours in the middle circle (blue: Marine; green: Brackish;
+				light blue: freshwater; dark green: Land).
+			</li>
+		</ul>
+		<br>
+		<strong>How to interpret the map</strong> <br>
+		<ul>
+			<li>
+			The icon in a territory polygon indicates that the species has been reported at least once in
+			the territory, BUT NOT NECESSARILY that it is present IN THE ENTIRE TERRITORY.
+			</li>
+			<li>
+			It is particularly the case for large territory such as Brazil, USA, Canada, Russia, China,
+			India, Indonesia, Australia, etc.
+			</li>
+			<li>
+			For example, a number of freshwater species present in western European territories are
+			also present in the western part of Russia, but not beyond the Ural mountains. Still the
+			icon for Russia is placed in its Asian part.
+			</li>
+			<li>
+			The icon is placed approximately in the middle of the territory, even for the species that
+			are marine only.
+			</li>
+			<li>
+			For marine species, it does not mean either that the species is present in all oceanic coasts
+			of the territories (e.g., Altlantic and Pacific for USA and Canada).
+			</li>
+			<li>
+			So the map needs to be interpreted carefully, but we think it helps to give a quick view
+			of the distribution by territory, in a better way than the textual list of territories when it is
+			over a dozen territories.
+			</li>
+		</ul>
+	</div>
+
+	<div id="SpeciesMAp">
+		<iframe class="iframe1" src="countryListMap.php?ID=364&GenusName=Pomatomus&SpeciesName=saltatrix" width="1030" height="560" style="border:none;" name="Match Centre"></iframe>
+    </div>
+	<!-- ********************************************************************************-->
+
+
+
+
+<!-- Present -->
+
+	<div class="pheader" id="table1">
+		<small>Table 1:  Present in 61 territories  (endemic, native, introduced)</small>
+	</div>
+	
+	<table cellpadding="0" cellspacing="0" border="1" width="10%" align="center" id="dataTable2" class="basic">
+		<thead>
+		<tr>
+			<th width="2%">Continent</th>
+			<th width="2%" colspan="2">Territory</th>
+			<!-- <th width="5%">ABB</th> -->
+			<th width="2%">Occurrence</th>
+			<!--<th width="35%"></th>-->
+			<th width="2%">Main Ref.</th>
+		</tr>
+		</thead>
+		<tbody>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Albania&genusname=Pomatomus&speciesname=saltatrix&vc_code=008&speccode=364">Albania</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=008">ALB</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=3397&speccode=364" target="_blank">3397</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Algeria&genusname=Pomatomus&speciesname=saltatrix&vc_code=012&speccode=364">Algeria</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=012">DZA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4517&speccode=364" target="_blank">4517</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Angola&genusname=Pomatomus&speciesname=saltatrix&vc_code=024&speccode=364">Angola</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=024">AGO</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=3166&speccode=364" target="_blank">3166</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Argentina&genusname=Pomatomus&speciesname=saltatrix&vc_code=032&speccode=364">Argentina</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=032">ARG</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=27363&speccode=364" target="_blank">27363</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Aruba&genusname=Pomatomus&speciesname=saltatrix&vc_code=533&speccode=364">Aruba</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=533">ABW</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=5217&speccode=364" target="_blank">5217</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Oceania</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Australia&genusname=Pomatomus&speciesname=saltatrix&vc_code=036&speccode=364">Australia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=036">AUS</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6390&speccode=364" target="_blank">6390</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Belize&genusname=Pomatomus&speciesname=saltatrix&vc_code=084&speccode=364">Belize</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=084">BLZ</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=26340&speccode=364" target="_blank">26340</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Bermuda&genusname=Pomatomus&speciesname=saltatrix&vc_code=060&speccode=364">Bermuda</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=060">BMU</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=7251&speccode=364" target="_blank">7251</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Brazil&genusname=Pomatomus&speciesname=saltatrix&vc_code=076&speccode=364">Brazil</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=076">BRA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4517&speccode=364" target="_blank">4517</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Cabo Verde&genusname=Pomatomus&speciesname=saltatrix&vc_code=132&speccode=364">Cabo Verde</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=132">CPV</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=27000&speccode=364" target="_blank">27000</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Canada&genusname=Pomatomus&speciesname=saltatrix&vc_code=124&speccode=364">Canada</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=124">CAN</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=5951&speccode=364" target="_blank">5951</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Colombia&genusname=Pomatomus&speciesname=saltatrix&vc_code=170&speccode=364">Colombia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=170">COL</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=9626&speccode=364" target="_blank">9626</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Croatia&genusname=Pomatomus&speciesname=saltatrix&vc_code=191&speccode=364">Croatia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=191">HRV</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=3397&speccode=364" target="_blank">3397</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Cuba&genusname=Pomatomus&speciesname=saltatrix&vc_code=192&speccode=364">Cuba</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=192">CUB</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=54206&speccode=364" target="_blank">54206</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Curaçao&genusname=Pomatomus&speciesname=saltatrix&vc_code=531&speccode=364">Curaçao</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=531">CUW</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=5217&speccode=364" target="_blank">5217</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Egypt&genusname=Pomatomus&speciesname=saltatrix&vc_code=818&speccode=364">Egypt</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=818">EGY</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=3397&speccode=364" target="_blank">3397</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=France&genusname=Pomatomus&speciesname=saltatrix&vc_code=250&speccode=364">France</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=250">FRA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=116450&speccode=364" target="_blank">116450</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=French Guiana&genusname=Pomatomus&speciesname=saltatrix&vc_code=254&speccode=364">French Guiana</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=254">GUF</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=5217&speccode=364" target="_blank">5217</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Georgia&genusname=Pomatomus&speciesname=saltatrix&vc_code=268&speccode=364">Georgia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=268">GEO</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=26334&speccode=364" target="_blank">26334</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Ghana&genusname=Pomatomus&speciesname=saltatrix&vc_code=288&speccode=364">Ghana</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=288">GHA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6810&speccode=364" target="_blank">6810</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Greece&genusname=Pomatomus&speciesname=saltatrix&vc_code=300&speccode=364">Greece</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=300">GRC</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=3397&speccode=364" target="_blank">3397</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Grenada&genusname=Pomatomus&speciesname=saltatrix&vc_code=308&speccode=364">Grenada</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=308">GRD</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=11068&speccode=364" target="_blank">11068</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Guinea&genusname=Pomatomus&speciesname=saltatrix&vc_code=324&speccode=364">Guinea</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=324">GIN</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=41002&speccode=364" target="_blank">41002</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Guinea-Bissau&genusname=Pomatomus&speciesname=saltatrix&vc_code=624&speccode=364">Guinea-Bissau</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=624">GNB</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=26999&speccode=364" target="_blank">26999</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Guyana&genusname=Pomatomus&speciesname=saltatrix&vc_code=328&speccode=364">Guyana</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=328">GUY</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=5217&speccode=364" target="_blank">5217</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=India&genusname=Pomatomus&speciesname=saltatrix&vc_code=356&speccode=364">India</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=356">IND</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=11441&speccode=364" target="_blank">11441</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Ireland&genusname=Pomatomus&speciesname=saltatrix&vc_code=372&speccode=364">Ireland</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=372">IRL</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=128634&speccode=364" target="_blank">128634</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Italy&genusname=Pomatomus&speciesname=saltatrix&vc_code=380&speccode=364">Italy</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=380">ITA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=3397&speccode=364" target="_blank">3397</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Kenya&genusname=Pomatomus&speciesname=saltatrix&vc_code=404&speccode=364">Kenya</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=404">KEN</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=12484&speccode=364" target="_blank">12484</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Madagascar&genusname=Pomatomus&speciesname=saltatrix&vc_code=450&speccode=364">Madagascar</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=450">MDG</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=12484&speccode=364" target="_blank">12484</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Madeira Islands&genusname=Pomatomus&speciesname=saltatrix&vc_code=620A&speccode=364">Madeira Islands</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=620A">MRA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=74541&speccode=364" target="_blank">74541</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Malaysia&genusname=Pomatomus&speciesname=saltatrix&vc_code=458&speccode=364">Malaysia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=458">MYS</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=11441&speccode=364" target="_blank">11441</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Malta&genusname=Pomatomus&speciesname=saltatrix&vc_code=470&speccode=364">Malta</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=470">MLT</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=33971&speccode=364" target="_blank">33971</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Mauritania&genusname=Pomatomus&speciesname=saltatrix&vc_code=478&speccode=364">Mauritania</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=478">MRT</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=5377&speccode=364" target="_blank">5377</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Mauritius&genusname=Pomatomus&speciesname=saltatrix&vc_code=480&speccode=364">Mauritius</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=480">MUS</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=58078&speccode=364" target="_blank">58078</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Mexico&genusname=Pomatomus&speciesname=saltatrix&vc_code=484&speccode=364">Mexico</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=484">MEX</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=3136&speccode=364" target="_blank">3136</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Montenegro&genusname=Pomatomus&speciesname=saltatrix&vc_code=499&speccode=364">Montenegro</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=499">MNE</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=3397&speccode=364" target="_blank">3397</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Mozambique&genusname=Pomatomus&speciesname=saltatrix&vc_code=508&speccode=364">Mozambique</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=508">MOZ</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=5213&speccode=364" target="_blank">5213</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Namibia&genusname=Pomatomus&speciesname=saltatrix&vc_code=516&speccode=364">Namibia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=516">NAM</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=36731&speccode=364" target="_blank">36731</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Oceania</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=New Zealand&genusname=Pomatomus&speciesname=saltatrix&vc_code=554&speccode=364">New Zealand</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=554">NZL</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=11441&speccode=364" target="_blank">11441</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Nicaragua&genusname=Pomatomus&speciesname=saltatrix&vc_code=558&speccode=364">Nicaragua</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=558">NIC</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=13613&speccode=364" target="_blank">13613</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Oman&genusname=Pomatomus&speciesname=saltatrix&vc_code=512&speccode=364">Oman</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=512">OMN</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=11441&speccode=364" target="_blank">11441</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Russia / Russian Federation&genusname=Pomatomus&speciesname=saltatrix&vc_code=643&speccode=364">Russia / Russian Federation</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=643">RUS</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=26334&speccode=364" target="_blank">26334</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=São Tomé and Príncipe&genusname=Pomatomus&speciesname=saltatrix&vc_code=678&speccode=364">São Tomé and Príncipe</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=678">STP</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=34088&speccode=364" target="_blank">34088</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Senegal&genusname=Pomatomus&speciesname=saltatrix&vc_code=686&speccode=364">Senegal</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=686">SEN</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4517&speccode=364" target="_blank">4517</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Slovenia&genusname=Pomatomus&speciesname=saltatrix&vc_code=705&speccode=364">Slovenia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=705">SVN</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=27929&speccode=364" target="_blank">27929</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Somalia&genusname=Pomatomus&speciesname=saltatrix&vc_code=706&speccode=364">Somalia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=706">SOM</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=30573&speccode=364" target="_blank">30573</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=South Africa&genusname=Pomatomus&speciesname=saltatrix&vc_code=710&speccode=364">South Africa</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=710">ZAF</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6638&speccode=364" target="_blank">6638</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Spain&genusname=Pomatomus&speciesname=saltatrix&vc_code=724&speccode=364">Spain</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=724">ESP</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=3397&speccode=364" target="_blank">3397</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Suriname&genusname=Pomatomus&speciesname=saltatrix&vc_code=740&speccode=364">Suriname</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=740">SUR</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=26912&speccode=364" target="_blank">26912</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Syria&genusname=Pomatomus&speciesname=saltatrix&vc_code=760&speccode=364">Syria</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=760">SYR</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=87676&speccode=364" target="_blank">87676</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Tanzania&genusname=Pomatomus&speciesname=saltatrix&vc_code=834&speccode=364">Tanzania</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=834">TZA</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=2871&speccode=364" target="_blank">2871</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Thailand&genusname=Pomatomus&speciesname=saltatrix&vc_code=764&speccode=364">Thailand</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=764">THA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=11441&speccode=364" target="_blank">11441</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Trinidad and Tobago&genusname=Pomatomus&speciesname=saltatrix&vc_code=780&speccode=364">Trinidad and Tobago</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=780">TTO</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=3136&speccode=364" target="_blank">3136</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Tunisia&genusname=Pomatomus&speciesname=saltatrix&vc_code=788&speccode=364">Tunisia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=788">TUN</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=3397&speccode=364" target="_blank">3397</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Türkiye&genusname=Pomatomus&speciesname=saltatrix&vc_code=792&speccode=364">Türkiye</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=792">TUR</a></td>
+			<td>native						<img src="/images/mapicons/PTM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PTM.gif' > <br />
+			Present						<br />Threatened <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=57855&speccode=364" target="_blank">57855</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Ukraine&genusname=Pomatomus&speciesname=saltatrix&vc_code=804&speccode=364">Ukraine</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=804">UKR</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=897&speccode=364" target="_blank">897</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Uruguay&genusname=Pomatomus&speciesname=saltatrix&vc_code=858&speccode=364">Uruguay</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=858">URY</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4517&speccode=364" target="_blank">4517</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=US America (contiguous states)&genusname=Pomatomus&speciesname=saltatrix&vc_code=840&speccode=364">US America (contiguous states)</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=840">USA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=7251&speccode=364" target="_blank">7251</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Venezuela&genusname=Pomatomus&speciesname=saltatrix&vc_code=862&speccode=364">Venezuela</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=862">VEN</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=5217&speccode=364" target="_blank">5217</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Yemen&genusname=Pomatomus&speciesname=saltatrix&vc_code=887&speccode=364">Yemen</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=887">YEM</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=28016&speccode=364" target="_blank">28016</a>			</td>
+		</tr>
+				</tbody>
+	</table>
+<!-- end -->
+
+
+<!-- Potential -->
+<!-- end -->
+
+
+<!-- Absent -->
+
+	<br>
+		<div class="pheader" id="table4">
+	<small>Table 4:  Reported from 61 territories.</small>
+	</div>
+	<table cellpadding="0" cellspacing="0" border="1" width="10%" align="center" id="dataTable" class="basic">
+		<thead>
+		<tr>
+			<th width="2%">Continent</th>
+			<th width="2%" colspan="2">Territory</th>
+			<!-- <th width="5%">ABB</th> -->
+			<th width="2%">Occurrence</th>
+			<!--<th width="35%"></th>-->
+			<th width="2%">Main Ref.</th>
+		</tr>
+		</thead>
+		<tbody>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Albania&genusname=Pomatomus&speciesname=saltatrix&vc_code=008&speccode=364">Albania</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=008">ALB</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=3397&speccode=364" target="_blank">3397</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Algeria&genusname=Pomatomus&speciesname=saltatrix&vc_code=012&speccode=364">Algeria</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=012">DZA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4517&speccode=364" target="_blank">4517</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Angola&genusname=Pomatomus&speciesname=saltatrix&vc_code=024&speccode=364">Angola</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=024">AGO</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=3166&speccode=364" target="_blank">3166</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Argentina&genusname=Pomatomus&speciesname=saltatrix&vc_code=032&speccode=364">Argentina</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=032">ARG</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=27363&speccode=364" target="_blank">27363</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Aruba&genusname=Pomatomus&speciesname=saltatrix&vc_code=533&speccode=364">Aruba</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=533">ABW</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=5217&speccode=364" target="_blank">5217</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Oceania</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Australia&genusname=Pomatomus&speciesname=saltatrix&vc_code=036&speccode=364">Australia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=036">AUS</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6390&speccode=364" target="_blank">6390</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Belize&genusname=Pomatomus&speciesname=saltatrix&vc_code=084&speccode=364">Belize</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=084">BLZ</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=26340&speccode=364" target="_blank">26340</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Bermuda&genusname=Pomatomus&speciesname=saltatrix&vc_code=060&speccode=364">Bermuda</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=060">BMU</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=7251&speccode=364" target="_blank">7251</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Brazil&genusname=Pomatomus&speciesname=saltatrix&vc_code=076&speccode=364">Brazil</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=076">BRA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4517&speccode=364" target="_blank">4517</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Cabo Verde&genusname=Pomatomus&speciesname=saltatrix&vc_code=132&speccode=364">Cabo Verde</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=132">CPV</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=27000&speccode=364" target="_blank">27000</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Canada&genusname=Pomatomus&speciesname=saltatrix&vc_code=124&speccode=364">Canada</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=124">CAN</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=5951&speccode=364" target="_blank">5951</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Colombia&genusname=Pomatomus&speciesname=saltatrix&vc_code=170&speccode=364">Colombia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=170">COL</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=9626&speccode=364" target="_blank">9626</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Croatia&genusname=Pomatomus&speciesname=saltatrix&vc_code=191&speccode=364">Croatia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=191">HRV</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=3397&speccode=364" target="_blank">3397</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Cuba&genusname=Pomatomus&speciesname=saltatrix&vc_code=192&speccode=364">Cuba</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=192">CUB</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=54206&speccode=364" target="_blank">54206</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Curaçao&genusname=Pomatomus&speciesname=saltatrix&vc_code=531&speccode=364">Curaçao</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=531">CUW</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=5217&speccode=364" target="_blank">5217</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Egypt&genusname=Pomatomus&speciesname=saltatrix&vc_code=818&speccode=364">Egypt</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=818">EGY</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=3397&speccode=364" target="_blank">3397</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=France&genusname=Pomatomus&speciesname=saltatrix&vc_code=250&speccode=364">France</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=250">FRA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=116450&speccode=364" target="_blank">116450</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=French Guiana&genusname=Pomatomus&speciesname=saltatrix&vc_code=254&speccode=364">French Guiana</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=254">GUF</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=5217&speccode=364" target="_blank">5217</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Georgia&genusname=Pomatomus&speciesname=saltatrix&vc_code=268&speccode=364">Georgia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=268">GEO</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=26334&speccode=364" target="_blank">26334</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Ghana&genusname=Pomatomus&speciesname=saltatrix&vc_code=288&speccode=364">Ghana</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=288">GHA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6810&speccode=364" target="_blank">6810</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Greece&genusname=Pomatomus&speciesname=saltatrix&vc_code=300&speccode=364">Greece</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=300">GRC</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=3397&speccode=364" target="_blank">3397</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Grenada&genusname=Pomatomus&speciesname=saltatrix&vc_code=308&speccode=364">Grenada</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=308">GRD</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=11068&speccode=364" target="_blank">11068</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Guinea&genusname=Pomatomus&speciesname=saltatrix&vc_code=324&speccode=364">Guinea</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=324">GIN</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=41002&speccode=364" target="_blank">41002</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Guinea-Bissau&genusname=Pomatomus&speciesname=saltatrix&vc_code=624&speccode=364">Guinea-Bissau</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=624">GNB</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=26999&speccode=364" target="_blank">26999</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Guyana&genusname=Pomatomus&speciesname=saltatrix&vc_code=328&speccode=364">Guyana</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=328">GUY</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=5217&speccode=364" target="_blank">5217</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=India&genusname=Pomatomus&speciesname=saltatrix&vc_code=356&speccode=364">India</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=356">IND</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=11441&speccode=364" target="_blank">11441</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Ireland&genusname=Pomatomus&speciesname=saltatrix&vc_code=372&speccode=364">Ireland</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=372">IRL</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=128634&speccode=364" target="_blank">128634</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Italy&genusname=Pomatomus&speciesname=saltatrix&vc_code=380&speccode=364">Italy</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=380">ITA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=3397&speccode=364" target="_blank">3397</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Kenya&genusname=Pomatomus&speciesname=saltatrix&vc_code=404&speccode=364">Kenya</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=404">KEN</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=12484&speccode=364" target="_blank">12484</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Madagascar&genusname=Pomatomus&speciesname=saltatrix&vc_code=450&speccode=364">Madagascar</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=450">MDG</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=12484&speccode=364" target="_blank">12484</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Madeira Islands&genusname=Pomatomus&speciesname=saltatrix&vc_code=620A&speccode=364">Madeira Islands</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=620A">MRA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=74541&speccode=364" target="_blank">74541</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Malaysia&genusname=Pomatomus&speciesname=saltatrix&vc_code=458&speccode=364">Malaysia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=458">MYS</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=11441&speccode=364" target="_blank">11441</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Malta&genusname=Pomatomus&speciesname=saltatrix&vc_code=470&speccode=364">Malta</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=470">MLT</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=33971&speccode=364" target="_blank">33971</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Mauritania&genusname=Pomatomus&speciesname=saltatrix&vc_code=478&speccode=364">Mauritania</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=478">MRT</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=5377&speccode=364" target="_blank">5377</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Mauritius&genusname=Pomatomus&speciesname=saltatrix&vc_code=480&speccode=364">Mauritius</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=480">MUS</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=58078&speccode=364" target="_blank">58078</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Mexico&genusname=Pomatomus&speciesname=saltatrix&vc_code=484&speccode=364">Mexico</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=484">MEX</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=3136&speccode=364" target="_blank">3136</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Montenegro&genusname=Pomatomus&speciesname=saltatrix&vc_code=499&speccode=364">Montenegro</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=499">MNE</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=3397&speccode=364" target="_blank">3397</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Mozambique&genusname=Pomatomus&speciesname=saltatrix&vc_code=508&speccode=364">Mozambique</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=508">MOZ</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=5213&speccode=364" target="_blank">5213</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Namibia&genusname=Pomatomus&speciesname=saltatrix&vc_code=516&speccode=364">Namibia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=516">NAM</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=36731&speccode=364" target="_blank">36731</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Oceania</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=New Zealand&genusname=Pomatomus&speciesname=saltatrix&vc_code=554&speccode=364">New Zealand</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=554">NZL</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=11441&speccode=364" target="_blank">11441</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Nicaragua&genusname=Pomatomus&speciesname=saltatrix&vc_code=558&speccode=364">Nicaragua</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=558">NIC</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=13613&speccode=364" target="_blank">13613</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Oman&genusname=Pomatomus&speciesname=saltatrix&vc_code=512&speccode=364">Oman</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=512">OMN</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=11441&speccode=364" target="_blank">11441</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Russia / Russian Federation&genusname=Pomatomus&speciesname=saltatrix&vc_code=643&speccode=364">Russia / Russian Federation</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=643">RUS</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=26334&speccode=364" target="_blank">26334</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=São Tomé and Príncipe&genusname=Pomatomus&speciesname=saltatrix&vc_code=678&speccode=364">São Tomé and Príncipe</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=678">STP</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=34088&speccode=364" target="_blank">34088</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Senegal&genusname=Pomatomus&speciesname=saltatrix&vc_code=686&speccode=364">Senegal</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=686">SEN</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4517&speccode=364" target="_blank">4517</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Slovenia&genusname=Pomatomus&speciesname=saltatrix&vc_code=705&speccode=364">Slovenia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=705">SVN</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=27929&speccode=364" target="_blank">27929</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Somalia&genusname=Pomatomus&speciesname=saltatrix&vc_code=706&speccode=364">Somalia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=706">SOM</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=30573&speccode=364" target="_blank">30573</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=South Africa&genusname=Pomatomus&speciesname=saltatrix&vc_code=710&speccode=364">South Africa</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=710">ZAF</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=6638&speccode=364" target="_blank">6638</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Spain&genusname=Pomatomus&speciesname=saltatrix&vc_code=724&speccode=364">Spain</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=724">ESP</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=3397&speccode=364" target="_blank">3397</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Suriname&genusname=Pomatomus&speciesname=saltatrix&vc_code=740&speccode=364">Suriname</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=740">SUR</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=26912&speccode=364" target="_blank">26912</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Syria&genusname=Pomatomus&speciesname=saltatrix&vc_code=760&speccode=364">Syria</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=760">SYR</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=87676&speccode=364" target="_blank">87676</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Tanzania&genusname=Pomatomus&speciesname=saltatrix&vc_code=834&speccode=364">Tanzania</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=834">TZA</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=2871&speccode=364" target="_blank">2871</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Thailand&genusname=Pomatomus&speciesname=saltatrix&vc_code=764&speccode=364">Thailand</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=764">THA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=11441&speccode=364" target="_blank">11441</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Trinidad and Tobago&genusname=Pomatomus&speciesname=saltatrix&vc_code=780&speccode=364">Trinidad and Tobago</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=780">TTO</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=3136&speccode=364" target="_blank">3136</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Tunisia&genusname=Pomatomus&speciesname=saltatrix&vc_code=788&speccode=364">Tunisia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=788">TUN</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=3397&speccode=364" target="_blank">3397</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Türkiye&genusname=Pomatomus&speciesname=saltatrix&vc_code=792&speccode=364">Türkiye</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=792">TUR</a></td>
+			<td>native						<img src="/images/mapicons/PTM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PTM.gif'> <br />
+			Present						<br />Threatened <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=57855&speccode=364" target="_blank">57855</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Ukraine&genusname=Pomatomus&speciesname=saltatrix&vc_code=804&speccode=364">Ukraine</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=804">UKR</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=897&speccode=364" target="_blank">897</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Uruguay&genusname=Pomatomus&speciesname=saltatrix&vc_code=858&speccode=364">Uruguay</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=858">URY</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4517&speccode=364" target="_blank">4517</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>North America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=US America (contiguous states)&genusname=Pomatomus&speciesname=saltatrix&vc_code=840&speccode=364">US America (contiguous states)</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=840">USA</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=7251&speccode=364" target="_blank">7251</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>South America</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Venezuela&genusname=Pomatomus&speciesname=saltatrix&vc_code=862&speccode=364">Venezuela</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=862">VEN</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=5217&speccode=364" target="_blank">5217</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=378&ctry=Yemen&genusname=Pomatomus&speciesname=saltatrix&vc_code=887&speccode=364">Yemen</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=887">YEM</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=28016&speccode=364" target="_blank">28016</a>			</td>
+		</tr>
+				</tbody>
+	</table>
+<!-- end -->
+
+	<div style="width:800px; margin-left:auto; margin-right:auto;">
+	<p>
+		<i><img align="left" src="/images/png/BioFresh.png" alt="" width="50"><img align="right" src="/images/gifs/EU_FP7.gif" width="50" alt="">The map in this page was supported by BioFresh that has received funding from the <br> European Union's Seventh Programme for research, technological development and demonstration under grant agreement No 226874 </i>
+	</p>
+	</div>
+
+	<!-- footer -->
+	<div class="sfooter">
+						<div class="onethird lalign"><a href="/search.php">Back to Search</a></div>
+						<div class="onethird calign"></div>
+						<div class="onethird ralign"><a href="#">Back to Top</a></div>
+					</div>
+	<!-- development log -->
+	<div class="devlog">
+		cfm script by <a href="/collaborators/CollaboratorSummary.php?id=405">eagbayani</a>, 10.05.99&nbsp;,&nbsp;
+		php script by <a href="/collaborators/CollaboratorSummary.php?id=1812">rolavides</a>, 04/02/08&nbsp;,&nbsp;
+		last modified by <a href="/collaborators/CollaboratorSummary.php?id=2600">sortiz</a>, 06.27.17
+	</div>
+	<h1>
+
+	<!--[START] Modified by VCAgbay for faster loading of country list page, Jan. 12, 2021-->
+     <!--script defer="defer" type="text/javascript">
+	var centerLatArr = <--?php echo json_encode($centerLatArr); ?>;
+	var centerLonArr = <--?php echo json_encode($centerLonArr); ?>;
+	var filenameArr = <--?php echo json_encode($filenameArr2); ?>;
+	var countryArr = <--?php echo json_encode($countryArr); ?>;
+	var cpArr = <--?php echo json_encode($cpArr);  ?>;
+	var statusArr = <--?php echo json_encode($statusArr); ?>;
+	var threatArr = <--?php echo json_encode($threatArr); ?>;
+	var salArr = <--?php echo json_encode($salArr); ?>;
+	var stArr = <--?php echo json_encode($stArr); ?>;
+
+	// DONT TOUCH
+		function handler(request) {
+			json = new OpenLayers.Format.JSON();
+			// if the response was XML, try the parsed doc
+			// alert(request.responseXML);
+			// otherwise, you've got the response text
+			// coords = json.read(request.responseText);
+			// alert(request.responseText);
+			// and don't forget you've got status codes
+			// alert(request.status);
+			// and of course you can get headers
+			// alert(request.getAllResponseHeaders());
+			// etc.
+		}
+		// var request = OpenLayers.Request.GET({
+		// 	url: "http://fishbase/stacys_tools/mapping/getLatLongTest1.php",
+		// 	callback: handler
+		// });
+		var options = {
+				//maxExtent: new OpenLayers.Bounds(-180.025, -89.975, 179.975, 90.025),
+				restrictedExtent: new OpenLayers.Bounds(-180.025, -89.975, 179.975, 90.025),
+	            //minResolution: "auto",
+	            minResolution: 0.05,
+	            minExtent: new OpenLayers.Bounds(-1, -1, 1, 1),
+	            maxResolution: 0.375,
+	            maxExtent: new OpenLayers.Bounds(-180, -90, 180, 90),
+	            numZoomLevels: 5,
+
+
+
+			}
+        var map = new OpenLayers.Map('map',options);
+
+
+		//var wms =new OpenLayers.Layer.WMS(
+        //           "HYP_HR:HYP_HR - Tiled", "http://fishbase.ca/geoserver/HYP_HR/wms",
+        //            {
+        //                "LAYERS": 'HYP_HR:HYP_HR',
+        //                "STYLES": '',
+        //                // "sphericalMercator": true
+        //            },
+        //            {
+        //            	transitionEffect: 'resize'
+        //            }
+        //
+        //        );
+
+        var wms =new OpenLayers.Layer.WMS(
+                   "world_rob:world_rob - Tiled", "http://www.fishbase.ca/geoserver/world_rob/wms",
+                    {
+                        "LAYERS": 'world_rob:world_rob',
+                        "STYLES": '',
+                        // "sphericalMercator": true
+                    },
+                    {
+                    	transitionEffect: 'resize'
+                    }
+
+                );
+
+        // var label =new OpenLayers.Layer.WMS(
+        //             "world_rob:rob_label - Tiled", "http://192.168.204.72:8080/geoserver/world_rob/wms",
+        //             {
+        //                 "LAYERS": 'world_rob:rob_label',
+        //                 transparent: true
+        //             },
+        //             {
+        //             	visibility: false,
+        //             	transitionEffect: 'resize'
+        //             }
+        //         );
+
+        var vectorLayer = new OpenLayers.Layer.Vector("Overlay");
+
+
+		// map.events.on({ "zoomend": function (e) {
+		//     if (this.getZoom() >= 1) {
+		//       label.setVisibility(true);
+		//     }
+		//     else {
+		//       label.setVisibility(false);
+		//     }
+		//   }
+		// });
+     // DONT TOUCH
+
+
+		function createFeatures() {
+            //var extent = map.getExtent();
+            var features = [];
+			var uLon = 120;
+			var uLat = 14;
+
+			var robProjection = new Robinson(360, 0, 0, 0);
+
+			 for(var i=0; i < centerLatArr.length; i++) {
+			 	var one = robProjection.project(centerLatArr[i],centerLonArr[i]);
+                features.push(new OpenLayers.Feature.Vector(
+                    new OpenLayers.Geometry.Point(one.pointx,one.pointy),
+					{description: '<strong>'+countryArr[i]+ '</strong>' + '<br/>' + cpArr[i] + '(' + stArr[i] + ')' + statusArr[i] + '<br />' + threatArr[i] + salArr[i]} ,
+					// {externalGraphic: 'mapicons/ANB.gif', graphicHeight: 6, graphicWidth: 6}
+					{externalGraphic: '/images/mapicons/' + filenameArr[i], graphicHeight: 20, graphicWidth: 20}
+				));
+            }
+
+            // for(var i=0; i<10; ++i) {
+                // features.push(new OpenLayers.Feature.Vector(
+                    // new OpenLayers.Geometry.Point(uLon, uLat),
+					// {some:'data'},
+					// {externalGraphic: 'mapicons/ANB.gif', graphicHeight: 21, graphicWidth: 16}
+				// ));
+
+				// uLon++;
+				// uLat++;
+            // }
+
+            return features;
+        }
+
+		/*function createFeatures(x) {
+            var features = [];
+
+            for(var i=0; i<x.length; ++i) {
+                features.push(new OpenLayers.Feature.Vector(
+                    new OpenLayers.Geometry.Point(x[i][0], x[i][1])
+				));
+            }
+            return features;
+        }*/
+
+		var feature = new OpenLayers.Feature.Vector(
+			new OpenLayers.Geometry.Point(120, 14),
+			{some:'data'},
+			{externalGraphic: 'mapicons/ANB.gif', graphicHeight: 21, graphicWidth: 16}
+		);
+
+		vectorLayer.addFeatures(createFeatures());
+        map.addLayers([wms, vectorLayer]);
+        map.zoomToMaxExtent();
+
+
+    //Add a selector control to the vectorLayer with popup functions
+    var controls = {
+      selector: new OpenLayers.Control.SelectFeature(vectorLayer, { onSelect: createPopup, onUnselect: destroyPopup })
+    };
+
+    function createPopup(feature) {
+      feature.popup = new OpenLayers.Popup.FramedCloud("pop",
+          feature.geometry.getBounds().getCenterLonLat(),
+          null,
+          '<div class="markerContent">'+feature.attributes.description+'</div>',
+          null,
+          true,
+          function() { controls['selector'].unselectAll(); }
+      );
+      //feature.popup.closeOnMove = true;
+      map.addPopup(feature.popup);
+    }
+
+    function destroyPopup(feature) {
+      feature.popup.destroy();
+      feature.popup = null;
+    }
+
+    map.addControl(controls['selector']);
+    controls['selector'].activate();
+
+     map.addControl(new OpenLayers.Control.MousePosition({  numDigits: 0 }));
+      </script-->
+	  <!--[END] Modified by VCAgbay for faster loading of country list page, Jan. 12, 2021-->
+  <script>
+$('.hastip').tooltipsy({
+    offset: [10, 0],
+    css: {
+        'padding': '10px',
+        'min-width': '100px',
+        'color': '#303030',
+        'background-color': '#f5f5b5',
+        'border': '1px solid #deca7e',
+        '-moz-box-shadow': '0 0 10px rgba(0, 0, 0, .5)',
+        '-webkit-box-shadow': '0 0 10px rgba(0, 0, 0, .5)',
+        'box-shadow': '0 0 10px rgba(0, 0, 0, .5)',
+        'text-shadow': 'none',
+        'text-align':' left'
+    }
+});
+
+$( "#howto" ).click(function() {
+	if($( "#showhowto" ).is(":visible")){
+		$( "#showhowto" ).hide();
+		$("#howto").text("How to read map");
+
+	}else{
+		$( "#showhowto" ).show();
+		$("#howto").text("Hide");
+	}
+});
+$( "#hidehowto" ).click(function() {
+  $( "#showhowto" ).hide();
+});
+  </script>
+</body>
+</html>

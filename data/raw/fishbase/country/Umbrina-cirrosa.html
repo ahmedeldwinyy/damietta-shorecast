@@ -1,0 +1,1533 @@
+
+
+    <!-- Display Cookie Consent Banner -->
+    <link rel="stylesheet" type="text/css" href="/css/cookie-consent.css">
+
+    <div id="cookie-consent-container" style="display:none;">
+        <div id="cookie-consent-banner">
+            <div class="cookie-consent-banner-item">
+                <p>
+                   This website uses cookies to enhance your browsing experience and ensure the functionality of our site. For more detailed information about the types of cookies we use and how we protect your privacy, please visit our <a href='../cookieMoreinfo.php' target='_blank'>Privacy Information</a> page.
+                </p>
+            </div>
+            <div class="cookie-consent-banner-item">
+                <button id="accept-all">Accept All</button>
+                <button id="accept-necessary">Accept Necessary Cookies Only</button>
+                <button id="cookie-settings">Cookie Settings</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Overlay -->
+    <div id="overlay"></div>
+
+    <!-- Cookie Settings Dialog -->
+    <div id="cookie-settings-dialog">
+        <span id="close-dialog">&times;</span>
+        <h3>Cookie Settings</h3>
+        <p>This website uses different types of cookies to enhance your experience. Please select your preferences below:</p>
+
+        <label>
+           <div class="cookie-categ">
+                <span>Strictly Necessary</span>
+                <label class="switch">
+
+                    <input type="checkbox" id="necessary-toggle" checked disabled>
+                    <span class="slider"></span>
+                </label>
+            </div>
+            <p>
+                These cookies are essential for the website to function properly. They include session cookies, which help maintain your session while you navigate the site, as well as cookies that remember your language preferences and other essential functionalities. Without these cookies, certain features of the website cannot be provided.
+            </p>
+        </label>
+
+        <label>
+            <div class="cookie-categ">
+                <span>Performance</span>
+                <label class="switch">
+                    <input type="checkbox" id="performance-toggle">
+                    <span class="slider"></span>
+                </label>
+            </div>
+            <p>
+                These cookies help us understand how visitors interact with our website by collecting and reporting information anonymously. For example, we use Google Analytics to generate web statistics, which helps us improve our website's performance and user experience. These cookies may track information such as the pages visited, time spent on the site, and any errors encountered.
+            </p>
+        </label>
+
+        <button id="save-close">Save and Close</button>
+    </div>
+    <script src='/libs/jquery/scripts/cookie.js'></script>
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "https://www.w3.org/TR/html4/loose.dtd">
+<html lang="en">
+<head>
+	<meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+	<title>Territory List  - Umbrina cirrosa</title>
+	<link rel="stylesheet" href="/fishbase.css" type="text/css">
+	<link rel="stylesheet" href="/css/printscreen.css" type="text/css" media="print">
+	<link rel="stylesheet" href="/css/screen.css" type="text/css" media="screen">
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.0.3/jquery.min.js"></script>
+	<script src="//code.jquery.com/ui/1.10.4/jquery-ui.js"></script>
+	<script type="text/javascript" src="/libs/jquery/tablesorter/jquery.tablesorter.min.js"></script>
+	<!--[START] Modified by VCAgbay for faster loading of country list page, Jan. 12, 2021-->
+	<!--script src="/jquery/OpenLayers/OpenLayers.js"></script-->
+	<!--script type="text/javascript" src="/jquery/robinson.js"></script-->
+	<!--[END] Modified by VCAgbay for faster loading of country list page, Jan. 12, 2021-->
+	<script type="text/javascript" src="/jquery/tooltipsy.js"></script>
+	<script type="text/javascript" src="/jquery/qtip.js"></script>
+	<script type="text/javascript">
+	$(document).ready(function() {
+
+			//Begin Mod 01/30/18 Shelumiel Ortiz
+	        //$("#dataTable").tablesorter( { textExtraction: "complex", widgets: ['zebra'], sortList: [[0,0], [1,0]],sortForce: [[0,0]] } );
+	        //$("#dataTable2").tablesorter( { textExtraction: "complex", widgets: ['zebra'], sortList: [[0,0],[1,0]],sortForce: [[0,0]]  } );
+	        //$("#dataTable3").tablesorter( { textExtraction: "complex", widgets: ['zebra'], sortList: [[0,0], [1,0]],sortForce: [[0,0]] } );
+			//$("#dataTable4").tablesorter( { textExtraction: "complex", widgets: ['zebra'], sortList: [[0,0], [1,0]],sortForce: [[0,0]] } );
+			$("#dataTable").tablesorter( { textExtraction: "complex", widgets: ['zebra'], sortList: [[0,0], [1,0]]} );
+	        $("#dataTable2").tablesorter( { textExtraction: "complex", widgets: ['zebra'], sortList: [[0,0],[1,0]]} );
+	        $("#dataTable3").tablesorter( { textExtraction: "complex", widgets: ['zebra'], sortList: [[0,0], [1,0]]} );
+			//End Mod 01/30/18 Shelumiel Ortiz
+			$("#SpeciesMAp").show();
+			document.getElementById("myButton1").value="Hide Map";
+	    }
+	);
+
+ function toggleMap() {
+  var x = document.getElementById("SpeciesMAp");
+  if (x.style.display === "none") {
+    x.style.display = "block";
+	document.getElementById("myButton1").value="Hide Map";
+  } else {
+    x.style.display = "none";
+	document.getElementById("myButton1").value="View Map";
+  }
+}
+	</script>
+	</head>
+<body>
+	<!-- navigational header -->
+	<div class="navsheader" id="top">
+				<div class="onethird lalign">
+					<a href="/search.php" alt="Go back to Search page">
+						<img src="/images/png/fb-nav.png" height="35"/>
+					</a>
+				</div>
+				<div class="onethird calign"><span class="babelctrl">			<script type="text/javascript">
+				function r( id ) {
+					var babelurl = document.getElementById( id ).value;
+					if ( babelurl )
+						top.location.href = babelurl;
+				}
+
+				window.addEventListener('pageshow', function (event) {
+				var select = document.getElementById('babelctrl');
+				if (select) {
+					for (var i = 0; i < select.options.length; i++) {
+						if (select.options[i].defaultSelected) {
+							select.selectedIndex = i;
+							break;
+						}
+					}
+				}
+			});
+			</script><label for="babelctrl">Language:&nbsp</label><select id="babelctrl" name="babelctrl" onchange="r(this.id);"><option value="/routing.helper.php?id=1306&lang=bahasa">Bahasa Malay/Indonesian</option>
+<option value="/routing.helper.php?id=1306&lang=bangla">Bangla</option>
+<option value="/routing.helper.php?id=1306&lang=scchinese">Chinese (Simplified)</option>
+<option value="/routing.helper.php?id=1306&lang=chinese">Chinese (Traditional)</option>
+<option value="/routing.helper.php?id=1306&lang=german">Deutsch</option>
+<option value="/routing.helper.php?id=1306" selected="selected">English</option>
+<option value="/routing.helper.php?id=1306&lang=spanish">Español</option>
+<option value="/routing.helper.php?id=1306&lang=farsi">Farsi</option>
+<option value="/routing.helper.php?id=1306&lang=french">Français</option>
+<option value="/routing.helper.php?id=1306&lang=greek">Greek</option>
+<option value="/routing.helper.php?id=1306&lang=hindi">Hindi</option>
+<option value="/routing.helper.php?id=1306&lang=italian">Italiano</option>
+<option value="/routing.helper.php?id=1306&lang=laos">Lao</option>
+<option value="/routing.helper.php?id=1306&lang=dutch">Nederlands</option>
+<option value="/routing.helper.php?id=1306&lang=portuguese">Português (Br)</option>
+<option value="/routing.helper.php?id=1306&lang=portuguese_po">Português (Pt)</option>
+<option value="/routing.helper.php?id=1306&lang=russian">Russian</option>
+<option value="/routing.helper.php?id=1306&lang=swedish">Swedish</option>
+<option value="/routing.helper.php?id=1306&lang=thai">Thai</option>
+<option value="/routing.helper.php?id=1306&lang=vietnamese">Vietnamese</option>
+<option value="/routing.helper.php?id=1306&lang=japanese">Japanese</option>
+<option value="/routing.helper.php?id=1306&lang=arabic">Arabic</option>
+<option value="/routing.helper.php?id=1306&lang=turkish">Turkish</option>
+<option value="/routing.helper.php?id=1306&lang=myanmar">Myanmar</option></select></span><br>
+			<a href="/country/FaoAreaList.php?ID=1306&GenusName=Umbrina&SpeciesName=cirrosa&Scientific=Umbrina+cirrosa">FAO areas</a> |
+			<a href="/TrophicEco/EcosysList.php?ID=1306&GenusName=Umbrina&SpeciesName=cirrosa">Ecosystem</a> |
+			<a href="/museum/OccurrencesList.php?genus=Umbrina&species=cirrosa">Occurences</a> |
+			<a href="/map/CRIAMapper/CRIAMapViewer.php?genus=Umbrina&species=cirrosa">Point Map</a>
+		</div>
+				<div class="onethird ralign"><a href="/manual/English/FishbaseThe_Countries_Table.htm" target="_blank">More info</a>&nbsp;|
+<a href="/manual/French/FishbaseRpartition.htm#00392ac9" target="_blank">Plus d'info.</a>&nbsp;|
+<a href="/manual/Portuguese/Distribution.htm#The_country_table" target="_blank">Mais info</a></div>
+			</div>	<br>
+	<!-- body -->
+	<div class="pheader">
+		<span class="genusHeader">
+		<a href="/summary/SpeciesSummary.php?genusname=Umbrina&speciesname=cirrosa">Umbrina cirrosa</a></span> was reported from
+		32 territories
+		<hr style="width:400px;">
+	</div>
+	<div class="info" style="margin-top: -30px; margin-left: auto;margin-right: auto; text-align: left; width: 530px;">
+		<br>
+		<br><a href="#table1">Table 1</a>: the species is currently present in 32 of them (endemic, native, introduced);
+		<br><a href="#table2">Table 2</a>: possible in 0 of them (stray, questionable);
+		<br><a href="#table3">Table 3</a>: absent from 0 of them (extirpated, not established, misidentification, error).
+		<br><a href="#table4">Table 4</a>: all reports listed together.
+	</div>
+	<br>
+	<div style="width:650px; margin-left:auto; margin-right:auto; text-align:left;">
+		<u><strong>Distribution</strong></u>: Eastern Atlantic:  Bay of Biscay and Gibraltar to southern Morocco, including the Mediterranean, Black Sea and Sea of Azov.  Records south of Morocco have not been supported with descriptions.
+		
+	</div>
+
+
+	<div class="infonav" style="width:950px; padding:0px;">
+		<div class="onethird lalign">
+		</div>
+		<div class="onethird calign" >
+		</div>
+
+		<div class="onethird ralign">
+			<!-- n = 32 -->
+			<!--Begin Mod 06/27/17 Shelumiel Ortiz-->
+						<!-- <form name="mailx_$i" method='post' action='https://fishbase.ca/mail/MailForm.php'> -->
+			<!--  -->
+			<!-- <input type="hidden" name="code" value="5">
+			<input type="hidden" name="pagefrom" value='http://www.fishbase.se/Country/1306'>
+			<a href="javascript:document.mailx_$i.submit()">Comments & Corrections</a>
+			</form> -->
+			<!--End Mod 06/27/17 Shelumiel Ortiz-->
+			
+	<form name='mailx' method='post' action='https://fishbase.ca/mail/MailForm.php'>
+		<input type='hidden' name='code' value='5'>
+		<input type='hidden' name='pagefrom' value='http://www.fishbase.se/Country/1306 - Stockholm, Sweden'>
+		<a href='javascript:document.mailx.submit()'>Comments & Corrections</a>
+	</form>
+			</div>
+	</div>
+
+
+
+    <input onclick="toggleMap()" type="button" value="View Map" id="myButton1"></input>
+
+	<div class="infonav">
+		<a id="howto" href="javascript:;" >How to read map</a>
+	</div>
+	<!-- ********************************************************************************-->
+	<div id="showhowto" style="display:none; width:650px; margin-left:auto; margin-right:auto; text-align:left;">
+
+
+		<strong>How to read the map</strong><br><br>
+		The literature species report in a territory is represented by an icon (a circle) in the middle of the
+		territory polygon. <br>
+		<u>Important</u>: a report in the literature does not necessarily mean that the species is currently
+		present in the territory! There are errors in literature, misidentifications, and some species have
+		been locally or globally extirpated or eradicated. <br><br>
+		The patterns and colours of the icon give 4 additional indications (see the legend under the map
+		for the signification of the different colours and patterns): <br>
+		<ul>
+			<li>
+				Presence status: the colour of the ring (green: Present; orange: Possible; red:
+				Absent)
+			</li>
+			<li>
+				Introduction status: a white 'i' in the middle of the circle indicates that the species has been introduced,
+				if the presence ring is green it means that the species established itself or that we don't know the current presence status,
+				if the presence ring is red it means that the species did not established itself.
+			</li>
+			<li>
+				Threat status: the pattern of the ring (not dashed: not threatened or no information;
+				dashed: any status indicating that the species has a national threatened). <br>
+				<u>Important</u>: This is the national threatened status, not the global IUCN one.
+			</li>
+			<li>
+				Salinity status = milieu: the colours in the middle circle (blue: Marine; green: Brackish;
+				light blue: freshwater; dark green: Land).
+			</li>
+		</ul>
+		<br>
+		<strong>How to interpret the map</strong> <br>
+		<ul>
+			<li>
+			The icon in a territory polygon indicates that the species has been reported at least once in
+			the territory, BUT NOT NECESSARILY that it is present IN THE ENTIRE TERRITORY.
+			</li>
+			<li>
+			It is particularly the case for large territory such as Brazil, USA, Canada, Russia, China,
+			India, Indonesia, Australia, etc.
+			</li>
+			<li>
+			For example, a number of freshwater species present in western European territories are
+			also present in the western part of Russia, but not beyond the Ural mountains. Still the
+			icon for Russia is placed in its Asian part.
+			</li>
+			<li>
+			The icon is placed approximately in the middle of the territory, even for the species that
+			are marine only.
+			</li>
+			<li>
+			For marine species, it does not mean either that the species is present in all oceanic coasts
+			of the territories (e.g., Altlantic and Pacific for USA and Canada).
+			</li>
+			<li>
+			So the map needs to be interpreted carefully, but we think it helps to give a quick view
+			of the distribution by territory, in a better way than the textual list of territories when it is
+			over a dozen territories.
+			</li>
+		</ul>
+	</div>
+
+	<div id="SpeciesMAp">
+		<iframe class="iframe1" src="countryListMap.php?ID=1306&GenusName=Umbrina&SpeciesName=cirrosa" width="1030" height="560" style="border:none;" name="Match Centre"></iframe>
+    </div>
+	<!-- ********************************************************************************-->
+
+
+
+
+<!-- Present -->
+
+	<div class="pheader" id="table1">
+		<small>Table 1:  Present in 32 territories  (endemic, native, introduced)</small>
+	</div>
+	
+	<table cellpadding="0" cellspacing="0" border="1" width="10%" align="center" id="dataTable2" class="basic">
+		<thead>
+		<tr>
+			<th width="2%">Continent</th>
+			<th width="2%" colspan="2">Territory</th>
+			<!-- <th width="5%">ABB</th> -->
+			<th width="2%">Occurrence</th>
+			<!--<th width="35%"></th>-->
+			<th width="2%">Main Ref.</th>
+		</tr>
+		</thead>
+		<tbody>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Albania&genusname=Umbrina&speciesname=cirrosa&vc_code=008&speccode=1306">Albania</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=008">ALB</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Algeria&genusname=Umbrina&speciesname=cirrosa&vc_code=012&speccode=1306">Algeria</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=012">DZA</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Bosnia and Herzegovina&genusname=Umbrina&speciesname=cirrosa&vc_code=070&speccode=1306">Bosnia and Herzegovina</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=070">BIH</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Bulgaria&genusname=Umbrina&speciesname=cirrosa&vc_code=100&speccode=1306">Bulgaria</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=100">BGR</a></td>
+			<td>native						<img src="/images/mapicons/PNB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNB.gif' > <br />
+			Present						 <br />
+			Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Cabo Verde&genusname=Umbrina&speciesname=cirrosa&vc_code=132&speccode=1306">Cabo Verde</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=132">CPV</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=27000&speccode=1306" target="_blank">27000</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Croatia&genusname=Umbrina&speciesname=cirrosa&vc_code=191&speccode=1306">Croatia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=191">HRV</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Cyprus&genusname=Umbrina&speciesname=cirrosa&vc_code=196&speccode=1306">Cyprus</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=196">CYP</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Egypt&genusname=Umbrina&speciesname=cirrosa&vc_code=818&speccode=1306">Egypt</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=818">EGY</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=France&genusname=Umbrina&speciesname=cirrosa&vc_code=250&speccode=1306">France</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=250">FRA</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=116450&speccode=1306" target="_blank">116450</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Georgia&genusname=Umbrina&speciesname=cirrosa&vc_code=268&speccode=1306">Georgia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=268">GEO</a></td>
+			<td>native						<img src="/images/mapicons/PNB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNB.gif' > <br />
+			Present						 <br />
+			Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=26334&speccode=1306" target="_blank">26334</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Gibraltar&genusname=Umbrina&speciesname=cirrosa&vc_code=292&speccode=1306">Gibraltar</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=292">GIB</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Greece&genusname=Umbrina&speciesname=cirrosa&vc_code=300&speccode=1306">Greece</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=300">GRC</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Guinea-Bissau&genusname=Umbrina&speciesname=cirrosa&vc_code=624&speccode=1306">Guinea-Bissau</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=624">GNB</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=26999&speccode=1306" target="_blank">26999</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Israel&genusname=Umbrina&speciesname=cirrosa&vc_code=376&speccode=1306">Israel</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=376">ISR</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Italy&genusname=Umbrina&speciesname=cirrosa&vc_code=380&speccode=1306">Italy</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=380">ITA</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Lebanon&genusname=Umbrina&speciesname=cirrosa&vc_code=422&speccode=1306">Lebanon</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=422">LBN</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Libya&genusname=Umbrina&speciesname=cirrosa&vc_code=434&speccode=1306">Libya</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=434">LBY</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Malta&genusname=Umbrina&speciesname=cirrosa&vc_code=470&speccode=1306">Malta</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=470">MLT</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=33971&speccode=1306" target="_blank">33971</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Mauritania&genusname=Umbrina&speciesname=cirrosa&vc_code=478&speccode=1306">Mauritania</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=478">MRT</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=5377&speccode=1306" target="_blank">5377</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Monaco&genusname=Umbrina&speciesname=cirrosa&vc_code=492&speccode=1306">Monaco</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=492">MCO</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Montenegro&genusname=Umbrina&speciesname=cirrosa&vc_code=499&speccode=1306">Montenegro</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=499">MNE</a></td>
+			<td>native						<img src="/images/mapicons/PNB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNB.gif' > <br />
+			Present						 <br />
+			Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Morocco&genusname=Umbrina&speciesname=cirrosa&vc_code=504&speccode=1306">Morocco</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=504">MAR</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=3593&speccode=1306" target="_blank">3593</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Portugal&genusname=Umbrina&speciesname=cirrosa&vc_code=620&speccode=1306">Portugal</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=620">PRT</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Romania&genusname=Umbrina&speciesname=cirrosa&vc_code=642&speccode=1306">Romania</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=642">ROU</a></td>
+			<td>native						<img src="/images/mapicons/PNB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNB.gif' > <br />
+			Present						 <br />
+			Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Russia / Russian Federation&genusname=Umbrina&speciesname=cirrosa&vc_code=643&speccode=1306">Russia / Russian Federation</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=643">RUS</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=26334&speccode=1306" target="_blank">26334</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Slovenia&genusname=Umbrina&speciesname=cirrosa&vc_code=705&speccode=1306">Slovenia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=705">SVN</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Spain&genusname=Umbrina&speciesname=cirrosa&vc_code=724&speccode=1306">Spain</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=724">ESP</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Syria&genusname=Umbrina&speciesname=cirrosa&vc_code=760&speccode=1306">Syria</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=760">SYR</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Tunisia&genusname=Umbrina&speciesname=cirrosa&vc_code=788&speccode=1306">Tunisia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=788">TUN</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=TÃ¼rkiye&genusname=Umbrina&speciesname=cirrosa&vc_code=792&speccode=1306">TÃ¼rkiye</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=792">TUR</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif' > <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=58342&speccode=1306" target="_blank">58342</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=UK Great Britain & N. Ireland&genusname=Umbrina&speciesname=cirrosa&vc_code=826&speccode=1306">UK Great Britain & N. Ireland</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=826">GBR</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif' > <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=12140&speccode=1306" target="_blank">12140</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Ukraine&genusname=Umbrina&speciesname=cirrosa&vc_code=804&speccode=1306">Ukraine</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=804">UKR</a></td>
+			<td>native						<img src="/images/mapicons/PNB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNB.gif' > <br />
+			Present						 <br />
+			Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				</tbody>
+	</table>
+<!-- end -->
+
+
+<!-- Potential -->
+<!-- end -->
+
+
+<!-- Absent -->
+
+	<br>
+		<div class="pheader" id="table4">
+	<small>Table 4:  Reported from 32 territories.</small>
+	</div>
+	<table cellpadding="0" cellspacing="0" border="1" width="10%" align="center" id="dataTable" class="basic">
+		<thead>
+		<tr>
+			<th width="2%">Continent</th>
+			<th width="2%" colspan="2">Territory</th>
+			<!-- <th width="5%">ABB</th> -->
+			<th width="2%">Occurrence</th>
+			<!--<th width="35%"></th>-->
+			<th width="2%">Main Ref.</th>
+		</tr>
+		</thead>
+		<tbody>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Albania&genusname=Umbrina&speciesname=cirrosa&vc_code=008&speccode=1306">Albania</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=008">ALB</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Algeria&genusname=Umbrina&speciesname=cirrosa&vc_code=012&speccode=1306">Algeria</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=012">DZA</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Bosnia and Herzegovina&genusname=Umbrina&speciesname=cirrosa&vc_code=070&speccode=1306">Bosnia and Herzegovina</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=070">BIH</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Bulgaria&genusname=Umbrina&speciesname=cirrosa&vc_code=100&speccode=1306">Bulgaria</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=100">BGR</a></td>
+			<td>native						<img src="/images/mapicons/PNB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNB.gif'> <br />
+			Present						 <br />
+			Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Cabo Verde&genusname=Umbrina&speciesname=cirrosa&vc_code=132&speccode=1306">Cabo Verde</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=132">CPV</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=27000&speccode=1306" target="_blank">27000</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Croatia&genusname=Umbrina&speciesname=cirrosa&vc_code=191&speccode=1306">Croatia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=191">HRV</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Cyprus&genusname=Umbrina&speciesname=cirrosa&vc_code=196&speccode=1306">Cyprus</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=196">CYP</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Egypt&genusname=Umbrina&speciesname=cirrosa&vc_code=818&speccode=1306">Egypt</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=818">EGY</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=France&genusname=Umbrina&speciesname=cirrosa&vc_code=250&speccode=1306">France</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=250">FRA</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=116450&speccode=1306" target="_blank">116450</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Georgia&genusname=Umbrina&speciesname=cirrosa&vc_code=268&speccode=1306">Georgia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=268">GEO</a></td>
+			<td>native						<img src="/images/mapicons/PNB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNB.gif'> <br />
+			Present						 <br />
+			Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=26334&speccode=1306" target="_blank">26334</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Gibraltar&genusname=Umbrina&speciesname=cirrosa&vc_code=292&speccode=1306">Gibraltar</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=292">GIB</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Greece&genusname=Umbrina&speciesname=cirrosa&vc_code=300&speccode=1306">Greece</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=300">GRC</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Guinea-Bissau&genusname=Umbrina&speciesname=cirrosa&vc_code=624&speccode=1306">Guinea-Bissau</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=624">GNB</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=26999&speccode=1306" target="_blank">26999</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Israel&genusname=Umbrina&speciesname=cirrosa&vc_code=376&speccode=1306">Israel</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=376">ISR</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Italy&genusname=Umbrina&speciesname=cirrosa&vc_code=380&speccode=1306">Italy</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=380">ITA</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Lebanon&genusname=Umbrina&speciesname=cirrosa&vc_code=422&speccode=1306">Lebanon</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=422">LBN</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Libya&genusname=Umbrina&speciesname=cirrosa&vc_code=434&speccode=1306">Libya</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=434">LBY</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Malta&genusname=Umbrina&speciesname=cirrosa&vc_code=470&speccode=1306">Malta</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=470">MLT</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=33971&speccode=1306" target="_blank">33971</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Mauritania&genusname=Umbrina&speciesname=cirrosa&vc_code=478&speccode=1306">Mauritania</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=478">MRT</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=5377&speccode=1306" target="_blank">5377</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Monaco&genusname=Umbrina&speciesname=cirrosa&vc_code=492&speccode=1306">Monaco</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=492">MCO</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Montenegro&genusname=Umbrina&speciesname=cirrosa&vc_code=499&speccode=1306">Montenegro</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=499">MNE</a></td>
+			<td>native						<img src="/images/mapicons/PNB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNB.gif'> <br />
+			Present						 <br />
+			Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Morocco&genusname=Umbrina&speciesname=cirrosa&vc_code=504&speccode=1306">Morocco</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=504">MAR</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=3593&speccode=1306" target="_blank">3593</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Portugal&genusname=Umbrina&speciesname=cirrosa&vc_code=620&speccode=1306">Portugal</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=620">PRT</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Romania&genusname=Umbrina&speciesname=cirrosa&vc_code=642&speccode=1306">Romania</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=642">ROU</a></td>
+			<td>native						<img src="/images/mapicons/PNB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNB.gif'> <br />
+			Present						 <br />
+			Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Russia / Russian Federation&genusname=Umbrina&speciesname=cirrosa&vc_code=643&speccode=1306">Russia / Russian Federation</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=643">RUS</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=26334&speccode=1306" target="_blank">26334</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Slovenia&genusname=Umbrina&speciesname=cirrosa&vc_code=705&speccode=1306">Slovenia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=705">SVN</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Spain&genusname=Umbrina&speciesname=cirrosa&vc_code=724&speccode=1306">Spain</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=724">ESP</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Syria&genusname=Umbrina&speciesname=cirrosa&vc_code=760&speccode=1306">Syria</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=760">SYR</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Africa</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Tunisia&genusname=Umbrina&speciesname=cirrosa&vc_code=788&speccode=1306">Tunisia</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=788">TUN</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Asia</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=TÃ¼rkiye&genusname=Umbrina&speciesname=cirrosa&vc_code=792&speccode=1306">TÃ¼rkiye</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=792">TUR</a></td>
+			<td>native						<img src="/images/mapicons/PNMB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNMB.gif'> <br />
+			Present						 <br />
+			Saltwater,Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=58342&speccode=1306" target="_blank">58342</a>			</td>
+		</tr>
+				<tr class="odd">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=UK Great Britain & N. Ireland&genusname=Umbrina&speciesname=cirrosa&vc_code=826&speccode=1306">UK Great Britain & N. Ireland</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=826">GBR</a></td>
+			<td>native						<img src="/images/mapicons/PNM.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNM.gif'> <br />
+			Present						 <br />
+			Saltwater
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=12140&speccode=1306" target="_blank">12140</a>			</td>
+		</tr>
+				<tr class="even">
+			<td>Europe</td>
+			<td class="lalign"><a href="/country/CountrySummary.php?id=1324&ctry=Ukraine&genusname=Umbrina&speciesname=cirrosa&vc_code=804&speccode=1306">Ukraine</a></td>
+			<td><a href="/country/CountryInfo.php?c_code=804">UKR</a></td>
+			<td>native						<img src="/images/mapicons/PNB.gif"  width="17" class="hastip"
+			title="<img src='/images/mapicons/PNB.gif'> <br />
+			Present						 <br />
+			Brackish
+			">
+			</td>
+			<!--<td>-->
+						<!--</td>-->
+			<td>
+				<a href="/references/FBRefSummary.php?id=4780&speccode=1306" target="_blank">4780</a>			</td>
+		</tr>
+				</tbody>
+	</table>
+<!-- end -->
+
+	<div style="width:800px; margin-left:auto; margin-right:auto;">
+	<p>
+		<i><img align="left" src="/images/png/BioFresh.png" alt="" width="50"><img align="right" src="/images/gifs/EU_FP7.gif" width="50" alt="">The map in this page was supported by BioFresh that has received funding from the <br> European Union's Seventh Programme for research, technological development and demonstration under grant agreement No 226874 </i>
+	</p>
+	</div>
+
+	<!-- footer -->
+	<div class="sfooter">
+						<div class="onethird lalign"><a href="/search.php">Back to Search</a></div>
+						<div class="onethird calign"></div>
+						<div class="onethird ralign"><a href="#">Back to Top</a></div>
+					</div>
+	<!-- development log -->
+	<div class="devlog">
+		cfm script by <a href="/collaborators/CollaboratorSummary.php?id=405">eagbayani</a>, 10.05.99&nbsp;,&nbsp;
+		php script by <a href="/collaborators/CollaboratorSummary.php?id=1812">rolavides</a>, 04/02/08&nbsp;,&nbsp;
+		last modified by <a href="/collaborators/CollaboratorSummary.php?id=2600">sortiz</a>, 06.27.17
+	</div>
+	<h1>
+
+	<!--[START] Modified by VCAgbay for faster loading of country list page, Jan. 12, 2021-->
+     <!--script defer="defer" type="text/javascript">
+	var centerLatArr = <--?php echo json_encode($centerLatArr); ?>;
+	var centerLonArr = <--?php echo json_encode($centerLonArr); ?>;
+	var filenameArr = <--?php echo json_encode($filenameArr2); ?>;
+	var countryArr = <--?php echo json_encode($countryArr); ?>;
+	var cpArr = <--?php echo json_encode($cpArr);  ?>;
+	var statusArr = <--?php echo json_encode($statusArr); ?>;
+	var threatArr = <--?php echo json_encode($threatArr); ?>;
+	var salArr = <--?php echo json_encode($salArr); ?>;
+	var stArr = <--?php echo json_encode($stArr); ?>;
+
+	// DONT TOUCH
+		function handler(request) {
+			json = new OpenLayers.Format.JSON();
+			// if the response was XML, try the parsed doc
+			// alert(request.responseXML);
+			// otherwise, you've got the response text
+			// coords = json.read(request.responseText);
+			// alert(request.responseText);
+			// and don't forget you've got status codes
+			// alert(request.status);
+			// and of course you can get headers
+			// alert(request.getAllResponseHeaders());
+			// etc.
+		}
+		// var request = OpenLayers.Request.GET({
+		// 	url: "http://fishbase/stacys_tools/mapping/getLatLongTest1.php",
+		// 	callback: handler
+		// });
+		var options = {
+				//maxExtent: new OpenLayers.Bounds(-180.025, -89.975, 179.975, 90.025),
+				restrictedExtent: new OpenLayers.Bounds(-180.025, -89.975, 179.975, 90.025),
+	            //minResolution: "auto",
+	            minResolution: 0.05,
+	            minExtent: new OpenLayers.Bounds(-1, -1, 1, 1),
+	            maxResolution: 0.375,
+	            maxExtent: new OpenLayers.Bounds(-180, -90, 180, 90),
+	            numZoomLevels: 5,
+
+
+
+			}
+        var map = new OpenLayers.Map('map',options);
+
+
+		//var wms =new OpenLayers.Layer.WMS(
+        //           "HYP_HR:HYP_HR - Tiled", "http://fishbase.ca/geoserver/HYP_HR/wms",
+        //            {
+        //                "LAYERS": 'HYP_HR:HYP_HR',
+        //                "STYLES": '',
+        //                // "sphericalMercator": true
+        //            },
+        //            {
+        //            	transitionEffect: 'resize'
+        //            }
+        //
+        //        );
+
+        var wms =new OpenLayers.Layer.WMS(
+                   "world_rob:world_rob - Tiled", "http://www.fishbase.ca/geoserver/world_rob/wms",
+                    {
+                        "LAYERS": 'world_rob:world_rob',
+                        "STYLES": '',
+                        // "sphericalMercator": true
+                    },
+                    {
+                    	transitionEffect: 'resize'
+                    }
+
+                );
+
+        // var label =new OpenLayers.Layer.WMS(
+        //             "world_rob:rob_label - Tiled", "http://192.168.204.72:8080/geoserver/world_rob/wms",
+        //             {
+        //                 "LAYERS": 'world_rob:rob_label',
+        //                 transparent: true
+        //             },
+        //             {
+        //             	visibility: false,
+        //             	transitionEffect: 'resize'
+        //             }
+        //         );
+
+        var vectorLayer = new OpenLayers.Layer.Vector("Overlay");
+
+
+		// map.events.on({ "zoomend": function (e) {
+		//     if (this.getZoom() >= 1) {
+		//       label.setVisibility(true);
+		//     }
+		//     else {
+		//       label.setVisibility(false);
+		//     }
+		//   }
+		// });
+     // DONT TOUCH
+
+
+		function createFeatures() {
+            //var extent = map.getExtent();
+            var features = [];
+			var uLon = 120;
+			var uLat = 14;
+
+			var robProjection = new Robinson(360, 0, 0, 0);
+
+			 for(var i=0; i < centerLatArr.length; i++) {
+			 	var one = robProjection.project(centerLatArr[i],centerLonArr[i]);
+                features.push(new OpenLayers.Feature.Vector(
+                    new OpenLayers.Geometry.Point(one.pointx,one.pointy),
+					{description: '<strong>'+countryArr[i]+ '</strong>' + '<br/>' + cpArr[i] + '(' + stArr[i] + ')' + statusArr[i] + '<br />' + threatArr[i] + salArr[i]} ,
+					// {externalGraphic: 'mapicons/ANB.gif', graphicHeight: 6, graphicWidth: 6}
+					{externalGraphic: '/images/mapicons/' + filenameArr[i], graphicHeight: 20, graphicWidth: 20}
+				));
+            }
+
+            // for(var i=0; i<10; ++i) {
+                // features.push(new OpenLayers.Feature.Vector(
+                    // new OpenLayers.Geometry.Point(uLon, uLat),
+					// {some:'data'},
+					// {externalGraphic: 'mapicons/ANB.gif', graphicHeight: 21, graphicWidth: 16}
+				// ));
+
+				// uLon++;
+				// uLat++;
+            // }
+
+            return features;
+        }
+
+		/*function createFeatures(x) {
+            var features = [];
+
+            for(var i=0; i<x.length; ++i) {
+                features.push(new OpenLayers.Feature.Vector(
+                    new OpenLayers.Geometry.Point(x[i][0], x[i][1])
+				));
+            }
+            return features;
+        }*/
+
+		var feature = new OpenLayers.Feature.Vector(
+			new OpenLayers.Geometry.Point(120, 14),
+			{some:'data'},
+			{externalGraphic: 'mapicons/ANB.gif', graphicHeight: 21, graphicWidth: 16}
+		);
+
+		vectorLayer.addFeatures(createFeatures());
+        map.addLayers([wms, vectorLayer]);
+        map.zoomToMaxExtent();
+
+
+    //Add a selector control to the vectorLayer with popup functions
+    var controls = {
+      selector: new OpenLayers.Control.SelectFeature(vectorLayer, { onSelect: createPopup, onUnselect: destroyPopup })
+    };
+
+    function createPopup(feature) {
+      feature.popup = new OpenLayers.Popup.FramedCloud("pop",
+          feature.geometry.getBounds().getCenterLonLat(),
+          null,
+          '<div class="markerContent">'+feature.attributes.description+'</div>',
+          null,
+          true,
+          function() { controls['selector'].unselectAll(); }
+      );
+      //feature.popup.closeOnMove = true;
+      map.addPopup(feature.popup);
+    }
+
+    function destroyPopup(feature) {
+      feature.popup.destroy();
+      feature.popup = null;
+    }
+
+    map.addControl(controls['selector']);
+    controls['selector'].activate();
+
+     map.addControl(new OpenLayers.Control.MousePosition({  numDigits: 0 }));
+      </script-->
+	  <!--[END] Modified by VCAgbay for faster loading of country list page, Jan. 12, 2021-->
+  <script>
+$('.hastip').tooltipsy({
+    offset: [10, 0],
+    css: {
+        'padding': '10px',
+        'min-width': '100px',
+        'color': '#303030',
+        'background-color': '#f5f5b5',
+        'border': '1px solid #deca7e',
+        '-moz-box-shadow': '0 0 10px rgba(0, 0, 0, .5)',
+        '-webkit-box-shadow': '0 0 10px rgba(0, 0, 0, .5)',
+        'box-shadow': '0 0 10px rgba(0, 0, 0, .5)',
+        'text-shadow': 'none',
+        'text-align':' left'
+    }
+});
+
+$( "#howto" ).click(function() {
+	if($( "#showhowto" ).is(":visible")){
+		$( "#showhowto" ).hide();
+		$("#howto").text("How to read map");
+
+	}else{
+		$( "#showhowto" ).show();
+		$("#howto").text("Hide");
+	}
+});
+$( "#hidehowto" ).click(function() {
+  $( "#showhowto" ).hide();
+});
+  </script>
+</body>
+</html>

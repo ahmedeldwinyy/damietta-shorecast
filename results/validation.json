@@ -1,0 +1,130 @@
+{
+ "checks": [
+  {
+   "id": "safety_invariant",
+   "statement": "No hour labelled excellent is a gated (unsafe) hour.",
+   "value": 0,
+   "pass": true,
+   "detail": "2057 gated hours out of 104856 (1.96%).",
+   "proves": "the gate is applied before the label, over 12 years of real data",
+   "does_not_prove": "that the gate thresholds are the right ones for this beach"
+  },
+  {
+   "id": "weight_sensitivity",
+   "statement": "Ranking survives +-25% perturbation of every component weight (200 draws).",
+   "value": {
+    "spearman_median": 0.9565,
+    "spearman_min": 0.9457,
+    "top1pct_jaccard_median": 0.739,
+    "top1pct_jaccard_min": 0.519
+   },
+   "pass": true,
+   "detail": "sample of 6000 historical hours",
+   "proves": "the ranking is not an artefact of the exact weights",
+   "does_not_prove": "that the weights are right, only that the ranking is stable around them"
+  },
+  {
+   "id": "component_redundancy",
+   "statement": "No two components are near-duplicates (|r| < 0.7).",
+   "value": {
+    "max_abs_r": 0.43,
+    "pair": "sea_state vs clarity",
+    "matrix": {
+     "castability": {
+      "castability": 1.0,
+      "sea_state": -0.142,
+      "clarity": -0.343,
+      "thermal": -0.006,
+      "light": 0.068,
+      "pressure": 0.012
+     },
+     "sea_state": {
+      "castability": -0.142,
+      "sea_state": 1.0,
+      "clarity": 0.43,
+      "thermal": -0.071,
+      "light": -0.0,
+      "pressure": -0.027
+     },
+     "clarity": {
+      "castability": -0.343,
+      "sea_state": 0.43,
+      "clarity": 1.0,
+      "thermal": 0.127,
+      "light": -0.12,
+      "pressure": 0.023
+     },
+     "thermal": {
+      "castability": -0.006,
+      "sea_state": -0.071,
+      "clarity": 0.127,
+      "thermal": 1.0,
+      "light": 0.025,
+      "pressure": 0.029
+     },
+     "light": {
+      "castability": 0.068,
+      "sea_state": -0.0,
+      "clarity": -0.12,
+      "thermal": 0.025,
+      "light": 1.0,
+      "pressure": -0.308
+     },
+     "pressure": {
+      "castability": 0.012,
+      "sea_state": -0.027,
+      "clarity": 0.023,
+      "thermal": 0.029,
+      "light": -0.308,
+      "pressure": 1.0
+     }
+    }
+   },
+   "pass": true,
+   "detail": "Pearson r over the historical frame",
+   "proves": "the components carry different information",
+   "does_not_prove": "that any of them predicts fish"
+  },
+  {
+   "id": "wind_wave_consistency",
+   "statement": "Wave height and wind speed are positively correlated, as physics requires.",
+   "value": 0.503,
+   "pass": true,
+   "detail": "43368 hours with both variables",
+   "proves": "the marine and weather series are physically coherent, so a join bug is unlikely",
+   "does_not_prove": "wave-model accuracy"
+  },
+  {
+   "id": "score_distribution",
+   "statement": "The score spreads over the record instead of clustering.",
+   "value": {
+    "p1": 0.0,
+    "p5": 50.0,
+    "p15": 53.5,
+    "p40": 59.4,
+    "p70": 71.3,
+    "p90": 81.6,
+    "p99": 89.0,
+    "iqr": 17.8
+   },
+   "pass": true,
+   "detail": "Bands are these percentiles, so the score is an index against this spot's own record.",
+   "proves": "the bands are meaningful for this spot",
+   "does_not_prove": "that a band maps to a catch rate"
+  },
+  {
+   "id": "determinism",
+   "statement": "The same cached inputs produce the same hourly scores.",
+   "value": "fb95667b76c797c2",
+   "pass": true,
+   "detail": "SHA-256 of the rounded historical score column, recorded at build time; run_all.sh rebuilds and compares it.",
+   "proves": "the pipeline is deterministic",
+   "does_not_prove": "that the model is correct"
+  }
+ ],
+ "no_catch_data": "There is no catch record for this beach, so none of the checks above measures predictive skill. They measure consistency, robustness and physical coherence. A catch log is the only way to test the model, and `python -m shorecast catches add` exists for that.",
+ "summary": {
+  "checks": 6,
+  "passed": 6
+ }
+}
