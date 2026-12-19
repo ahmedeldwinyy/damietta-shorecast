@@ -1,6 +1,6 @@
 # Shore-fishing conditions model: Ahmed's beach east of the Damietta mouth
 
-_Generated 2026-12-18 02:51 UTC from 104,856 hours of archived conditions (2015-01-01 to 2026-12-18) and a 168-hour forecast._
+_Generated 2026-12-19 00:26 UTC from 104,856 hours of archived conditions (2015-01-01 to 2026-12-18) and a 168-hour forecast._
 
 ## What this is, in one paragraph
 
