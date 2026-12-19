@@ -105,7 +105,8 @@ def build_frame(weather: dict, marine: dict | None, tz: str,
 
     # tide (forecast only; historical requests return null)
     if "sea_level_height_msl" in df:
-        s = df["sea_level_height_msl"]
+        # an inland point returns nulls here; coerce so rolling/diff stay numeric
+        s = pd.to_numeric(df["sea_level_height_msl"], errors="coerce")
         df["tide_range_12h_m"] = s.rolling("12h", min_periods=6).max() - s.rolling("12h", min_periods=6).min()
         df["tide_rate_m_h"] = s.diff()
     else:

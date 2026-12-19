@@ -22,6 +22,23 @@ streamlit run dashboard/app.py
 
 Outputs: `REPORT.md`, `results/*.png`, `results/validation.json`, `db/shorecast.sqlite`.
 
+## The answer in five lines, for any point
+
+```bash
+python3 -m shorecast brief              # the fixed spot, plain language
+python3 -m shorecast brief --lang ar    # the same, in Arabic
+python3 -m shorecast here --lat 31.24 --lon 31.90 --name "Damietta mouth"
+```
+
+`brief` prints the verdict, the best window, the sea state, the wind, the water, the tide
+and what is not modelled. `here` does the same for any coordinates: it fetches the
+forecast for that point, works out the shoreline direction from OpenStreetMap, and fits
+the score bands on that point's own last year of hours, so "good" means good *there*.
+The first run needs a network connection; responses are cached under `data/raw/adhoc/`.
+
+The dashboard opens with the same five lines in one block, and everything technical sits
+in the tabs underneath it.
+
 ## Pipeline
 
 | stage | module | what it does |

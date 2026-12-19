@@ -21,6 +21,19 @@ def main(argv=None) -> int:
     sub.add_parser("charts", help="render the charts")
     sub.add_parser("all", help="build, validate, report, charts")
 
+    br = sub.add_parser("brief", help="plain-language summary of the built spot")
+    br.add_argument("--lang", default="en", choices=["en", "ar"])
+
+    he = sub.add_parser("here", help="same summary for any coordinates, e.g. --lat 31.24 --lon 31.90")
+    he.add_argument("--lat", type=float, required=True)
+    he.add_argument("--lon", type=float, required=True)
+    he.add_argument("--name", default=None, help="a label for the point")
+    he.add_argument("--lang", default="en", choices=["en", "ar"])
+    he.add_argument("--days", type=int, default=7)
+    he.add_argument("--history-days", type=int, default=365)
+    he.add_argument("--tz", default=None)
+    he.add_argument("--refresh", action="store_true")
+
     ca = sub.add_parser("catches", help="catch log (the missing validation input)")
     ca.add_argument("action", choices=["add", "summary"])
     ca.add_argument("--date", default=None)
@@ -66,6 +79,16 @@ def main(argv=None) -> int:
         render()
         make_all()
         print("done")
+        return 0
+    if a.cmd == "brief":
+        from .brief import render
+        print(render(lang=a.lang))
+        return 0
+    if a.cmd == "here":
+        from .here import here as _here
+        print("\n".join(_here(a.lat, a.lon, lang=a.lang, days=a.days,
+                               history_days=a.history_days, tz=a.tz,
+                               refresh=a.refresh, name=a.name)))
         return 0
     if a.cmd == "catches":
         from .catches import add, summary
